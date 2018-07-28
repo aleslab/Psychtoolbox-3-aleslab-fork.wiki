@@ -1,5 +1,5 @@
-#[[KbQueueStart]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbQueueStart]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 KbQueueStart([deviceIndex])
 

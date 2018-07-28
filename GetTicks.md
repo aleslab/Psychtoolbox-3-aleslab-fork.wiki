@@ -1,5 +1,5 @@
-#[[GetTicks]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetTicks]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 ticks = GetTicks
 

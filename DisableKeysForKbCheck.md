@@ -1,5 +1,5 @@
-#[[DisableKeysForKbCheck]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[DisableKeysForKbCheck]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 olddisabledkeys = DisableKeysForKbCheck([disablekeys])
 

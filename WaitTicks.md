@@ -1,5 +1,5 @@
-#[[WaitTicks]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[WaitTicks]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 WaitTicks(wait)
 

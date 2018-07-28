@@ -1,5 +1,5 @@
-#[[TouchEventGet]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[TouchEventGet]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [event, nremaining] = TouchEventGet(deviceIndex, windowHandle [, maxWaitTimeSecs=0])
 

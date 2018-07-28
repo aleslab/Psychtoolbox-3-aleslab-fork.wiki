@@ -1,5 +1,5 @@
-#[[KbReleaseWait]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbReleaseWait]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [secs, keyCode, deltaSecs] = KbReleaseWait([deviceNumber][, untilTime=inf][, more optional args for KbWait]);
 

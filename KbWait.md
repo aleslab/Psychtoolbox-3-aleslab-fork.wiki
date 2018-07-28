@@ -1,5 +1,5 @@
-#[[KbWait]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbWait]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [secs, keyCode, deltaSecs] = KbWait([deviceNumber][, forWhat=0][, untilTime=inf])
 

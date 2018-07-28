@@ -1,5 +1,5 @@
-#[[CharAvail]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[CharAvail]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [avail, numChars] = CharAvail
 

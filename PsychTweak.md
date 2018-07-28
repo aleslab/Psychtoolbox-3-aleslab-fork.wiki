@@ -1,5 +1,5 @@
-#[[PsychTweak]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychTweak]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 PsychTweak() - Apply tweaks to various Psychtoolbox parameters.
 

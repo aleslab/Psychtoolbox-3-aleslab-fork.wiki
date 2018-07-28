@@ -1,5 +1,5 @@
-#[[KbKeysAction]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbKeysAction]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
  now, with the help of mapKeys (3rd example could be improved)
 lum = KbKeysAction(keyCodes, 'a', 's', lum, -50, 50);

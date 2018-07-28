@@ -1,5 +1,5 @@
-#[[RemapMouse]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[RemapMouse]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [xo, yo] = RemapMouse(win, viewId, xm, ym); -- Map mouse position to stimulus position.
 

@@ -1,5 +1,5 @@
-#[[WaitSecs]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[WaitSecs]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 wakeup=WaitSecs(s)
 

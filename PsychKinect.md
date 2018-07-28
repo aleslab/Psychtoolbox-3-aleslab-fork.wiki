@@ -1,5 +1,5 @@
-#[[PsychKinect]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychKinect]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 PsychKinect -- Control and access the Microsoft Kinect depth camera.
 

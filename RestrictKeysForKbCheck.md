@@ -1,5 +1,5 @@
-#[[RestrictKeysForKbCheck]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[RestrictKeysForKbCheck]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Restrict operation of KbCheck et al. to a subset of keys on the keyboard.
 

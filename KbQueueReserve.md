@@ -1,5 +1,5 @@
-#[[KbQueueReserve]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbQueueReserve]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Reserve the keyboard queue of the default keyboard for use by the
 alternative GetChar() implementation. This is for internal use only!

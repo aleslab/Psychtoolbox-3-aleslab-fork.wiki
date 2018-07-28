@@ -1,5 +1,5 @@
-#[[VideoRefreshFromMeasurement]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[VideoRefreshFromMeasurement]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 ifi = VideoRefreshFromMeasurement(window [, samples=600]);
 

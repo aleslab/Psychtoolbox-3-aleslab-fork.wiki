@@ -1,5 +1,5 @@
-#[[GetSecsTick]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetSecsTick]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 tickDuration=GetSecsTick
 

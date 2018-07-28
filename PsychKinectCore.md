@@ -1,5 +1,5 @@
-#[[PsychKinectCore]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychKinectCore]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 PsychKinectCore is a MEX file for precise control of the Microsoft XBOX
 Kinect. PsychKinectCore has many functions; type "PsychKinectCore" for a

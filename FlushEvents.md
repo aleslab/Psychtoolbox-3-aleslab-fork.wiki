@@ -1,5 +1,5 @@
-#[[FlushEvents]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[FlushEvents]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 FlushEvents(['mouseUp'],['mouseDown'],['keyDown'],['autoKey'],['update'],...)
 

@@ -1,5 +1,5 @@
-#[[GetBusTicksTick]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetBusTicksTick]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 busTickPeriod = GetBusTicksTick
 

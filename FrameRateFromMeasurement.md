@@ -1,5 +1,5 @@
-#[[FrameRateFromMeasurement]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[FrameRateFromMeasurement]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 ifi = VideoRefreshFromMeasurement(window, samples)
 

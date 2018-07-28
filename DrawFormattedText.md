@@ -1,5 +1,5 @@
-#[[DrawFormattedText]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[DrawFormattedText]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [nx, ny, textbounds, wordbounds] = DrawFormattedText(win, tstring [, sx][, sy][, color][, wrapat][, flipHorizontal][, flipVertical][, vSpacing][, righttoleft][, winRect])
 

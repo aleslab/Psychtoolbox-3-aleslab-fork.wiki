@@ -1,5 +1,5 @@
-#[[LoadClut]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[LoadClut]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [err]=LoadClut(windowPtrOrScreenNumber,clut,[startEntry],[bits])
 

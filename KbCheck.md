@@ -1,5 +1,5 @@
-#[[KbCheck]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbCheck]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [keyIsDown, secs, keyCode, deltaSecs] = KbCheck([deviceNumber])
 

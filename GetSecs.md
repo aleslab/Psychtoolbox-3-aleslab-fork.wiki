@@ -1,5 +1,5 @@
-#[[GetSecs]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetSecs]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 s=GetSecs
 

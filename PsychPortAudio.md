@@ -1,5 +1,5 @@
-#[[PsychPortAudio]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychPortAudio]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 PsychPortAudio - High precision sound driver for Psychtoolbox-3.
 

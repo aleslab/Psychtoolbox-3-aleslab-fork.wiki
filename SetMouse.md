@@ -1,5 +1,5 @@
-#[[SetMouse]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[SetMouse]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 SetMouse(x, y [, windowPtrOrScreenNumber][, mouseid][, detachFromMouse=0])
 

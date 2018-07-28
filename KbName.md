@@ -1,5 +1,5 @@
-#[[KbName]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbName]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 kbNameResult = KbName(arg)
 

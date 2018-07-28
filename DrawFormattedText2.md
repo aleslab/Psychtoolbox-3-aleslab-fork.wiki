@@ -1,5 +1,5 @@
-#[[DrawFormattedText2]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[DrawFormattedText2]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [nx, ny, textbounds, cache, wordbounds] = DrawFormattedText2(tstring, key-value pairs)
 or:

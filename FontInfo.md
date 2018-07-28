@@ -1,5 +1,5 @@
-#[[FontInfo]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[FontInfo]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 numFonts=FontInfo('NumFonts');        % Return the number of installed fonts
 fontInfoStructArray=FontInfo('Fonts');% Return an array of font info structs

@@ -1,5 +1,5 @@
-#[[ScreenDrawDots]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[ScreenDrawDots]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Workaround-Wrapper for the [[Screen]]('DrawDots') function.
 

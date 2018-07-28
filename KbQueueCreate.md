@@ -1,5 +1,5 @@
-#[[KbQueueCreate]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbQueueCreate]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 KbQueueCreate([deviceNumber][, keyList][, numValuators=0][, numSlots=10000][, flags=0])
 

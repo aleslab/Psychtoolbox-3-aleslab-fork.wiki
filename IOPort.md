@@ -1,5 +1,5 @@
-#[[IOPort]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[IOPort]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[IOPort]] is a MEX file for precise control of input/output hardware, e.g.,
 Serial ports (or emulated serial ports like Serial-over-USB etc.),

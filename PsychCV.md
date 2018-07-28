@@ -1,5 +1,5 @@
-#[[PsychCV]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychCV]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 PsychCV is a MEX file for computer-vision applications. PsychCV has
 many functions; type "PsychCV" for a list:

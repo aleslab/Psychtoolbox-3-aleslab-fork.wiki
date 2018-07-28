@@ -1,5 +1,5 @@
-#[[Screen]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[Screen]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[Screen]] is a MEX file for precise control of the video display. [[Screen]] has
 many functions; type "[[Screen]]" for a list:

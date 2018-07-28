@@ -1,5 +1,5 @@
-#[[GetMouse]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetMouse]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [x,y,buttons,focus,valuators,valinfo] = GetMouse([windowPtrOrScreenNumber][, mouseDev])
 

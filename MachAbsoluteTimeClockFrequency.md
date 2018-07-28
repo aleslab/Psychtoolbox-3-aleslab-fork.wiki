@@ -1,5 +1,5 @@
-#[[MachAbsoluteTimeClockFrequency]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[MachAbsoluteTimeClockFrequency]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 timebaseFrequencyHz = MachAbsoluteTimeClockFrequency
 

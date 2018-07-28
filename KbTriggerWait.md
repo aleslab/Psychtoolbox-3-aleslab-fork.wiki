@@ -1,5 +1,5 @@
-#[[KbTriggerWait]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbTriggerWait]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 secs = KbTriggerWait(keyCode, [deviceNumber])
 

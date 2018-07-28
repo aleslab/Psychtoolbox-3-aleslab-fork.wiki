@@ -1,5 +1,5 @@
-#[[ListenChar]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[ListenChar]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 function ListenChar([listenFlag])
 

@@ -1,5 +1,5 @@
-#[[KbQueueWait]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbQueueWait]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 secs=KbQueueWait([deviceIndex][, forWhat=0][, untilTime=inf])
 

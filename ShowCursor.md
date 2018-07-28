@@ -1,5 +1,5 @@
-#[[ShowCursor]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[ShowCursor]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 oldType = ShowCursor([type] [, screenid][, mouseid])
 

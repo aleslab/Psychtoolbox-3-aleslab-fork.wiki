@@ -1,5 +1,5 @@
-#[[KbEventGet]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[KbEventGet]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [event, nremaining] = KbEventGet([deviceIndex][, maxWaitTimeSecs=0])
 

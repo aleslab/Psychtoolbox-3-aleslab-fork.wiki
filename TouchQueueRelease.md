@@ -1,5 +1,5 @@
-#[[TouchQueueRelease]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[TouchQueueRelease]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 TouchQueueRelease(deviceIndex)
 

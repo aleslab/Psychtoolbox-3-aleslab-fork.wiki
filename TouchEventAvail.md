@@ -1,5 +1,5 @@
-#[[TouchEventAvail]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[TouchEventAvail]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 navail = TouchEventAvail(deviceIndex)
 

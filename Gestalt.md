@@ -1,5 +1,5 @@
-#[[Gestalt]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[Gestalt]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 gestaltBits = [[Gestalt]](selector)
 

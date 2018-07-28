@@ -1,5 +1,5 @@
-#[[PsychtoolboxVersion]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychtoolboxVersion]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 # OS X, Windows, Linux
 

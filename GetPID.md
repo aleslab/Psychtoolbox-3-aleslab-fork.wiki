@@ -1,5 +1,5 @@
-#[[GetPID]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetPID]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 pid=GetPID
 

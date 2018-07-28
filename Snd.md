@@ -1,5 +1,5 @@
-#[[Snd]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[Snd]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 err = [[Snd]](command,[signal],[rate],[sampleSize])
 

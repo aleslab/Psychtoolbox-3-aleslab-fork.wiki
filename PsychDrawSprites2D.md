@@ -1,5 +1,5 @@
-#[[PsychDrawSprites2D]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[PsychDrawSprites2D]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Draw little texture in multiple places, with a similar syntax as
 [[Screen]]('DrawDots').

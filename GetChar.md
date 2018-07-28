@@ -1,5 +1,5 @@
-#[[GetChar]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetChar]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [ch, when] = GetChar([getExtendedData], [getRawCode])
 

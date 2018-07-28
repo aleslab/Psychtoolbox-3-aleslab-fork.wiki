@@ -1,5 +1,5 @@
-#[[DoNothing]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[DoNothing]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 function [empty1,etc]=DoNothing([arg1],[etc])
 

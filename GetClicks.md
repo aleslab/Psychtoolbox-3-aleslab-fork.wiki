@@ -1,5 +1,5 @@
-#[[GetClicks]]
-##[[Psychtoolbox]] &#8250; [[PsychBasic]]
+# [[GetClicks]]
+## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [clicks,x,y,whichButton] = GetClicks([windowPtrOrScreenNumber][, interclickSecs][, mouseDev])
 
