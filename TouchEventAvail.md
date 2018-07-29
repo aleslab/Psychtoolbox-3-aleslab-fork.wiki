@@ -1,10 +1,10 @@
 # [[TouchEventAvail]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-navail = TouchEventAvail(deviceIndex)
-
-Report number of events in a touch queue.
-
+navail = [[TouchEventAvail]](deviceIndex)  
+  
+Report number of events in a touch queue.  
+  
 
 
 

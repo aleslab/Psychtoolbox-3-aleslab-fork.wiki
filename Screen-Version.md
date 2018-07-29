@@ -2,7 +2,7 @@
 ## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
 
 
-return the version of [[Screen]] in a struct
+return the version of [[Screen]] in a struct  
 
 
 <<=====See also:=====

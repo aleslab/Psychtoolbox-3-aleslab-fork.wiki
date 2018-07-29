@@ -1,11 +1,11 @@
 # [[GetPID]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-pid=GetPID
-
-Return the process ID of the MATLAB process.  GetPID calls the POSIX
-function "getpid".  
-
+pid=[[GetPID]]  
+  
+Return the process ID of the MATLAB process.  [[GetPID]] calls the POSIX  
+function "getpid".    
+  
 
 
 

@@ -2,14 +2,14 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Enables the bottom raster line to be interpreted as a VESA 3D left/right eye
-code.
-If the left 1/4 of the line is blue or white, and the remainder of the line is
-black, then the frame will be interpreted as containing left-eye data. If the
-left 3/4 of the line is blue or white, and the remainder of the line is black,
-then the frame will be interpreted as containing right-eye data.
-See ImagingStereoDemo.m for an example.  Invoke using ImagingStereoDemo(1,1).
-
+Enables the bottom raster line to be interpreted as a VESA 3D left/right eye  
+code.  
+If the left 1/4 of the line is blue or white, and the remainder of the line is  
+black, then the frame will be interpreted as containing left-eye data. If the  
+left 3/4 of the line is blue or white, and the remainder of the line is black,  
+then the frame will be interpreted as containing right-eye data.  
+See [[ImagingStereoDemo]].m for an example.  Invoke using [[ImagingStereoDemo]](1,1).  
+  
 
 
 <<=====See also:=====

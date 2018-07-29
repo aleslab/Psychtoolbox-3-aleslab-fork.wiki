@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
 
 
-[[Close]] all open onscreen and offscreen windows and textures, movies and video
-sources. Release nearly all ressources.
+[[Close]] all open onscreen and offscreen windows and textures, movies and video  
+sources. Release nearly all ressources.  
 
 
 <<=====See also:=====

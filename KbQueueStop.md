@@ -1,17 +1,17 @@
 # [[KbQueueStop]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-KbQueueStop([deviceIndex])
-
-Stops delivery of new keyboard events from the specified device to 
-the queue.
-
-Data regarding events already queued is not cleared and can be 
-recovered by KbQueueCheck
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
-           KbQueueWait, KbQueueFlush, KbQueueRelease
+[[KbQueueStop]]([deviceIndex])  
+  
+Stops delivery of new keyboard events from the specified device to   
+the queue.  
+  
+Data regarding events already queued is not cleared and can be   
+recovered by [[KbQueueCheck]]  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
+See also: [[KbQueueCreate]], [[KbQueueStart]], [[KbQueueStop]], [[KbQueueCheck]],  
+           [[KbQueueWait]], [[KbQueueFlush]], [[KbQueueRelease]]  
 
 
 

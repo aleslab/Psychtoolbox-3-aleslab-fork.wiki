@@ -2,7 +2,7 @@
 ## [[Psychtoolbox]] &#8250; [[PsychOculusVRCore]].{mex*,dll} subfunction
 
 
-return the version of PsychOculusVRCore in a struct
+return the version of [[PsychOculusVRCore]] in a struct  
 
 
 <<=====See also:=====

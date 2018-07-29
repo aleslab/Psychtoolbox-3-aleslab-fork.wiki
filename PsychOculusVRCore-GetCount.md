@@ -2,9 +2,9 @@
 ## [[Psychtoolbox]] &#8250; [[PsychOculusVRCore]].{mex*,dll} subfunction
 
 
-Returns count of currently connected HMDs.
-Returns -1 if the runtime or server couldn't get initialized.
-
+Returns count of currently connected [[HMDs]].  
+Returns -1 if the runtime or server couldn't get initialized.  
+  
 
 
 <<=====See also:=====

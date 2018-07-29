@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
 
 
-[[Close]] movie object specified by 'moviePtr' and release all associated
-ressources.
+[[Close]] movie object specified by 'moviePtr' and release all associated  
+ressources.  
 
 
 <<=====See also:=====

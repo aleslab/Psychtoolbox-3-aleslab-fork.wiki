@@ -2,9 +2,9 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Returns list of programmed voltages for all DAC output channels.
-See DatapixxDac\*Demo files for examples.
-
+Returns list of programmed voltages for all DAC output channels.  
+See [[DatapixxDac]]\*Demo files for examples.  
+  
 
 
 <<=====See also:=====

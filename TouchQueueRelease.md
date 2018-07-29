@@ -1,11 +1,11 @@
 # [[TouchQueueRelease]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-TouchQueueRelease(deviceIndex)
-
-Releases touch queue for the specified device.
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
+[[TouchQueueRelease]](deviceIndex)  
+  
+Releases touch queue for the specified device.  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
 
 
 

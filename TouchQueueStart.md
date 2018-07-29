@@ -1,12 +1,12 @@
 # [[TouchQueueStart]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-TouchQueueStart(deviceIndex)
-
-Starts delivering touch events from the specified device to the 
-queue.
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
+[[TouchQueueStart]](deviceIndex)  
+  
+Starts delivering touch events from the specified device to the   
+queue.  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
 
 
 

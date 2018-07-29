@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-PROPixx flips image horizontally and vertically.
-
+[[PROPixx]] flips image horizontally and vertically.  
+  
 
 
 <<=====See also:=====

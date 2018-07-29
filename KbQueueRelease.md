@@ -1,18 +1,18 @@
 # [[KbQueueRelease]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
- KbQueueRelease([deviceIndex])
-
- Releases queue-associated resources; once called, KbQueueCreate
- must be invoked before using any of the other routines
-
- This routine is called automatically at clean-up (e.g., when 
- 'clear mex' is invoked and can be omitted expense of keeping 
- memory allocated and an additional thread running unnecesarily
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
- See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
-            KbQueueWait, KbQueueFlush, KbQueueRelease
+ [[KbQueueRelease]]([deviceIndex])  
+  
+ Releases queue-associated resources; once called, [[KbQueueCreate]]  
+ must be invoked before using any of the other routines  
+  
+ This routine is called automatically at clean-up (e.g., when   
+ 'clear mex' is invoked and can be omitted expense of keeping   
+ memory allocated and an additional thread running unnecesarily  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
+ See also: [[KbQueueCreate]], [[KbQueueStart]], [[KbQueueStop]], [[KbQueueCheck]],  
+            [[KbQueueWait]], [[KbQueueFlush]], [[KbQueueRelease]]  
 
 
 

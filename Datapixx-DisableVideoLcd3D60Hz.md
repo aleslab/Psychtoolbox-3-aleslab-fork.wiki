@@ -2,9 +2,9 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Return to normal pixel polarity inversion. See EnableVideoLcd3D60Hz for more
-information
-
+Return to normal pixel polarity inversion. See [[EnableVideoLcd3D60Hz]] for more  
+information  
+  
 
 
 <<=====See also:=====

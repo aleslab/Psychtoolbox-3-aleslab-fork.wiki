@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Clear the low-level library global error state.
-
+Clear the low-level library global error state.  
+  
 
 
 <<=====See also:=====

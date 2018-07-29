@@ -1,12 +1,12 @@
 # [[TouchQueueStop]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-TouchQueueStop(deviceIndex)
-
-Stops delivering touch events from the specified device to the 
-queue.
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
+[[TouchQueueStop]](deviceIndex)  
+  
+Stops delivering touch events from the specified device to the   
+queue.  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
 
 
 

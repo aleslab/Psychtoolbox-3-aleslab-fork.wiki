@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-LCD backlight LEDs are unaffected by DOUT system.
-
+LCD backlight [[LEDs]] are unaffected by DOUT system.  
+  
 
 
 <<=====See also:=====

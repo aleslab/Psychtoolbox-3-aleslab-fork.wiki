@@ -2,8 +2,8 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Returns Datapixx firmware revision.
-
+Returns Datapixx firmware revision.  
+  
 
 
 <<=====See also:=====

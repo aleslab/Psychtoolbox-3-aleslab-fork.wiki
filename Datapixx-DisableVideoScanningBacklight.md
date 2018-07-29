@@ -2,9 +2,9 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Sets the VIEWPixx LED backlight to remain on continuously. See
-EnableVideoScanningBacklight for more information
-
+Sets the [[VIEWPixx]] LED backlight to remain on continuously. See  
+[[EnableVideoScanningBacklight]] for more information  
+  
 
 
 <<=====See also:=====

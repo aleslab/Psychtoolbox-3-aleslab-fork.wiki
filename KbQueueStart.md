@@ -1,14 +1,14 @@
 # [[KbQueueStart]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-KbQueueStart([deviceIndex])
-
-Starts delivering keyboard events from the specified device to the 
-queue.
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
-           KbQueueWait, KbQueueFlush, KbQueueRelease
+[[KbQueueStart]]([deviceIndex])  
+  
+Starts delivering keyboard events from the specified device to the   
+queue.  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+  
+See also: [[KbQueueCreate]], [[KbQueueStart]], [[KbQueueStop]], [[KbQueueCheck]],  
+           [[KbQueueWait]], [[KbQueueFlush]], [[KbQueueRelease]]  
 
 
 

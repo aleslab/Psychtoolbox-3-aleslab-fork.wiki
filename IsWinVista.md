@@ -1,8 +1,8 @@
 # [[IsWinVista]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-IsWinVista - Return if this is a MS-Windows Vista OS or later.
-
+[[IsWinVista]] - Return if this is a MS-Windows Vista OS or later.  
+  
 
 
 

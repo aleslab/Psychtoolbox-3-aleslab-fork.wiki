@@ -2,9 +2,9 @@
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
 
-Call InitAudio one time before other Audio/Microphone routines to configure
-initial audio state.
-
+Call [[InitAudio]] one time before other Audio/Microphone routines to configure  
+initial audio state.  
+  
 
 
 <<=====See also:=====
