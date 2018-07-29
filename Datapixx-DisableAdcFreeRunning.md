@@ -1,7 +1,7 @@
 # [Datapixx('DisableAdcFreeRunning')](Datapixx-DisableAdcFreeRunning) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Disable free-running mode for the analog-to-digital converters. In free-running
 mode, the hardware ADC components convert continuously at the system's maximum
 possible rate of 200 kHz. When not in free-running mode, the hardware components

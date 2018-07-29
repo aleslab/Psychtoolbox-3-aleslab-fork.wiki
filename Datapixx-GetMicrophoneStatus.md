@@ -1,7 +1,7 @@
 # [Datapixx('GetMicrophoneStatus')](Datapixx-GetMicrophoneStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following audio input status information:
 -"source" is the audio input source:
    0: Has not been set yet via SetMicrophoneSource

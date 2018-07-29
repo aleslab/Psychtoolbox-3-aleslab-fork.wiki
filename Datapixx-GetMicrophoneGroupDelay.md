@@ -1,7 +1,7 @@
 # [Datapixx('GetMicrophoneGroupDelay')](Datapixx-GetMicrophoneGroupDelay) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns Datapixx Microphone IN group delay in seconds.
 This is the time between when a voltage appears at the "MIC IN" jack of the
 DATAPixx, and when an audio input schedule will acquire the voltage. Due to the

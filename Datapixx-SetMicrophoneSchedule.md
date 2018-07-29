@@ -1,7 +1,7 @@
 # [Datapixx('SetMicrophoneSchedule')](Datapixx-SetMicrophoneSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure a schedule for audio input acquisition.
 -"scheduleOnset" is the desired delay (in double precision seconds) between
 schedule initiation, and the first audio sample acquisition.

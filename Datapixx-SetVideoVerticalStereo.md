@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoVerticalStereo')](Datapixx-SetVideoVerticalStereo) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure doubling refresh rate to generate left/right eye images on successive
 frames.
 The Datapixx has an industry standard VESA mini-DIN-3 connector for driving

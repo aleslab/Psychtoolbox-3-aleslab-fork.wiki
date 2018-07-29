@@ -1,7 +1,7 @@
 # [PsychHID('Devices')](PsychHID-Devices) 
 ## [[Psychtoolbox]] &#8250; [[PsychHID]].{mex*,dll} subfunction
 
-%%
+
 Return a struct array describing each connected USB HID device.
 'deviceClass' optionally selects for the class of input device. This is not
 supported on all operating systems and will be silently ignored if unsupported.

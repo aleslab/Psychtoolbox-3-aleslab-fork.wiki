@@ -74,3 +74,13 @@ See also: GetSecs, GetSecsTick, GetTicks, WaitTicks, PAUSE.
   <code>%s</code>
 </div>
 
+., Ubuntu 7.1, offer the option of installing a special
+  low-latency soft-realtime (preempt) kernel for even higher timing
+  precision - or even a hard-realtime kernel like RTLinux or RTAI. This is
+  as easy as a few mouse clicks and waiting a few minutes!
+  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  
+  See also: GetSecs, GetSecsTick, GetTicks, WaitTicks, PAUSE.
+
+
+

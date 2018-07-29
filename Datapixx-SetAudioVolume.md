@@ -1,7 +1,7 @@
 # [Datapixx('SetAudioVolume')](Datapixx-SetAudioVolume) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set volume of audio playback. -"volume" can have two columns, or a single
 column. If it has two columns, then the first column specifies the volume of the
 Datapixx Audio Out 3.5mm stereo jack, and the second column specifies the volume

@@ -1,7 +1,7 @@
 # [Datapixx('EnableDoutDinLoopback')](Datapixx-EnableDoutDinLoopback) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Enable an internal loopback from the digital outputs to the digital inputs. This
 causes values programmed into the digital output bits to appear on the
 corresponding digital input bits. This convenient feature can be useful when

@@ -1,7 +1,7 @@
 # [Datapixx('EnableAudioLoopback')](Datapixx-EnableAudioLoopback) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Enable an internal loopback from the audio outputs to the audio inputs. This
 causes sound currently playing on the audio output system to be acquired on the
 audio input system. This convenient feature can be useful when developing audio

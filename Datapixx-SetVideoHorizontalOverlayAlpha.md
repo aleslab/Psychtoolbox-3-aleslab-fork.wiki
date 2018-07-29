@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoHorizontalOverlayAlpha')](Datapixx-SetVideoHorizontalOverlayAlpha) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Horizontal overlay causes the left and right halves of the video frame to be
 treated as two separate images which are composited, or blended. The resulting
 blended image is then stretched to fill the entire display. As an example, if

@@ -1,7 +1,7 @@
 # [Datapixx('SetAudioSchedule')](Datapixx-SetAudioSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure a schedule for autonomous audio waveform playback.
 -"scheduleOnset" is the desired delay (in double precision seconds) between
 schedule initiation, and when the first audio waveform sample is played.

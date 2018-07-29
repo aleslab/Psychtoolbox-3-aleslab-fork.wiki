@@ -1,7 +1,7 @@
 # [Datapixx('SetAdcSchedule')](Datapixx-SetAdcSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure a schedule for autonomous ADC analog signal acquisition.
 -"scheduleOnset" is the desired delay (in double precision seconds) between
 schedule initiation, and the first ADC sample acquisition.

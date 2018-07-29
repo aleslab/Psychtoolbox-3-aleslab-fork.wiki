@@ -1,7 +1,7 @@
 # [Datapixx('GetAudioStatus')](Datapixx-GetAudioStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following audio status information:
 -"scheduleRunning" is 1 if audio waveform playback schedule is currently
 running, or 0 if stopped.

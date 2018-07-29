@@ -1,7 +1,7 @@
 # [Datapixx('SetDinLog')](Datapixx-SetDinLog) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure digital input transition logging. The log reports rising and falling
 edges of the digital inputs, with associated timetags, and is the best way to
 monitor button box responses or read parallel port data.

@@ -1,7 +1,7 @@
 # [Datapixx('SetDacSchedule')](Datapixx-SetDacSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure a schedule for autonomous DAC waveform playback.
 -"scheduleOnset" is the desired delay (in double precision seconds) between
 schedule initiation, and when the first waveform sample is sent to the DACs.

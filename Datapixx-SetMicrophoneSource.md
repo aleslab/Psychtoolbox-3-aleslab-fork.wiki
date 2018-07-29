@@ -1,7 +1,7 @@
 # [Datapixx('SetMicrophoneSource')](Datapixx-SetMicrophoneSource) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set Datapixx audio input source.
 -"source" can take on one of two integer values:
    1: Microphone

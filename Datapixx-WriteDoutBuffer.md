@@ -1,7 +1,7 @@
 # [Datapixx('WriteDoutBuffer')](Datapixx-WriteDoutBuffer) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Download digital output data from local host to a Datapixx internal digital
 waveform buffer. Digital output waveforms can be used to generate complex
 triggering sequences and any other arbitrary digital waveforms. -"bufferData" is

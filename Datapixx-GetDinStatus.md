@@ -1,7 +1,7 @@
 # [Datapixx('GetDinStatus')](Datapixx-GetDinStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following digital input status information:
 -"doutDinLoopback" is 1 if digital inputs are driven internally by digital
 outputs, or 0 if digital inputs report real inputs from db-25 connector.

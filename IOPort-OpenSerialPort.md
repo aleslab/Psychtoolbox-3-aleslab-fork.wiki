@@ -1,13 +1,13 @@
-""# [[OpenSerialPort IOPort('OpenSerialPort')]]
-# [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
+# [IOPort('OpenSerialPort')](IOPort-OpenSerialPort) 
+## [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
 
-Usage |:--- |`[handle, errmsg] = IOPort('OpenSerialPort', port [, configString]);` |%%
+
 Open a serial port device, return a 'handle' to it.
 If a port can't be opened, the function will abort with error, unless the level
 of verbosity is set to zero, in which case the function will silently fail, but
 return an invalid (negative) handle to signal the failure to the calling script.
 The optional return argument 'errmsg' contains a text string which is either
-empty on success, or contains a descriptive error message.
+empty on success, or contains a descriptive error message. 
 'port' is usually a name string that defines the serial port device to open. On
 MS-Windows this could be, e.g., 'COM1' or 'COM2' etc. On Apple OS/X, it is the
 path to a BSD device file, e.g., '/dev/cu.usbserial-FT3Z95V5' for a
@@ -80,7 +80,7 @@ more than that time elapses between send/reception of two consecutive bytes or
 if the total amount of time exceeds the number of bytes, times the interbyte
 timeout value. A value of zero means not to use any timeout, in which case a
 blocking read or write may take forever. If a timeout occurs, the read or write
-operation will be aborted.
+operation will be aborted. 
 Granularity of timeout settings is 100 msecs on OS/X and Linux, 1 msec on
 Windows, all values are rounded to the closest value matching that granularity.
 The minimal timeout is 100 msecs on OS/X and Linux, about 6 msecs on Windows.
@@ -127,10 +127,10 @@ ReadFilterFlags=0 -- Special flags to specify certain post-processing operations
 on read input data.
 \* A setting of 1 will enable special filtering for serial input data from the
 CMU or PST response button boxes.   Redundant data bytes received will be
-discarded - only bytes that are different from their predecessor are stored.
+discarded - only bytes that are different from their predecessor are stored.  
 All read data has a 4-Byte 32 bit count of total bytes read and a 4-Byte count
 of sampling delta in microseconds attached.   You should set 'readGranularity' =
-9 for best effect with the CMU or PST button boxes or compatible devices.
+9 for best effect with the CMU or PST button boxes or compatible devices. 
 \* A setting of 2 will filter out CR and LF character codes 10 and 13 from the
 inputstream.
 \* A setting of 4 will implement simple line-buffering for async reads: Read up
@@ -139,5 +139,10 @@ encountered, whatever comes first. Zero-Pad to full 'readGranularity' bytes in
 any case.   Read timestamps in this line-buffered mode correspond to the
 reception of the first byte of a line, not the last one!
 
+
+
+
+
 <<=====See also:=====
-'CloseAll'<<""
+'CloseAll'
+<<

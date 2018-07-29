@@ -1,7 +1,7 @@
 # [Datapixx('GetAudioGroupDelay')](Datapixx-GetAudioGroupDelay) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns Datapixx Audio OUT group delay in seconds.
 This is the time between when a schedule sends a data sample to the CODEC, and
 when that sample has greatest output at the "Audio OUT" jack of the Datapixx.

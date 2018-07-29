@@ -1,7 +1,7 @@
 # [Datapixx('SetDacVoltages')](Datapixx-SetDacVoltages) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set the voltages for a list of DAC channels. -"channelVoltagePairs" is a list of
 DAC channels and their associated voltages; eg: Datapixx('SetDacVoltages', [0
 2.5 3 -2.5]) would set DAC channel 0 to +2.5V and DAC channel 3 to -2.5V. A 2D

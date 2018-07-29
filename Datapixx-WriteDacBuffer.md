@@ -1,7 +1,7 @@
 # [Datapixx('WriteDacBuffer')](Datapixx-WriteDacBuffer) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Download DAC data from local host to a Datapixx internal waveform buffer.
 -"bufferData" is a 2D matrix of DAC waveform voltages. Each row of the matrix
 contains the sample data for one DAC channel. Each column of the matrix contains

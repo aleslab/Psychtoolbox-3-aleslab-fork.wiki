@@ -1,7 +1,7 @@
 # [Datapixx('StartDacSchedule')](Datapixx-StartDacSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Start running a DAC waveform playback schedule. The actual hardware schedule
 will be initiated by the next RegWr\* command, and then the first waveform sample
 will hit the DACs after the scheduleOnset specified in SetDacSchedule.

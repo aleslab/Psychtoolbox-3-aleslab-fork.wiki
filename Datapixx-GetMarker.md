@@ -1,7 +1,7 @@
 # [Datapixx('GetMarker')](Datapixx-GetMarker) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns double precision seconds when SetMarker was last executed.
 
 

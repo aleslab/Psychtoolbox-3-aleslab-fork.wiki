@@ -1,7 +1,7 @@
 # [Datapixx('EnableDacAdcLoopback')](Datapixx-EnableDacAdcLoopback) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Enable an internal loopback from the DAC outputs to the ADC inputs. This causes
 voltages programmed into the DAC output channels to appear on the ADC input
 channels. This convenient feature can be useful when developing analog

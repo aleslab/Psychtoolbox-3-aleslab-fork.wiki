@@ -1,7 +1,7 @@
 # [Datapixx('EnableDoutButtonSchedules')](Datapixx-EnableDoutButtonSchedules) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Normally digital output schedules are initiated via calls to StartDoutSchedule.
 EnableDoutButtonSchedules causes the DATAPixx to automatically initiate a
 digital output schedule whenever a falling edge on one of the digital inputs has

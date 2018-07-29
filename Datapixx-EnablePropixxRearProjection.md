@@ -1,7 +1,7 @@
 # [Datapixx('EnablePropixxRearProjection')](Datapixx-EnablePropixxRearProjection) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 PROPixx flips image horizontally.
 
 

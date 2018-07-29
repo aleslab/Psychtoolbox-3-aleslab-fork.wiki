@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoMode')](Datapixx-SetVideoMode) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set Datapixx video processing mode.
 The Datapixx inputs digital DVI data, and outputs analog video. The video "mode"
 determines how the digital data is converted to analog RGB. mode can take on one

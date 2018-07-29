@@ -1,7 +1,7 @@
 # [Datapixx('StartDoutSchedule')](Datapixx-StartDoutSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Start running a digital output waveform playback schedule. The actual hardware
 schedule will be initiated by the next RegWr\* command, and then the first
 waveform sample will hit the digital outputs after the scheduleOnset specified

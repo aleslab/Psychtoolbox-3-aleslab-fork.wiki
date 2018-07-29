@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoClut')](Datapixx-SetVideoClut) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Send a 256 row \* 3 column color lookup table to the Datapixx.
 The three columns contain the red, green, and blue components respectively. The
 data are in the range 0-1, and map to the Datapixx 16-bit video DAC values, with

@@ -1,7 +1,7 @@
 # [Datapixx('GetDoutNumBits')](Datapixx-GetDoutNumBits) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns number of digital output bits in the Datapixx. Currently the Datapixx
 has 24 digital outputs. 16 of the digital outputs can be scheduled at up to 1
 MHz for generation of precision digital waveforms. Digital outputs can also be

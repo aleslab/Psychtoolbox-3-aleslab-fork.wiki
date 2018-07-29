@@ -1,7 +1,7 @@
 # [Datapixx('SetTouchpixxStabilizeDuration')](Datapixx-SetTouchpixxStabilizeDuration) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set duration in seconds that TOUCHPixx panel coordinates must be stable before
 being recognized as a touch in GetTouchpixxCoordinates. Touching a resistive
 panel very lightly with a soft object (eg: finger) can cause some jitter in the

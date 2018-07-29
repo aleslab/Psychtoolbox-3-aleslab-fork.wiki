@@ -47,3 +47,21 @@ mark "?". E.g. for 'OpenSerialPort', try either of these equivalent forms:
   <code>%s</code>
 </div>
 
+Port]] only provides
+  unified support for accessing the serial ports of your computer. All
+  other functions and device classes will be added in future releases of
+  the driver.
+ 
+  Usage: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+ 
+  [[IOPort]] has many functions; type "[[IOPort]]" for a list:
+    [[IOPort]]
+ 
+  For explanation of any particular [[IOPort]] function, just add a question
+  mark "?". E.g. for 'OpenSerialPort', try either of these equivalent forms:
+    [[IOPort]]('OpenSerialPort?')
+    [[IOPort]] OpenSerialPort?
+ 
+
+
+

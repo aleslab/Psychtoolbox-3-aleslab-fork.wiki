@@ -1,7 +1,7 @@
 # [Datapixx('WriteAudioBuffer')](Datapixx-WriteAudioBuffer) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Download audio data from local host to a Datapixx internal waveform buffer.
 -"bufferData" is a 2D matrix of audio waveform data in the range -1 to +1. The
 first row of the matrix contains data for the left ear, and the second row

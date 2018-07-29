@@ -1,7 +1,7 @@
 # [Datapixx('EnableTouchpixx')](Datapixx-EnableTouchpixx) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Enable the TOUCHPixx touch panel hardware subsystem. The TOUCHPixx is a 5-wire
 resistive touch panel. It is driven by a custom hardware controller designed by
 VPixx Technologies. The controller polls the panel at more than 5kHz waiting for

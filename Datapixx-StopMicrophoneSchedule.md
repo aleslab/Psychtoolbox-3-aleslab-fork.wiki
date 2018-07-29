@@ -1,7 +1,7 @@
 # [Datapixx('StopMicrophoneSchedule')](Datapixx-StopMicrophoneSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Stop running an audio acquisition schedule. The actual hardware schedule will be
 terminated by the next RegWr\* command.
 Note that if maxScheduleFrames was assigned a non-0 value in

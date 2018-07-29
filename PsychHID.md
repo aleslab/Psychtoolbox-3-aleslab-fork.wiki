@@ -49,7 +49,7 @@ usbHandle = PsychHID('OpenUSBDevice', vendorID, deviceID [, configurationId=0])
 PsychHID('CloseUSBDevice' [, usbHandle])  
 outData = PsychHID('USBControlTransfer', usbHandle, bmRequestType, bRequest, wValue, wIndex, wLength, inData)  
   
-%%
+
   returnValues=PsychHID(subcommand, arg1 [,arg2] ...)
    
   OSX, Linux, Windows with GNU/Octave or Matlab version R2007a and later:

@@ -1,7 +1,7 @@
-""# [[Read IOPort('Read')]]
-# [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
+# [IOPort('Read')](IOPort-Read) 
+## [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
 
-Usage |:--- |`[data, when, errmsg] = IOPort('Read', handle [, blocking=0] [, amount]);` |%%
+
 Read data from device, specified by 'handle'.
 Returned 'data' will be a row vector of read data bytes. 'when' will be a
 receive timestamp of when the data read was complete. 'errmsg' will be a human
@@ -19,5 +19,7 @@ help for 'OpenSerialPort' for description). In some situations, the read
 function may return less data than requested, e.g., in specific error cases,
 where a read could only get partially satisfied.
 
+
 <<=====See also:=====
-'Write', 'OpenSerialPort', 'ConfigureSerialPort'<<""
+'Write', 'OpenSerialPort', 'ConfigureSerialPort'
+<<

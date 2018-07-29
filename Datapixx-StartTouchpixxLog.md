@@ -1,7 +1,7 @@
 # [Datapixx('StartTouchpixxLog')](Datapixx-StartTouchpixxLog) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Start logging TOUCHPixx touch panel activity. The TOUCHPixx controller polls the
 panel at more than 5kHz waiting for a panel press. When a panel press is
 detected, a touch timetag is stored with the x,y coordinates into the log buffer

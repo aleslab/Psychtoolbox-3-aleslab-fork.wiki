@@ -1,7 +1,7 @@
 # [Datapixx('GetTouchpixxStatus')](Datapixx-GetTouchpixxStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following TOUCHPixx touch panel status
 information:
 -"enabled" is 1 if TOUCHPixx touch panel hardware is present and enabled.

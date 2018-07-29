@@ -1,7 +1,7 @@
 # [Datapixx('GetTouchpixxCoordinates')](Datapixx-GetTouchpixxCoordinates) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns 2-element vector containing TOUCHPixx x/y location currently being
 touched. Each of the x/y coordinates ranges from 0 to 1. The coordinate space
 origin is the top-left corner of the touch panel. If the panel is not currently

@@ -1,7 +1,7 @@
 # [Datapixx('StartAudioSchedule')](Datapixx-StartAudioSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Start running an audio waveform playback schedule. The actual hardware schedule
 will be initiated by the next RegWr\* command, and then the first waveform sample
 will play after the scheduleOnset specified in SetAudioSchedule.

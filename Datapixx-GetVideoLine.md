@@ -1,7 +1,7 @@
 # [Datapixx('GetVideoLine')](Datapixx-GetVideoLine) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Upload pixels from Datapixx internal video receiver line buffer to local host.
 The pixels uploaded are from the start of the top raster line of the most recent
 video frame.

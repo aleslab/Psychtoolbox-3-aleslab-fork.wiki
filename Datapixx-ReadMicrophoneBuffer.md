@@ -1,7 +1,7 @@
 # [Datapixx('ReadMicrophoneBuffer')](Datapixx-ReadMicrophoneBuffer) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Upload audio input data from a Datapixx internal acquisition buffer to the local
 host.
 -"numFrames" is the number of acquired frames to upload. In a streaming

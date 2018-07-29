@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoPixelSyncLine')](Datapixx-SetVideoPixelSyncLine) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure pixel sync raster line operation.
 Register cache writes to the Datapixx can be delayed until a user-specified
 pixel sequence occurs. This allows signal input or output to be synchronized to

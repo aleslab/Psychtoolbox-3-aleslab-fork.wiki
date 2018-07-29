@@ -1,7 +1,7 @@
 # [Datapixx('SetPropixxDlpSequenceProgram')](Datapixx-SetPropixxDlpSequenceProgram) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Set PROPixx DLP sequencer.
 The PROPixx uses an LED light engine to illuminate a DLP imaging chip. The
 specified "program" determines how video bit planes drive the LEDs and DLP

@@ -1,7 +1,7 @@
 # [Datapixx('EnableVideoLcd3D60Hz')](Datapixx-EnableVideoLcd3D60Hz) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Liquid crystal displays can exhibit an artifact when presenting 2 static images
 on alternating video frames, such as with frame-sequencial 3D. The origin of
 this artifact is related to LCD pixel polarity inversion. The optical

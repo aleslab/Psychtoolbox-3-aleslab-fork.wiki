@@ -1,7 +1,7 @@
 # [Datapixx('ReadTouchpixxLog')](Datapixx-ReadTouchpixxLog) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Upload TOUCHPixx touch panel activity from a Datapixx internal log buffer to the
 local host.
 -"numFrames" is the number of frames to upload, and should not exceed

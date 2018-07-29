@@ -1,7 +1,7 @@
 # [Datapixx('GetDacStatus')](Datapixx-GetDacStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following DAC status information:
 -"scheduleRunning" is 1 if DAC waveform playback schedule is currently running,
 or 0 if stopped.

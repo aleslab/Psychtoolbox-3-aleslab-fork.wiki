@@ -1,7 +1,7 @@
 # [Datapixx('RegWrRdPixelSync')](Datapixx-RegWrRdPixelSync) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Write local register cache modifications to Datapixx when the specified pixel
 sequence appears on the video display, then read back Datapixx register snapshot
 to local cache. This is a good way to write Datapixx registers with microsecond

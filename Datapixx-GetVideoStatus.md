@@ -1,7 +1,7 @@
 # [Datapixx('GetVideoStatus')](Datapixx-GetVideoStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following video status information:
 -"horizontalResolution" is the number of visible pixels in one horizontal scan
 line

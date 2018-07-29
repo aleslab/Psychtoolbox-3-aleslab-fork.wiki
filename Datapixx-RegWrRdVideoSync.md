@@ -1,7 +1,7 @@
 # [Datapixx('RegWrRdVideoSync')](Datapixx-RegWrRdVideoSync) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Write local register cache modifications to Datapixx at leading edge of next
 video vertical sync pulse, then read back Datapixx register snapshot to local
 cache. This is a good way to write Datapixx registers with microsecond

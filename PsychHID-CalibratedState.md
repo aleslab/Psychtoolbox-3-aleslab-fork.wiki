@@ -1,7 +1,7 @@
 # [PsychHID('CalibratedState')](PsychHID-CalibratedState) 
 ## [[Psychtoolbox]] &#8250; [[PsychHID]].{mex*,dll} subfunction
 
-%%
+
 Return the calibrated immediate state of the specified element on the specified
 device. Elements states have both a nominal and an actual range.  For joysticks
 and other rotary elements the actual range of reported state values is smaller

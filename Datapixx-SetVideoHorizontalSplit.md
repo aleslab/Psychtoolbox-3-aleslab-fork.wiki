@@ -1,7 +1,7 @@
 # [Datapixx('SetVideoHorizontalSplit')](Datapixx-SetVideoHorizontalSplit) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 The Datapixx has two independant analog video outputs, VGA1 and VGA2. There are
 two ways in which these dual video outputs can be driven. In "mirror" mode, the
 two outputs receive the same image. This could allow a tester to have his own

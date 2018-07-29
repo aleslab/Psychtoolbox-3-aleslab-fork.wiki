@@ -1,7 +1,7 @@
 # [Datapixx('GetAdcStatus')](Datapixx-GetAdcStatus) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Returns a struct containing the following ADC status information:
 -"dacAdcLoopback" is 1 if ADC inputs are driven internally by DAC outputs, or 0
 if ADC inputs report real analog inputs.

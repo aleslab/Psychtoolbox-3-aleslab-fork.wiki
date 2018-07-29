@@ -1,7 +1,7 @@
 # [Datapixx('SetDoutSchedule')](Datapixx-SetDoutSchedule) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Configure a schedule for autonomous TTL digital output waveform playback.
 Digital output schedules drive bits DOUT0-DOUT15 on the "Digital OUT" db-25
 connector. Digital output waveforms can be used to generate complex triggering

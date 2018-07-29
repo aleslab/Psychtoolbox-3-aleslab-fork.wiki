@@ -161,7 +161,7 @@ error = Datapixx('[GetError](Datapixx-GetError)');
 Datapixx('[ClearError](Datapixx-ClearError)');  
 Datapixx('[Reset](Datapixx-Reset)');  
   
-%%
+
   Datapixx is a MEX file for precise control of the DataPixx device from
   VPixx Technologies. It has many functions; type "Datapixx" for a list:
     Datapixx

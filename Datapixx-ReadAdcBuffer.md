@@ -1,7 +1,7 @@
 # [Datapixx('ReadAdcBuffer')](Datapixx-ReadAdcBuffer) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Upload ADC data from a Datapixx internal acquisition buffer to the local host.
 -"numFrames" is the number of acquired frames to upload. In a streaming
 application, numFrames should not exceed newBufferFrames returned by

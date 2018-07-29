@@ -1,7 +1,7 @@
-""# [[Write IOPort('Write')]]
-# [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
+# [IOPort('Write')](IOPort-Write) 
+## [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
 
-Usage |:--- |`[nwritten, when, errmsg, prewritetime, postwritetime, lastchecktime] = IOPort('Write', handle, data [, blocking=1]);` |%%
+
 Write data to device, specified by 'handle'.
 'data' must be a vector of data items to write, or a matrix (in which case data
 in the matrix will be transmitted in column-major order, ie., first the first
@@ -29,6 +29,9 @@ The following three timestamps are for low-level debugging and special purpose:
 'prewritetime' A timestamp taken immediately before submitting the write
 request. 'postwritetime' A timestamp taken immediately after submitting the
 write request. 'lastchecktime' A timestamp taken at the time of last check for
-write completion if applicable.
+write completion if applicable. 
 
-""
+
+<<=====See also:=====
+
+<<

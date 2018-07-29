@@ -1,7 +1,7 @@
 # [Datapixx('RegWrRd')](Datapixx-RegWrRd) 
 ## [[Psychtoolbox]] &#8250; [[Datapixx]].{mex*,dll} subfunction
 
-%%
+
 Write local register cache modifications to Datapixx immediately, then read back
 Datapixx register snapshot to local cache. All Datapixx Set\* functions do fast
 writes to a local register cache on the host, and all Datapixx Get\* functions do
