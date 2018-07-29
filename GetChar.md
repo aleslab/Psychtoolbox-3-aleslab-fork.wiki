@@ -57,7 +57,7 @@ valid timestamp, but all other fields will be meaningless.
 
 GetChar and CharAvail are character-oriented (and slow), whereas KbCheck
 and KbWait are keypress-oriented (and fast). If only a meta key (like
-<option> or <shift>) was hit, KbCheck will return true, because a key was
+<option\> or <shift\>) was hit, KbCheck will return true, because a key was
 pressed, but CharAvail will return false, because no character was
 generated. See KbCheck.
 
@@ -86,10 +86,10 @@ operating system is bundled with a different Java version, so some Matlab
 versions may be reliable with respect to GetChars timing, whereas others
 are not.
 
----> If precise timing of the keypress is important, use KbCheck or
+---\> If precise timing of the keypress is important, use KbCheck or
 KbWait or KbQueueXXX functions or KbEventGet for consistent results!
 
-# OS X / Windows-XP / Linux with Matlab and Java enabled
+OS X / Windows-XP / Linux with Matlab and Java enabled: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 JAVA PATH: The GetChar implementation for Matlab is based on Java.
 Therefore, the Psychtoolbox subfolder PsychJava must be added to Matlabs
@@ -127,14 +127,12 @@ KbWait
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/GetChar.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/GetChar.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/GetChar.m</code>
+  <code>%s</code>
 </div>
-""
 

@@ -14,13 +14,13 @@ arguments are accepted:
 [, win][, sx][, sy][, xalign][, yalign][, transform][, winRect]
 
 example call:
-DrawFormattedText2('test text', 'win',window_pointer,'baseColor',[255 0 0])
+DrawFormattedText2('test text', 'win',window\_pointer,'baseColor',[255 0 0])
 
 Draws a string of text 'tstring' into Psychtoolbox window 'win'. Allows
 some formatting and precise positioning. Only works with the FTGL-based
 text plugin (see help DrawTextPlugin), activate it with
 [[Screen]]('[[Preference]]','TextRenderer', 1);
-This function is _not_ made to be fast. Test carefully if you want it to
+This function is \_not\_ made to be fast. Test carefully if you want it to
 work within a screen refresh if you throw a lot of text at it.
 
 The text string 'tstring' may contain newline characters '\n'.
@@ -32,37 +32,37 @@ changes the formatting of the text from that point onward. Tags do not
 need to be closed. At the exit of the function, the state of the font
 renderer (font, text size, etc) is reset to the state upon function entry
 or the state stored in the cache if drawing from cache.
-- <i>:                toggles italicization
-- <b>:                toggles bolding
-- <u>:                toggles underlining
-- <color=colorFmt>    switches to a new color
-- <font=name>         switches to a new font
-- <size=number>       switches to a new font size
-The <i>, <b> and <u> tags toggle whether text is italicized, bolded or
+- <i\>:                toggles italicization
+- <b\>:                toggles bolding
+- <u\>:                toggles underlining
+- <color=colorFmt\>    switches to a new color
+- <font=name\>         switches to a new font
+- <size=number\>       switches to a new font size
+The <i\>, <b\> and <u\> tags toggle whether text is italicized, bolded or
 underlined and remain active (possibly until the end of the input string)
-until the same <i>, <b> or <u> tag is encountered again.
-The <color>, <font> and <size> tags can be provided empty (i.e., without
+until the same <i\>, <b\> or <u\> tag is encountered again.
+The <color\>, <font\> and <size\> tags can be provided empty (i.e., without
 argument), in which case they cause to revert back to the color, font or
 size active before the previous switch. Multiple of these in a row go
 back further in history (until start color, font, size is reached).
-To escape a tag, prepend it with a slash, e.g., /<color>. If you want a
-slash right in front of a tag, escape it by making it a double /:""
-//""<color>. No other slashes should be escaped.
-<color>'s argument can have one of two formats, it can either be a
+To escape a tag, prepend it with a slash, e.g., /<color\>. If you want a
+slash right in front of a tag, escape it by making it a double /:
+//<color\>. No other slashes should be escaped.
+<color\>'s argument can have one of two formats, it can either be a
 hexadecimal string (HEX), or a comma-separated floating point array
 (FPN). If a HEX input is provided, it should encode colors using a 1, 2,
 6 or 8 hexadecimal digit string. If 1 or 2 digits are provided, this is
 interpreted as a grayscale value. 6 hexadecimal digits are interpreted as
 R, G and B values (2 digits each). 8 digits further includes an alpha
 value. Using the HEX values, color values range from 0 to 255. Example:
-<color=ff0000> changes the text color to red (ff corresponds to 255). The
+<color=ff0000\> changes the text color to red (ff corresponds to 255). The
 FPN format consists of 1, 3 or 4 comma separated floating point color
 values (luminance, RGB, or RGBA) that can take on any value, but will be
 processed according to the current color settings for the window as
 indicated by [[Screen]]('ColorRange'). Typically, the values provided will
 range from 0.0--1.0 per component. Floating point values should include
 the decimal point to ensure that single element FPN values are parsed
-correctly. Examples: <color=1.,0.,0.> and <color=.5>. If a floating point
+correctly. Examples: <color=1.,0.,0.\> and <color=.5\>. If a floating point
 value is specified but [[Screen]]('ColorRange') returns 255, indicating 8bit
 color values are used for the window, the floating point color values
 provided are automatically scaled and rounded to the 0-255 range. If the
@@ -72,7 +72,7 @@ values are automatically converted to the 0.0-1.0 range.
 A size/font command before a newline can change the height of the line on
 which it occurs. So if you want to space two words 'test' and 'text'
 vertically by white space equivalent to an 80pts line, use:
-'test\n<size=80>\n<size>text'. There is an empty line between the two new
+'test\n<size=80\>\n<size\>text'. There is an empty line between the two new
 lines, and the size=80 says that this line has height of 80pts in the
 selected font.
 
@@ -101,7 +101,7 @@ bounding box; and if 'right', all lines are aligned to the right of the
 bounding box. Justification options are currently not supported.
 
 'baseColor' is the color in which the text will be drawn (until changed
-by a <color> format call. This is also the color that will remain active
+by a <color\> format call. This is also the color that will remain active
 after invocation of this function.
 
 'wrapat', if provided, will automatically break text strings longer than
@@ -128,7 +128,7 @@ supported:
 example {'translate',[100 0],'rotate',45} first translates text by 100
 pixels, then rotates it by 45 degree clockwise. Note that the order of
 operations is important. The above is equal to
-{'rotate',45,'translate',100*sqrt([2 2])/2}. Advanced note: for OpenGL
+{'rotate',45,'translate',100\*sqrt([2 2])/2}. Advanced note: for OpenGL
 transform are applied in the reverse order from how they're specified.
 That is not the case for this interface, transform are applied in the
 order specified.
@@ -167,7 +167,7 @@ works as described above, specifying the rect to which 'xalign' and
 'yalign' apply.
 
 
-# Return variables:
+### Return variables:
 
 The function returns the new (nx, ny) position of the text drawing cursor
 and the bounding rectangle 'textbounds' of the drawn string. (nx,ny) can
@@ -204,7 +204,7 @@ One difference in the return values from this function and
 DrawFormattedText is that the new (nx, ny) position of the text drawing
 cursor output is the baseline of the text. So to use (nx,ny) as the new
 start position for connecting further text strings, you need to draw
-these strings with yPositionIsBaseline""==""true. Another difference is that
+these strings with yPositionIsBaseline==true. Another difference is that
 the returned textbounds bounding box includes the height of an empty line
 at the end if the input string ended with a carriage return.
 DrawFormattedText only moved (nx,ny) but did not include the empty line
@@ -212,7 +212,7 @@ in the bounding box. The empty line is also taken into account when
 centering text
 
 
-# Further Notes:
+### Further Notes:
 
 Please note that while positioning and bounding boxes are pixel accurate
 with the fonts tested during development, i cannot guarantee this is the
@@ -231,9 +231,9 @@ drawn, but clipped away. This allows to draw multi-page text (multiple
 screen heights) without too much loss of drawing speed. If you find the
 clipping to interfere with text layout of exotic texts/fonts at exotic
 sizes and formatting, you can define the global variable...
-global ptb_drawformattedtext2_disableClipping;
+global ptb\_drawformattedtext2\_disableClipping;
 ... and set it like this ...
-ptb_drawformattedtext2_disableClipping = 1;
+ptb\_drawformattedtext2\_disableClipping = 1;
 ... to disable the clipping.
 
 Regardless of the clipping setting, the optional 3rd return parameter
@@ -244,14 +244,12 @@ See DrawFormattedText2Demo for a usage example.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/DrawFormattedText2.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/DrawFormattedText2.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/DrawFormattedText2.m</code>
+  <code>%s</code>
 </div>
-""
 

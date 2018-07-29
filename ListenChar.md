@@ -43,7 +43,7 @@ collection. Use of KbEventAvail and KbEventGet is often more convenient,
 more flexible and subject to less restrictions and gotchas than use of
 GetChar et al.
 
-# Some of the restrictions and caveats:
+### Some of the restrictions and caveats:
 
 1. Works very well with Matlab and its Java based GUI enabled on Linux
 and MacOSX, as well as on WindowsXP and earlier versions of Windows.
@@ -93,21 +93,20 @@ separately at least on Linux and OSX.
 
 
 For further explanation see help for "GetChar".  
-----
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: GetChar
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/ListenChar.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/ListenChar.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/ListenChar.m</code>
+  <code>%s</code>
 </div>
-""
 

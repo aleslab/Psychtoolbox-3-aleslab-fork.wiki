@@ -16,8 +16,8 @@ driver. It uses PsychPortAudio's most basic functionality to achieve
 low-timing precision mode, so [[Snd]]()'s audio playback timing will likely
 be very unreliable.
 
-Alternatively you can create an empty file named 'Snd_use_oldstyle.txt' in
-the PsychtoolboxConfigDir() folder, ie., [PsychtoolboxConfigDir 'Snd_use_oldstyle.txt']
+Alternatively you can create an empty file named '[[Snd]]\_use\_oldstyle.txt' in
+the PsychtoolboxConfigDir() folder, ie., [PsychtoolboxConfigDir '[[Snd]]\_use\_oldstyle.txt']
 This will enable the old-style implementation of [[Snd]](), which is equally
 shoddy and works as follows:
 
@@ -87,7 +87,7 @@ it to the Matlab SOUND command.  SOUND (and therefore [[Snd]] also) obeys the
 specified sampleSize value, either 8 or 16, only if it is supported by
 your computer hardware.
 
-[[Snd]]('Play',sin(0:10000)); % play 22 KHz/(2*pi)=3.5 kHz tone
+[[Snd]]('Play',sin(0:10000)); % play 22 KHz/(2\*pi)=3.5 kHz tone
 [[Snd]]('Play',[sin(1:20000) zeros(1,10000);zeros(1,10000) sin(1:20000)]); % stereo
 [[Snd]]('Wait');                % wait until end of all sounds currently in channel
 [[Snd]]('Quiet');               % stop the sound and flush the queue
@@ -116,14 +116,12 @@ See also PsychPortAudio, [[Beeper]], AUDIOPLAYER, PLAY, MakeBeep, READSND, and W
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/Snd.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/Snd.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/Snd.m</code>
+  <code>%s</code>
 </div>
-""
 

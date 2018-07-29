@@ -30,26 +30,26 @@ you start timing. MEX files stay loaded until you flush the MEX files
 (e.g. by changing directory or calling CLEAR MEX). M files and variables
 stay in memory until you clear them.
 
-# OS X
+OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 WaitSecs always uses the high-precision uptime clock.  It sleeps the main
 MATLAB thread for the given wait period, surrendering CPU time to other
 processes while waiting.  WaitSecs is now safe to use at any priority
 setting.  
 
-WaitSecs ignores the OX MATLAB <ctrl>-C break key sequenece.
+WaitSecs ignores the OX MATLAB <ctrl\>-C break key sequenece.
 
-# WINDOWS
+WINDOWS:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 WaitSecs uses  Windows QueryPerformanceCounter() call which, in turn, 
 reads a high-performance hardware counter in Pentium and better CPUs.
 
-WaitSecs ignores the Win MATLAB <ctrl>-C break key sequenece.
+WaitSecs ignores the Win MATLAB <ctrl\>-C break key sequenece.
 
-# Linux
+Linux: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 WaitSecs always uses the POSIX realtime high-precision timing facilities
-(clock_nanosleep(CLOCK_RT,...)). It sleeps the main MATLAB thread for the
+(clock\_nanosleep(CLOCK\_RT,...)). It sleeps the main MATLAB thread for the
 given wait period, surrendering CPU time to other processes while waiting.
 WaitSecs is now safe to use at any priority setting.
 
@@ -58,21 +58,19 @@ distros, e.g., Ubuntu 7.1, offer the option of installing a special
 low-latency soft-realtime (preempt) kernel for even higher timing
 precision - or even a hard-realtime kernel like RTLinux or RTAI. This is
 as easy as a few mouse clicks and waiting a few minutes!
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: GetSecs, GetSecsTick, GetTicks, WaitTicks, PAUSE.
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/WaitSecs.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/WaitSecs.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/WaitSecs.m</code>
+  <code>%s</code>
 </div>
-""
 

@@ -26,7 +26,7 @@ Of course if your stimulus is too complex to be finished with drawing
 until 'when' then [[Screen]]('[[Flip]]') will miss the deadline and this
 prediction will be wrong.
 
-# Accuracy of prediction:
+### Accuracy of prediction:
 
 On Linux with FOSS graphics drivers on Intel, AMD and NVidia hardware,
 and some dedicated SoC's, precision should be accurate to the low usecs
@@ -42,14 +42,12 @@ bit too early.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/PredictVisualOnsetForTime.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/PredictVisualOnsetForTime.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/PredictVisualOnsetForTime.m</code>
+  <code>%s</code>
 </div>
-""
 

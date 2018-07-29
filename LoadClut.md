@@ -6,7 +6,7 @@
 Load the hardware color lookup table (CLUT) of a video screen. It uses
 [[Screen]]('LoadCLUT'), as appropriate, to leave the hardware CLUT
 containing the numbers you provide in "clut", with no transformation.
-There *are* restrictions: On Microsoft Windows you can't use CLUTs for
+There \*are\* restrictions: On Microsoft Windows you can't use CLUTs for
 animation, as the operating system requires all CLUTs to contain mono-
 tonically increasing entries. Psychtoolbox currently has no way of
 detecting the resolution of your graphics cards DAC, so unless you
@@ -17,7 +17,7 @@ Apart from that, all pixelSizes are supported. It should works with all
 graphics cards on MacOS-X, Windows and Linux. Fully supports 8-or-more-bit
 DACs. 
 
-We *strongly* suggest that all users use [[Screen]]('LoadNormalizedGammaTable')
+We \*strongly\* suggest that all users use [[Screen]]('LoadNormalizedGammaTable')
 in new code. Its values range between 0.0 and 1.0 and are independent
 of DAC size, the system automatically maps the range 0.0 - 1.0 to the
 range really available on your graphics card, so no need for you (or for 
@@ -26,7 +26,7 @@ always automatically benefit from the highest possible resolution of your
 graphics card.
 
 
-# FUNCTION ARGUMENTS:
+### FUNCTION ARGUMENTS:
 
 The err return argument is only here for backwards compatibility to
 the old Psychtoolbox. It always will be empty.
@@ -50,11 +50,11 @@ some other value, the range of allowable entries scales accordingly.
 Thus if you use a 10-bit CLUT, then each entry should be between 0 and
 1023, etc.
 
-# GRAPHICS CARDS WITH MORE-THAN-8-BIT DACS:
+### GRAPHICS CARDS WITH MORE-THAN-8-BIT DACS:
 
-Some ATI Radeon's have 10-bit DACs. The BITS""++"" adapter from Cambridge
+Some ATI Radeon's have 10-bit DACs. The BITS++ adapter from Cambridge
 Research Systems has 14-bit DACs.
-http://www.crsltd.com/catalog/bits""++""/
+http://www.crsltd.com/catalog/bits++/
 
 See also [[Screen]] subfunctions 'LoadCLUT', 'LoadNormalizedGammaTable',
 'ReadNormalizedGammaTable'
@@ -62,14 +62,12 @@ See also [[Screen]] subfunctions 'LoadCLUT', 'LoadNormalizedGammaTable',
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/LoadClut.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/LoadClut.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/LoadClut.m</code>
+  <code>%s</code>
 </div>
-""
 

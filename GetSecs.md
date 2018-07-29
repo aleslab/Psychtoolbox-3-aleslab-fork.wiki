@@ -8,7 +8,7 @@ the highest precision realtime clock on each operating system. The zero
 point (point in time where GetSecs would report a value of zero) is
 operating system dependent and nothing to be relied on.
 
-# GetSecs additionally supports these subfunctions:
+### GetSecs additionally supports these subfunctions:
 
 'Version' - Tell version number etc.
 'AllClocks' - Return time from all supported clocks.
@@ -24,7 +24,7 @@ allocated, before you start timing. MEX files stay loaded until you
 flush the MEX files (e.g. by changing directory or calling CLEAR
 MEX). M files and variables stay in memory until you clear them.
 
-# Win 
+Win : \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 On Windows machines the high precision QueryPerformanceCounter() call 
 is used to get the number of seconds since system start up, if a 
@@ -40,13 +40,13 @@ Windows varies: If the high precision clock is used, it will be
 microsecond resolution and accuracy, if the fallback clock is used, it
 will be roughly millisecond resolution and accuracy.
 
-# OSX 
+OSX : \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-On machines running Apples OSX, the mach_absolutetime() call is used,
+On machines running Apples OSX, the mach\_absolutetime() call is used,
 which provides at least microsecond accuracy and resolution. To our
 current knowledge, all Macintosh computers have reliably working clocks.
 
-# LINUX 
+LINUX : \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 On Linux, the gettimeofday() system call is used, which usually has
 microsecond resolution and accuracy. Linux always chooses the highest
@@ -62,14 +62,12 @@ See also: WaitSecs, GetSecsTest,
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/GetSecs.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/GetSecs.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/GetSecs.m</code>
+  <code>%s</code>
 </div>
-""
 

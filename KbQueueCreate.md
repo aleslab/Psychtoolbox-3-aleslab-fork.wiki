@@ -12,7 +12,7 @@ The routines KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck
     2) The times of key presses are recorded more accurately
     3) The times of key releases are also recorded
 
-# Limitations:
+### Limitations:
 
     1) If a key is pressed multiple times before KbQueueCheck is called,
        only the times of the first and last presses and releases of that
@@ -54,7 +54,7 @@ It is acceptable to call KbQueueCreate at any time (e.g., to switch to a new
      position may be reported, for joysticks the state of their various axis, etc.
      For mouse/joystick/pointing device position reporting numValuators must be
      at least 2. On touch devices, a value of 2 treats them like a mouse, a value
-     >= 4 treats them as touchscreen. However, for touch devices there are separate
+     \>= 4 treats them as touchscreen. However, for touch devices there are separate
      functions like TouchQueueCreate, TouchEventGet etc. for convenient handling.
      See "help KbEventGet" for how to retrieve potential additionally recorded
      information.
@@ -63,7 +63,7 @@ It is acceptable to call KbQueueCreate at any time (e.g., to switch to a new
      does not periodically remove events via KbEventGet() or KbEventFlush(), the
      buffer will fill up, and once 'numSlots' elements are stored, it will stop
      recording new events. 10000 elements capacity is the default, which may be
-     too little if you use 'numValuators' > 0 to store dynamic (motion) data like
+     too little if you use 'numValuators' \> 0 to store dynamic (motion) data like
      mouse movements or touchscreen input, which can be generated at rates of
      multiple hundred events per second of data collection.
 
@@ -118,7 +118,7 @@ It is acceptable to call KbQueueCreate at any time (e.g., to switch to a new
       generate a list of the keys for which the events occurred
 
     For compatibility with KbCheck, any key codes stored in
-    ptb_kbcheck_disabledKeys (see "help DisableKeysForKbCheck"), will
+    ptb\_kbcheck\_disabledKeys (see "help DisableKeysForKbCheck"), will
     not cause pressed to return as true and will be zeroed out in the
     returned arrays. However, a better alternative is to specify a
     keyList arguement to KbQueueCreate. 
@@ -135,7 +135,7 @@ secs=KbQueueWait([deviceNumber])
 
      Since KbQueueWait is implemented as a looping call to
      KbQueueCheck, it will not respond to any key codes stored in
-     the global variable ptb_kbcheck_disabledKeys
+     the global variable ptb\_kbcheck\_disabledKeys
      (see "help DisableKeysForKbCheck")
 
 KbQueueFlush([deviceNumber])
@@ -154,7 +154,7 @@ Note that any keyboard typing used to invoke KbQueue commands will be
 recorded. This would include the release of the carriage return used
 to execute KbQueueStart and the keys pressed and released to invoke 
 KbQueueCheck
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
           KbQueueWait, KbQueueFlush, KbQueueRelease
@@ -162,14 +162,12 @@ See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/KbQueueCreate.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/KbQueueCreate.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/KbQueueCreate.m</code>
+  <code>%s</code>
 </div>
-""
 

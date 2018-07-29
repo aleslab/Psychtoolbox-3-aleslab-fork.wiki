@@ -44,11 +44,11 @@ via:
  KbWait([], 2);
 
 If you would set 'forWhat' to 3 then it would wait for releasing the key
-after pressing it againg, ie. waitForAllKeysReleased -> waitForKeypress
--> waitForAllKeysReleased -> Return [secs, keyCode] of the key press.
+after pressing it againg, ie. waitForAllKeysReleased -\> waitForKeypress
+-\> waitForAllKeysReleased -\> Return [secs, keyCode] of the key press.
 
 
-# OSX and Linux
+OSX and Linux: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 KbWait uses the PsychHID function, a general purpose function for
 reading from the Human Interface Device (HID) class of USB devices.
@@ -67,21 +67,20 @@ which have keys or buttons as if they were keyboards. If you pass in the
 deviceIndex of a mouse (GetMouseIndices will provide with them), it will
 treat mouse button state as keyboard state. Similar behaviour usually
 works with Joysticks, Gamepads and other input controllers.
-----
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: KbCheck, KbStrokeWait, KbPressWait, KbReleaseWait, GetChar, CharAvail, KbDemo.
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/KbWait.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/KbWait.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/KbWait.m</code>
+  <code>%s</code>
 </div>
-""
 

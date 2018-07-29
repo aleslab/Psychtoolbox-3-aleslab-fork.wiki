@@ -11,10 +11,10 @@ forWhat:
 1: return as soon as no keys are down
 2: wait for a key press (so if a key is already down upon function
    entering, it is ignored):
-   waitForAllKeysReleased -> waitForKeypress
+   waitForAllKeysReleased -\> waitForKeypress
 3: wait for a keystroke like, 2, but wait until key is released after
    pressing it:
-   waitForAllKeysReleased -> waitForKeypress -> waitForAllKeysReleased
+   waitForAllKeysReleased -\> waitForKeypress -\> waitForAllKeysReleased
 
 If the optional parameter 'untilTime' is provided, KbWait will only wait
 until that time and then return regardless if anything happened on the
@@ -38,8 +38,8 @@ by using the keyList argument to KbQueueCreate.
 
 Since KbQueueWait is implemented as a looping call to KbQueueCheck, it
 will not respond to any key codes stored in the global variable
-ptb_kbcheck_disabledKeys (see "help DisableKeysForKbCheck")
-----
+ptb\_kbcheck\_disabledKeys (see "help DisableKeysForKbCheck")
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
            KbQueueWait, KbQueueFlush, KbQueueRelease
@@ -47,14 +47,12 @@ See also: KbQueueCreate, KbQueueStart, KbQueueStop, KbQueueCheck,
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/KbQueueWait.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/KbQueueWait.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/KbQueueWait.m</code>
+  <code>%s</code>
 </div>
-""
 

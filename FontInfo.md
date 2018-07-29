@@ -5,7 +5,7 @@ numFonts=FontInfo('NumFonts');        % Return the number of installed fonts
 fontInfoStructArray=FontInfo('Fonts');% Return an array of font info structs
 versionInfo=FontInfo('Version');      % Return version info for Fonts command
 
-# OS X
+OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Return information about the text fonts installed on your computer.
 FontInfo may be used in conjunction with [[Screen]]('DrawText') to select a
@@ -22,24 +22,22 @@ directly to [[Screen]]('TextFont'), or use the table returnd by the FontInfo
 function to find the number of a font which satisfies your criteria for a
 font.  Among those critera may be the font name itself.
 
-# OS 9, WINDOWS, Linux
+OS 9, WINDOWS, Linux: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 FontInfo does not exist on OS-9, Windows and Linux.
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 SEE ALSO: [[Screen]], [[Screen]]('TextFont')
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/FontInfo.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/FontInfo.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/FontInfo.m</code>
+  <code>%s</code>
 </div>
-""
 

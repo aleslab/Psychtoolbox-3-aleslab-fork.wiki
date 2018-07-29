@@ -11,7 +11,7 @@ your Matlab installation, this function will call the builtin
 
 If your Matlab lacks a assert-function, this function
 will try to emulate the real assert function. The only known limitation
-of our own assert wrt. Matlabs assert is that it can't handle the MSG_ID
+of our own assert wrt. Matlabs assert is that it can't handle the MSG\_ID
 parameter as 2nd argument. Passing only message strings or message
 formatting strings + variable number of arguments should work.
 
@@ -19,14 +19,12 @@ formatting strings + variable number of arguments should work.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/psychassert.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/psychassert.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/psychassert.m</code>
+  <code>%s</code>
 </div>
-""
 

@@ -19,11 +19,11 @@ onscreen windows. If a timeout was set, it will also automatically close
 all windows if the timeout is reached without a sign of life from the
 users script.
 
-# Usage:
+### Usage:
 
 1. Call PsychWatchDog(heartbeat) once at the beginning of your script to
 enable the watchdog. A 'heartbeat' value of zero will only enable
-watching for CTRL + . key press. A 'heartbeat' value > 0 will set the
+watching for CTRL + . key press. A 'heartbeat' value \> 0 will set the
 timeout to 'heartbeat' seconds.
 
 2. Periodically call PsychWatchDog; without arguments in your script to
@@ -44,14 +44,12 @@ PsychWatchDog([KbName('ESCAPE'), KbName('q')]);
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/PsychWatchDog.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/PsychWatchDog.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/PsychWatchDog.m</code>
+  <code>%s</code>
 </div>
-""
 

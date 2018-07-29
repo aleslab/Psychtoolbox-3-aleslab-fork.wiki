@@ -14,9 +14,9 @@ if you have multiple visible mouse cursors and is a Linux only feature.
 The return value 'oldType' is always zero, as this query mechanism is not
 supported with PTB-3. Just returned for backwards-compatibility.
 
-# OSX, WINDOWS, LINUX
+OSX, WINDOWS, LINUX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-# Cursor shape can be selected. These types are defined by name:
+### Cursor shape can be selected. These types are defined by name:
 
 'Arrow' = Standard mouse-pointer arrow.
 'CrossHair' = A cross-hair cursor.
@@ -34,32 +34,30 @@ for a mapping of numbers to shapes. Passing invalid numbers can create
 errors. On Linux with Wayland backend, you can pass custom additional
 namestrings as 'type'.
 
-# LINUX
+LINUX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Linux allows for display and handling of multiple mouse cursors if your
 X-Server is of version 1.7 or later, or if you use the Wayland display
 backend on a modern Wayland server.
 
-# OSX
+OSX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 If provided, the optional "type" argument changes the cursor shape to:
   0: Arrow
   4: I Beam
   5: Cross
  10: Hand
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/ShowCursor.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/ShowCursor.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/ShowCursor.m</code>
+  <code>%s</code>
 </div>
-""
 

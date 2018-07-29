@@ -19,24 +19,24 @@ carriage return is performed, breaking the text string into lines.
 
 'sx' defines the left border of the text: If it is left out, text
 starts at x-position zero, otherwise it starts at the specified position
-'sx'. If sx""==""'center', then each line of text is horizontally centered in
-the window. If sx""==""'right', then each line of text is right justified to
+'sx'. If sx=='center', then each line of text is horizontally centered in
+the window. If sx=='right', then each line of text is right justified to
 the right border of the target window, or of 'winRect', if provided.
-The options sx ""=="" 'wrapat' and sx ""=="" 'justifytomax' try to align the start
+The options sx == 'wrapat' and sx == 'justifytomax' try to align the start
 of each text line to the left border and the end of each text line to either
 the specified 'wrapat' number of columns, or to the width of the widest line
 of text in the text string, causing all lines of text to appear of roughly
 even width. This is achieved by adjusting the width of blanks between words
-in each line of text to even out text line length. The sx ""=="" 'wrapat' and
-sx ""=="" 'justifytomax' options are considered experimental. They only work for
+in each line of text to even out text line length. The sx == 'wrapat' and
+sx == 'justifytomax' options are considered experimental. They only work for
 non-flipped, simple text, and even there they may work badly, so don't rely on
 them doing the right thing without assistance of your code, e.g., breaking
 text into lines of reasonably similar length. The justification functions
-will not justify text which deviates by more than ptb_drawformattedtext_padthresh
-from the target width of the text, with ptb_drawformattedtext_padthresh being
+will not justify text which deviates by more than ptb\_drawformattedtext\_padthresh
+from the target width of the text, with ptb\_drawformattedtext\_padthresh being
 a global variable you can set. It defaults to 0.333 ie., doesn't justify text
 lines if the text lines are more than 33% shorter than the reference line.
-If sx""==""'centerblock' then text is not horizontally centered individually for
+If sx=='centerblock' then text is not horizontally centered individually for
 each line of text, as with 'center', but for multi-line text, the whole block
 of text is roughly centered, by starting all lines left-justified, but then shifting
 this whole block of left justified text horizontally so that the longest line
@@ -46,7 +46,7 @@ in the block of text is horizontally centered in the target window or 'winRect'.
 roughly at the top of the window, otherwise it starts at the specified vertical
 pixel position.
 
-If sy""==""'center', then the whole text is roughly vertically centered in the
+If sy=='center', then the whole text is roughly vertically centered in the
 window. 'color' is the color value of the text (color index or [r g b]
 triplet or [r g b a] quadruple). If color is left out, the current text
 color from previous text drawing commands is used. 'wrapat', if provided,
@@ -78,15 +78,15 @@ screen heights) without too much loss of drawing speed. If you find the
 clipping to interfere with text layout of exotic texts/fonts at exotic
 sizes and formatting, you can define the global variable...
 
-global ptb_drawformattedtext_disableClipping;
+global ptb\_drawformattedtext\_disableClipping;
 ... and set it like this ...
-ptb_drawformattedtext_disableClipping = 1;
+ptb\_drawformattedtext\_disableClipping = 1;
 ... to disable the clipping.
 
 Clipping also gets disabled if you request the optional 3rd return
 parameter 'textbounds' to ensure correct computation of a bounding box
 that covers the complete text. You can enforce clipping by setting
-ptb_drawformattedtext_disableClipping = -1; however, computed bounding
+ptb\_drawformattedtext\_disableClipping = -1; however, computed bounding
 boxes will then only describe the currently visible (non-clipped) text.
 
 
@@ -111,14 +111,12 @@ See DrawFormattedTextDemo for a usage example.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/DrawFormattedText.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/DrawFormattedText.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/DrawFormattedText.m</code>
+  <code>%s</code>
 </div>
-""
 

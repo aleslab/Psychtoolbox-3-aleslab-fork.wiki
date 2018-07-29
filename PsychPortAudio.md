@@ -6,7 +6,7 @@ PsychPortAudio - High precision sound driver for Psychtoolbox-3.
 PsychPortAudio is a special sounddriver for PTB-3. It is a replacement
 for all other Matlab based sound drivers and PTB's old SND() function.
 
-# PsychPortAudio provides the following features:
+### PsychPortAudio provides the following features:
 
 - Allows instant start of sound playback with a very low onset latency
   compared to other sound drivers (on well working hardware).
@@ -52,7 +52,7 @@ get perfectly synched audio-visual stimulus onsets.
 Type "PsychPortAudio" for an overview of supported subfunctions and
 "PsychPortAudio Subfunctionname?" for help on a specific subfunction.
 
-CAUTION: You *must* call InitializePsychSound before first invocation of
+CAUTION: You \*must\* call InitializePsychSound before first invocation of
 PsychPortAudio(), at least on MS-Windows, but possibly also on OS/X! If
 you omit that call, initialization of the driver may fail with some
 "Invalid MEX file" error from Matlab!
@@ -64,14 +64,12 @@ PortAudio sound library for portable realtime sound: http://www.portaudio.com
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/PsychPortAudio.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/PsychPortAudio.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/PsychPortAudio.m</code>
+  <code>%s</code>
 </div>
-""
 

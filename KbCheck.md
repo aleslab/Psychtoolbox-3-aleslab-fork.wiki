@@ -6,8 +6,8 @@
 Return keyboard status (keyIsDown), time (secs) of the status check, and
 keyboard scan code (keyCode).
 
-   keyIsDown      1 if any key, including modifiers such as <shift>,
-                  <control> or <caps lock> is down. 0 otherwise.
+   keyIsDown      1 if any key, including modifiers such as <shift\>,
+                  <control\> or <caps lock\> is down. 0 otherwise.
 
    secs           Time of keypress as returned by GetSecs.
 
@@ -37,13 +37,13 @@ keyboard scan code (keyCode).
                   than 'deltaSecs' -- 'deltaSecs' is just a lower bound!
 
 KbCheck and KbWait determine whether any key is down now, including the
-meta keys: <caps lock>, <shift>, <command>, <control>, and <option>. The
+meta keys: <caps lock\>, <shift\>, <command\>, <control\>, and <option\>. The
 only key not reported is the start key (triangle) used to power on your
 computer.
 
 Some users of Laptops experienced the problem of "stuck keys": Some keys
 are always reported as "down", so KbWait returns immediately and KbCheck
-always reports keyIsDown ""=="" 1. This is often due to special function keys.
+always reports keyIsDown == 1. This is often due to special function keys.
 These keys or system functionality are assigned vendor specific
 key codes, e.g., the status of the Laptop lid (opened/closed) could be
 reported by some special keycode. Whenever the Laptop lid is open, this key
@@ -107,21 +107,19 @@ which have keys or buttons as if they were keyboards. If you pass in the
 deviceIndex of a mouse (GetMouseIndices will provide with them), it will
 report mouse button state as keyboard state. Similar behaviour usually
 works with Joysticks, Gamepads and other input controllers.
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: FlushEvents, KbName, KbDemo, KbWait, GetChar, CharAvail.
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/KbCheck.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/KbCheck.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/KbCheck.m</code>
+  <code>%s</code>
 </div>
-""
 

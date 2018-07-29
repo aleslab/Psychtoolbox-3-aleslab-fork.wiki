@@ -14,8 +14,8 @@ the window or screen, if supplied; otherwise it's "global", i.e. relative
 to the origin of the main screen (the one with the menu bar).
 
 The allowed inter-click interval can be adjusted by setting the Matlab
-global variable "ptb_mouseclick_timeout" to a value in seconds. E.g.,
-global ptb_mouseclick_timeout; ptb_mouseclick_timeout = 1; would set the
+global variable "ptb\_mouseclick\_timeout" to a value in seconds. E.g.,
+global ptb\_mouseclick\_timeout; ptb\_mouseclick\_timeout = 1; would set the
 inter-click interval to 1 second. By default, the interval is 500 msecs.
 
 You can also specify an override interval in the optional argument
@@ -32,14 +32,12 @@ See Also: GetMouse, SetMouse, GetMouseIndices
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/GetClicks.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/GetClicks.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/GetClicks.m</code>
+  <code>%s</code>
 </div>
-""
 

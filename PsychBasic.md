@@ -60,7 +60,7 @@ Psychtoolbox:PsychBeta:PsychBasic
   PsychTweak           - Tweak Psychtoolbox low-level operating parameters.
   RemapMouse           - Map mouse position to stimulus position.
   RestrictKeysForKbCheck - Restrict operation of KbCheck et al. to a subset of keys on the keyboard.
-  [[Screen]]               - Control the video display. ** Type "[[Screen]]" for a list. ** 
+  [[Screen]]               - Control the video display. \*\* Type "[[Screen]]" for a list. \*\* 
   SetMouse             - Set mouse position.
   ShowCursor           - Show the cursor, and set cursor type.
   [[Snd]]                  - Play sounds.
@@ -78,15 +78,13 @@ Psychtoolbox:PsychBeta:PsychBasic
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/Contents.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/Contents.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/Contents.m</code>
+  <code>%s</code>
 </div>
-""
 
 {{category}}

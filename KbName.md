@@ -5,20 +5,20 @@ kbNameResult = KbName(arg)
 
 KbName maps between KbCheck-style key codes and key names.
 
-* If arg is a string designating a key label then KbName returns the
+\* If arg is a string designating a key label then KbName returns the
   keycodes of the indicated key. Some key label may have multiple keys
   assigned on some operating systems and keyboards. Therefore the returned
   keycodes may be a vector of multiple keycodes, not just one unique key code.
 
-* If arg is a keycode, KbName returns the label of the designated key.
+\* If arg is a keycode, KbName returns the label of the designated key.
 
-* If no argument is supplied then KbName waits one second and then
+\* If no argument is supplied then KbName waits one second and then
   calls KbCheck.  KbName then returns a cell array holding the names of
   all keys which were down at the time of the KbCheck call. The
   one-second delay preceeding the call to KbCheck avoids catching the
-  <return> keypress used to execute the KbName function.
+  <return\> keypress used to execute the KbName function.
 
-* If arg is 'UnifyKeyNames', KbName will switch its internal naming
+\* If arg is 'UnifyKeyNames', KbName will switch its internal naming
   scheme from the operating system specific scheme (which was used in
   the old Psychtoolboxes on MacOS-9 and on Windows) to the MacOS-X
   naming scheme, thereby allowing to use one common naming scheme for
@@ -28,20 +28,20 @@ KbName maps between KbCheck-style key codes and key names.
   CAUTION: This function may contain bugs. Please report them (or fix
   them) if you find some.
 
-* If arg is 'KeyNames', KbName will print out a table of all
-  keycodes->keynames mappings.
+\* If arg is 'KeyNames', KbName will print out a table of all
+  keycodes-\>keynames mappings.
 
-* If arg is 'KeyNamesOSX', KbName will print out a table of all
-  keycodes->keynames mappings for MacOS-X.
+\* If arg is 'KeyNamesOSX', KbName will print out a table of all
+  keycodes-\>keynames mappings for MacOS-X.
 
-* If arg is 'KeyNamesOS9', KbName will print out a table of all
-  keycodes->keynames mappings for MacOS-9.
+\* If arg is 'KeyNamesOS9', KbName will print out a table of all
+  keycodes-\>keynames mappings for MacOS-9.
 
-* If arg is 'KeyNamesWindows', KbName will print out a table of all
-  keycodes->keynames mappings for M$-Windows.
+\* If arg is 'KeyNamesWindows', KbName will print out a table of all
+  keycodes-\>keynames mappings for M$-Windows.
 
-* If arg is 'KeyNamesLinux', KbName will print out a table of all
-  keycodes->keynames mappings for GNU/Linux, X11.
+\* If arg is 'KeyNamesLinux', KbName will print out a table of all
+  keycodes-\>keynames mappings for GNU/Linux, X11.
 
 KbName deals with keys, not characters. See KbCheck help for an
 explanation of keys, characters, and keycodes.
@@ -70,8 +70,8 @@ identically-labelled keys distinguished
 only by their positions on the keyboard, for example, left and right
 shift  keys.  Windows operating systems more recent than Windows 95 can
 distinguish between such keys.  To name such keys, we precede the key
-label with either  "left_" or "right_", to create the key name.  For
-example, the left shift key  is called "left_shift".
+label with either  "left\_" or "right\_", to create the key name.  For
+example, the left shift key  is called "left\_shift".
 
 Use KbName to make your scripts more readable and portable, using key
 labels instead of keycodes, which are cryptic and vary between different
@@ -110,21 +110,20 @@ Historically, different operating systems used different keycodes
 because they used different types of keyboards: PS/2 for Windows, ADB
 for OS 9, and USB for OS 9, Windows, and OSX. KbCheck on OS X returns
 USB keycodes.
-----
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also KbCheck, KbDemo, KbWait.
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/KbName.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/KbName.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/KbName.m</code>
+  <code>%s</code>
 </div>
-""
 

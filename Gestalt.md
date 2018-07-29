@@ -3,7 +3,7 @@
 
 gestaltBits = [[Gestalt]](selector)
 
-# OS X
+OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 [[Gestalt]] calls the eponymous Macintosh system function [[Gestalt]], a
 general-purpose function that reports on particular features of your 
@@ -11,7 +11,7 @@ computer.  [[Gestalt]] accepts "selector", a four-character string identifying
 the feature you wish to query and returns "gestaltBits", a 32-element
 logical array holding the result of the query. 
 
-# For example:
+### For example:
 
   gestaltbits = gestalt('sysa')
 
@@ -41,7 +41,7 @@ MATLAB [[Gestalt]] are:
 
   1. Psychtoolbox [[Gestalt]] returns a struct holding information about
      itself when passed 'Version', for example:
-    "">>"" [[Gestalt]]('Version')
+    \>\> [[Gestalt]]('Version')
 
     ans = 
 
@@ -63,28 +63,27 @@ MATLAB [[Gestalt]] are:
      event of error code -5551.  Its behavior for other error codes is
      unknown.
 
-# OS 9
+OS 9: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 In MATLAB versions below 6.0 MATLAB supplies [[Gestalt]]. 
 
-# WINDOWS
+WINDOWS: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 [[Gestalt]] does not exist in Windows.  
-----
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: [[Screen]]('Computer?'), MacModelName, AppleVersion
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/Gestalt.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/Gestalt.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/Gestalt.m</code>
+  <code>%s</code>
 </div>
-""
 

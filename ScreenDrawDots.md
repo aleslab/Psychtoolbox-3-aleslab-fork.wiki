@@ -3,7 +3,7 @@
 
 Workaround-Wrapper for the [[Screen]]('DrawDots') function.
 
-Usage: ScreenDrawDots(windowPtr, xy [, dotdiameter=1][, dotcolor=white][, center2D][, dot_type=1]);
+Usage: ScreenDrawDots(windowPtr, xy [, dotdiameter=1][, dotcolor=white][, center2D][, dot\_type=1]);
 
 This function is the equivalent of the [[Screen]]('DrawDots') subfunction
 for fast drawing of 2D dots. It has the same parameters as that function,
@@ -30,7 +30,7 @@ function, simply use text search & replace of your text editor to search
 for:
       [[Screen]]('DrawDots'
 
-# and set the replace text to:
+### and set the replace text to:
 
       ScreenDrawDots(
 
@@ -45,14 +45,12 @@ clear all; ScreenDrawDots(0); on the Matlab/Octave command line.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/ScreenDrawDots.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/ScreenDrawDots.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/ScreenDrawDots.m</code>
+  <code>%s</code>
 </div>
-""
 

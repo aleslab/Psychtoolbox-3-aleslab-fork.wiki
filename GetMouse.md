@@ -43,17 +43,17 @@ marginally useful info.
 
 % Test if any mouse button is pressed. 
 if any(buttons)
-  fprintf('Someone""''""s pressing a button.\n');
+  fprintf('Someone''s pressing a button.\n');
 end
 
 % Test if the first mouse button is pressed.
 if buttons(1)
-  fprintf('Someone""''""s pressing the first button!\n');
+  fprintf('Someone''s pressing the first button!\n');
 end
 
 % Test if the second mouse button is pressed.
-if length(buttons)>=2 && buttons(2)
-  fprintf('Someone""''""s pressing the second button!\n');
+if length(buttons)\>=2 && buttons(2)
+  fprintf('Someone''s pressing the second button!\n');
 end
 
 length(buttons) tells you how many buttons there are on your mouse.
@@ -87,13 +87,13 @@ NOTE: GetMouse no longer supports this obsolete usage:
 xy = GetMouse([windowPtrOrScreenNumber])
 where xy is a 1x2 vector containing the x, y coordinates.
 
-# OS X
+OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Even if your mouse has more than three buttons, GetMouse will return as
 many values as your mouse has buttons. GetMouse can't distinguish between
 multiple mice and will always return the unified state of all mice.
 
-# LINUX
+LINUX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 GetMouse can distinguish between multiple mouse-like devices. It can return
 information about additional axis (valuators). GetMouse not only returns
@@ -102,28 +102,26 @@ Pen digitizer tablets (e.g., Wacom tablets), touch pads and touch screens,
 and joystick/gamepad devices. Usually you'd use the GamePad() function though
 for Joystick/Gamepad query.
 
-# M$-Windows
+M$-Windows: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-# Limitations:
+### Limitations:
 
 GetMouse will always assume a three button mouse and therefore always
 return the state of three buttons. GetMouse can't distinguish between
 multiple mice and will always return the unified state of all mice.
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 See also: GetClicks, SetMouse
 
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/GetMouse.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/GetMouse.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/GetMouse.m</code>
+  <code>%s</code>
 </div>
-""
 

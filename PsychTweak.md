@@ -16,7 +16,7 @@ timing and timestamping.
 
 
 Available subfunctions:
-""==""""==""""==""""==""""==""""==""""==""""==""""==""""==""""==""=
+=======================
 
 
 PsychTweak('Reset');
@@ -56,7 +56,7 @@ allows to override that choice.
 PsychTweak('GStreamerDebug', debugconfig);
 
 -- Select level of verbosity for [[GStreamer]] low-level debug output.
-See <http://docs.gstreamer.com/display/GstSDK/Basic+tutorial+11%3A+Debugging+tools>
+See <http://docs.gstreamer.com/display/GstSDK/Basic+tutorial+11%3A+Debugging+tools\>
 for explanation of debug options.
 
 
@@ -192,21 +192,19 @@ History:
  9.07.2012  mk  Wrote it.
 31.08.2014  mk  Remove 'DisableCVDisplayLink' option, CVDisplayLinks
                 are off by default as of PTB 3.0.12 and must be enabled
-                by selecting a VBLTimestampingmode > 0 via [[Screen]]('[[Preference]]'),
+                by selecting a VBLTimestampingmode \> 0 via [[Screen]]('[[Preference]]'),
                 as they are way too unreliable and crash prone.
 
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/PsychTweak.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/PsychTweak.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/PsychTweak.m</code>
+  <code>%s</code>
 </div>
-""
 

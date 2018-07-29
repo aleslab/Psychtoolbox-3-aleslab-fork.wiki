@@ -13,7 +13,7 @@ mark "?". E.g. for 'OpenWindow', try either of these equivalent forms:
 All the [[Screen]] [[Preference]] settings are documented together:
     [[Screen]] [[Preference]]?
 
-# General [[Screen]] ARGUMENTS, common to most subfunctions of [[Screen]]:
+### General [[Screen]] ARGUMENTS, common to most subfunctions of [[Screen]]:
 
 "windowPtr" argument: [[Screen]] 'OpenWindow' and 'OpenOffscreenWindow' both
 return a windowPtr, a number that designates the window you just
@@ -39,7 +39,7 @@ indicate optional arguments, not matrices. Optional arguments must be in
 order, without omitting earlier ones, but you can use the empty matrix
 [] as a place holder, with the same effect as omitting it.
 
-# WHEN YOU GET A MATLAB ERROR
+### WHEN YOU GET A MATLAB ERROR
 
 If your computer only has one screen (the typical scenario) and your
 program produces a Matlab error while your full-screen window is open,
@@ -54,13 +54,13 @@ abbreviation for [[Screen]]('CloseAll').
 
 You can use Matlab's EVAL command to do this for you automatically. E.g.
 if your program is called "foo.m", run your program by calling EVAL:
-    eval('foo','clear screen;error(""''""error in foo""''"")')
+    eval('foo','clear screen;error(''error in foo'')')
 
 If an error occurs in FOO, Matlab, instead of halting, will execute the
 second argument to EVAL, which restores your screen and reports the
 error.
 
-# OpenGL
+OpenGL: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Instead of offscreen windows, the OpenGL Psychtoolbox uses fast rendering
 and OpenGL textures for animation. With the exception of matrices, all
@@ -89,7 +89,7 @@ and then show them as a movie, in real time, one per video frame:
       white = WhiteIndex(window);
         for i=1:100
             movie(i)=[[Screen]]('OpenOffscreenWindow', window, 0, rect);
-            [[Screen]]('FillOval', movie(i), white, [0 0 2 2]*(i-1));
+            [[Screen]]('FillOval', movie(i), white, [0 0 2 2]\*(i-1));
         end;
 
         % show movie
@@ -100,7 +100,7 @@ and then show them as a movie, in real time, one per video frame:
         [[Screen]]('CloseAll');
 
 
-# Stopping programs:
+### Stopping programs:
 
 Command-zero brings the Matlab Command window forward. (Type a zero
 "0" while holding the apple-cloverleaf "command" key down.)
@@ -112,7 +112,7 @@ Psychtoolbox you might resort to the Windows Task Manager to kill
 the Matlab process.  (Use Ctrl-Alt-Delete to open a window from which
 you can start the Task Manager.)
 
-# Windows:
+### Windows:
 
 Ctrl-Alt-Delete allows you to launch the Windows task manager, which
 reduces the Psychtoolbox onscreen windows when it opens. (Simultaneosly
@@ -122,7 +122,7 @@ versions of Windows.
 Windows 2000:   Alt-Tab will bring another application to the foreground,
             minimizing the Matlab Psychtoolbox window.
 
-# OS-X:
+### OS-X:
 Apple-Command-Escape executes "Force Quit" on Matlab, closing Matlab and all
 of its windows.
 
@@ -138,7 +138,7 @@ are discussed in the online help for the different subfunctions, our
 "PsychDemos" if differences apply, and on the Psychtoolbox Wiki under
 "Platform Differences and writing portable code".
 
-# BUGS
+### BUGS
 
 All known bugs and fixes are eventually described at the web site under "Bugs":
 web http://psychtoolbox.org/ ;
@@ -158,14 +158,12 @@ and the output of PTB to the Matlab window.
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/Screen.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/Screen.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/Screen.m</code>
+  <code>%s</code>
 </div>
-""
 

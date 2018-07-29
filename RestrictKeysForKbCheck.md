@@ -19,11 +19,11 @@ reenable all keys.
 Caution: This setting is reset to "empty" during a "clear all" command,
 ie., all keys will be enabled again after a "clear all"!
 
-# Background info:
+### Background info:
 
 Some users of Laptops experienced the problem of "stuck keys": Some keys
 are always reported as "down", so KbWait returns immediately and KbCheck
-always reports keyIsDown ""=="" 1. This is often due to special function keys.
+always reports keyIsDown == 1. This is often due to special function keys.
 These keys or system functionality are assigned vendor specific
 key codes, e.g., the status of the Laptop lid (opened/closed) could be
 reported by some special keycode. Whenever the Laptop lid is open, this key
@@ -34,21 +34,19 @@ unwanted keys are ignored.
 Another advantage is a significant speed gain for KbCheck et al. on
 MacOS/X systems, where the execution time of KbChecks is proportional to
 the number of keys to check.
-----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 See also: FlushEvents, KbName, KbDemo, KbWait, KbCheck, GetChar, CharAvail.
 
 
 
 
-""
 <div class="code_header" style="text-align:right;">
   <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
-  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychBasic/RestrictKeysForKbCheck.m">current version from GitHub</a> | View <a href=
-  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/Psychtoolbox/PsychBasic/RestrictKeysForKbCheck.m">changelog</a></span>
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
 </div>
 <div class="code">
-  <code>Psychtoolbox/PsychBasic/RestrictKeysForKbCheck.m</code>
+  <code>%s</code>
 </div>
-""
 
