@@ -9,9 +9,9 @@ Currently only single-track video encoding is supported.
 See '[[Screen]] [[AddAudioBufferToMovie]]?' on how to add audio tracks to movies.  
   
 Movie creation is a 3 step procedure:  
-1. Create a movie and define encoding options via '[[CreateMovie]]'.  
-2. Add video and audio data to the movie via calls to '[[AddFrameToMovie]]' et al.  
-3. Finalize and close the movie via a call to '[[FinalizeMovie]]'.  
+1. Create a movie and define encoding options via 'CreateMovie'.  
+2. Add video and audio data to the movie via calls to 'AddFrameToMovie' et al.  
+3. Finalize and close the movie via a call to 'FinalizeMovie'.  
   
 ### All following parameters are optional and have reasonable defaults:  
   
@@ -22,7 +22,7 @@ Movie creation is a 3 step procedure:
 'frameRate' Playback framerate of movie. Defaults to 30 fps. Technically this is  
 not the playback framerate but the granularity in 1/frameRate seconds with which  
 the duration of a single movie frame can be specified. When you call  
-'[[AddFrameToMovie]]', there's an optional parameter 'frameDuration' which defaults  
+'AddFrameToMovie', there's an optional parameter 'frameDuration' which defaults  
 to one. The parameter defines the display duration of that frame as the fraction  
 'frameDuration' / 'frameRate' seconds, so 'frameRate' defines the denominator of  
 that term. However, for a default 'frameDuration' of one, this is equivalent to  
@@ -30,7 +30,7 @@ the 'frameRate' of the movie, at least if you leave everything at defaults.
   
 'movieoptions' a textstring which allows to define additional parameters via  
 keyword=parm pairs. For [[[[GStreamer]]]] movie writing, you can provide the same  
-options as for [[[[GStreamer]]]] video recording. See 'help [[VideoRecording]]' for  
+options as for [[[[GStreamer]]]] video recording. See 'help VideoRecording' for  
 supported options and tips.  
 Keywords unknown to a certain implementation or codec will be silently ignored:  
 [[EncodingQuality]]=x Set encoding quality to value x, in the range 0.0 for lowest  

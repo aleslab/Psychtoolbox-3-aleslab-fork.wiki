@@ -25,8 +25,8 @@ synchronize stimulus onset on multiple displays, e.g., for multidisplay stereo
 setups or haploscopes. You need to (somehow) synchronize all attached displays  
 for this to operate tear-free. [[Flip]] (optionally) returns a high-precision  
 estimate of the system time (in seconds) when the actual flip has happened in  
-the return argument '[[VBLTimestamp]]'. An estimate of Stimulus-onset time is  
-returned in '[[StimulusOnsetTime]]'. Beampos is the position of the monitor scanning  
+the return argument 'VBLTimestamp'. An estimate of Stimulus-onset time is  
+returned in 'StimulusOnsetTime'. Beampos is the position of the monitor scanning  
 beam when the time measurement was taken (useful for correctness tests).  
 [[FlipTimestamp]] is a timestamp taken at the end of [[Flip]]'s execution. Use the  
 difference between [[FlipTimestamp]] and [[VBLTimestamp]] to get an estimate of how long  

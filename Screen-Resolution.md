@@ -6,8 +6,8 @@ Query or change display settings for screen "screenNumber".
 Returns a struct "oldResolutions" with the current settings for screen  
 resolution, refresh rate and pixel depth. Optionally sets new settings for  
 screen resolution "newwidth" x "newheight", refresh rate "newHz" and framebuffer  
-pixel depth "new[[PixelSize]]". Providing invalid or incompatible settings will  
-raise an error. Especially the color depth "new[[PixelSize]]" should usually not be  
+pixel depth "newPixelSize". Providing invalid or incompatible settings will  
+raise an error. Especially the color depth "newPixelSize" should usually not be  
 set to anything else than its default of 32 bpp or 24 bpp. Other settings can  
 impair alpha-blending on some systems, a setting of 16 bpp will disable  
 alpha-blending and create drastically reduced color resolution of  5 bits per  
@@ -20,7 +20,7 @@ on a single-display setup. On a multi-display setup, this function only changes
 the total size of the framebuffer, ie., 'newwidth' and 'newheight', the other  
 parameters are silently ignored. On Linux, the video settings of each individual  
 display, e.g., resolution, video refresh rate, panning, are queried and changed  
-via the [[Screen]]('[[ConfigureDisplay]]') function instead. This allows for much more  
+via the [[Screen]]('ConfigureDisplay') function instead. This allows for much more  
 flexibility, e.g., you can have a framebuffer bigger than the combined  
 resolution of all displays and only show a fraction of it. You can change the  
 relative position of all physical displays, configure "mirror modes", "side by  

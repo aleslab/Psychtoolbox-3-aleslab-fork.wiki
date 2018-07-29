@@ -6,7 +6,7 @@ Slowly copy an image from a window or texture to Matlab/Octave, by default
 returning a uint8 array.  
   
 Calling this function on an onscreen window while an asynchronous flip is  
-pending on the window due to [[Screen]]('[[AsyncFlipBegin]]') is not allowed. Finalize  
+pending on the window due to [[Screen]]('AsyncFlipBegin') is not allowed. Finalize  
 such flips first. Readback of other onscreen or offscreen windows or textures is  
 possible during async flip, but discouraged because it will have a significant  
 impact on performance.  
@@ -22,7 +22,7 @@ otherwise this function will abort with an error.
   
 Matlab/Octave will complain if you try to do math on a uint8 array, so you may  
 need to use DOUBLE to convert it, e.g. imageArray/255 will produce an error, but  
-double(imageArray)/255 is ok. Also see [[Screen]] '[[PutImage]]' and '[[CopyWindow]]'.  
+double(imageArray)/255 is ok. Also see [[Screen]] 'PutImage' and 'CopyWindow'.  
   
 "bufferName" is a string specifying the buffer from which to copy the image: The  
 'bufferName' argument is meaningless for offscreen windows and textures and will  
@@ -32,11 +32,11 @@ to your display device at that moment. On [[OpenGL]]-ES graphics hardware, all
 'bufferName' settings except 'backBuffer' or 'drawBuffer' will be ignored and  
 image data is always read from either the 'drawBuffer' or the 'backBuffer'. This  
 is an unavoidable system limitation of such embedded hardware.  
-If frame-sequential stereo mode is enabled, 'front[[LeftBuffer]]' returns the image  
-generated for the left eye, 'front[[RightBuffer]]' returns the right-eye view. If  
+If frame-sequential stereo mode is enabled, 'frontLeftBuffer' returns the image  
+generated for the left eye, 'frontRightBuffer' returns the right-eye view. If  
 double-buffering is enabled, you can also return the 'backBuffer', i.e. what  
 your subject will see after the next [[Screen]]('[[Flip]]') command, and for  
-frame-sequential stereo also 'back[[LeftBuffer]]' and 'back[[RightBuffer]]'  
+frame-sequential stereo also 'backLeftBuffer' and 'backRightBuffer'  
 respectively. Both the 'frontBuffer' and 'backBuffer' images and their stereo  
 variants will return the final images as they are really encoded in the system  
 framebuffer and sent to the video outputs of your graphics hardware. These  
@@ -52,12 +52,12 @@ If the imaging pipeline is enabled, you can also return the content of the
 unprocessed backbuffer, ie. before processing by the pipeline, by requesting  
 'drawBuffer'.  
 If the imaging pipeline is enabled, querying the 'backBuffer' will only give you  
-up to date results after you called [[Screen]]('[[Flip]]') or [[Screen]]('[[AsyncFlipBegin]]')  
-or [[Screen]]('[[DrawingFinished]]'), otherwise you may encounter stale results. If our  
+up to date results after you called [[Screen]]('[[Flip]]') or [[Screen]]('AsyncFlipBegin')  
+or [[Screen]]('DrawingFinished'), otherwise you may encounter stale results. If our  
 own homegrown frame-sequential stereo mode is in use, querying the  
-'back[[LeftBuffer]]' and 'back[[RightBuffer]]' is well defined, after a [[Screen]]('[[Flip]]')  
-or [[Screen]]('[[DrawingFinished]]'), but querying the 'front[[LeftBuffer]]' or  
-'front[[RightBuffer]]' or 'frontBuffer' will result in an assignment of left- and  
+'backLeftBuffer' and 'backRightBuffer' is well defined, after a [[Screen]]('[[Flip]]')  
+or [[Screen]]('DrawingFinished'), but querying the 'frontLeftBuffer' or  
+'frontRightBuffer' or 'frontBuffer' will result in an assignment of left- and  
 right- stereo images that is mostly based on chance, e.g., you may get  
 accidentally swapped left- and rightBuffer images!  
   

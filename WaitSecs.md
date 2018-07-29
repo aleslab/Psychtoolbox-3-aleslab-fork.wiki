@@ -32,7 +32,7 @@ convenience and to reduce call overhead and drift a bit for this common combo of
   instead of waiting for a specific interval. This is a drift-free approach,  
   even suitable for waiting a given interval, because errors can't accumulate:  
    
-  wakeup = [[WaitSecs]]('[[UntilTime]]', when);  
+  wakeup = [[WaitSecs]]('UntilTime', when);  
     
   TIMING ADVICE: the first time you access any MEX function or M file,  
   Matlab takes several hundred milliseconds to load it from disk.  

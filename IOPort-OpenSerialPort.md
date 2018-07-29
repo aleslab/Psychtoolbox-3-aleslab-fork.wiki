@@ -49,7 +49,7 @@ available at all.
   
 Terminator=os default  -- Type of terminator, given as ASCII character value,  
 e.g., 13 for char(13) aka CR or 10 for LF. Currently only used in async read  
-mode (see '[[StartBackgroundRead]]' below) if the '[[ReadFilterFlags]]' are set to  
+mode (see 'StartBackgroundRead' below) if the 'ReadFilterFlags' are set to  
 include value 4, or on OS/X and Linux in 'Cooked' processing mode as line  
 delimiter. A setting of -1 will try to disable the line terminator.  
   
@@ -71,7 +71,7 @@ set the input buffer to 32768 bytes and the output buffer to 8192 bytes. This
 function is currently only supported on Windows, ignored on other systems. It is  
 only a polite hint to the driver, the serial port driver is free to ignore the  
 request and choose any buffer sizes or buffering strategy it finds appropriate.  
-By default, this parameter is not set by [[[[IOPort]]]] and the hardware driver uses  
+By default, this parameter is not set by [[IOPort]] and the hardware driver uses  
 some built-in reasonable setting.  
   
 The following timeout values are inter-byte timeouts. You specify how much time  
@@ -106,15 +106,15 @@ doing!
   
 [[StartBackgroundRead]]=readGranularity -- Enable asynchronous background read  
 operations on the port. A parallel background thread is started which tries to  
-fetch 'readGranularity' bytes of data, polling the port every '[[PollLatency]]'  
-seconds for at least 'readGranularity' bytes of data. '[[InputBufferSize]]' must be  
-an integral multiple of 'readGranularity' for this to work. Later [[[[IOPort]]]]('Read')  
+fetch 'readGranularity' bytes of data, polling the port every 'PollLatency'  
+seconds for at least 'readGranularity' bytes of data. 'InputBufferSize' must be  
+an integral multiple of 'readGranularity' for this to work. Later [[IOPort]]('Read')  
 commands will pull collected data from the [[InputBuffer]] in quanta of at most  
 'readGranularity' bytes per invocation. This function is useful for background  
 data collection from devices that stream some data at a constant rate. You set  
 up background read, let the parallel thread do all data collection in the  
 background and collect the data at the end of a session with a sequence of  
-[[[[IOPort]]]]('Read') calls. This way, data collection doesn't clutter your main  
+[[IOPort]]('Read') calls. This way, data collection doesn't clutter your main  
 experiment script.  
   
 [[BlockingBackgroundRead]]=0 -- Perform blocking background reads instead of polling  

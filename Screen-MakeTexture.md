@@ -3,19 +3,19 @@
 
 
 Convert the 2D or 3D matrix 'imageMatrix' into an [[OpenGL]] texture and return an  
-index which may be passed to '[[DrawTexture]]' to specify the texture.  
+index which may be passed to 'DrawTexture' to specify the texture.  
 In the [[OpenGL]] Psychtoolbox textures replace offscreen windows for fast drawing  
 of images during animation.  
 The imageMatrix argument may consist of one monochrome plane (Luminance), LA  
 planes, RGB planes, or RGBA planes where A is alpha, the transparency of a  
 pixel. Alpha values typically range between zero (=fully transparent) and 255  
 (=fully opaque).  
-The [[Screen]]('[[ColorRange]]') command affects the range of expected input values in  
+The [[Screen]]('ColorRange') command affects the range of expected input values in  
 'imageMatrix' matrices of double precision type, as does the optional  
 'floatprecision' flag discussed below.  
-You need to enable Alpha-Blending via [[Screen]]('[[BlendFunction]]',...) for the  
+You need to enable Alpha-Blending via [[Screen]]('BlendFunction',...) for the  
 transparency values to have an effect.  
-The argument 'optimize[[ForDrawAngle]]' if provided, asks Psychtoolbox to optimize  
+The argument 'optimizeForDrawAngle' if provided, asks Psychtoolbox to optimize  
 the texture for especially fast drawing at the specified rotation angle. The  
 default is 0 == Optimize for upright drawing. If 'specialFlags' is set to 1 and  
 the width and height of the imageMatrix are powers of two (e.g., 64 x 64, 256 x  
@@ -32,7 +32,7 @@ of the hardwares built-in method. This only works on modern hardware with
 fragment shader support and is slower than using the hardwares built in  
 filtering, but it may provide higher precision on some hardware. PTB  
 automatically enables its own filter algorithm when used with floating point  
-textures or when [[Screen]]('[[ColorRange]]') is used to enable unclamped color  
+textures or when [[Screen]]('ColorRange') is used to enable unclamped color  
 processing: PTB will check if your hardware is capable of unrestricted high  
 precision color processing in that case. If your hardware can't guarantee high  
 precision, PTB will enable its own shader-based workarounds to provide higher  
@@ -74,7 +74,7 @@ bit floating point texture is selected instead.
 'textureOrientation' This optional argument labels textures with a special  
 orientation. Normally (value 0) a Matlab matrix is passed in standard Matlab  
 column-major dataformat. This is efficient for drawing of textures but not for  
-processing them via [[Screen]]('[[TransformTexture]]'). Therefore textures need to be  
+processing them via [[Screen]]('TransformTexture'). Therefore textures need to be  
 transformed on demand if used that way. This flag allows to short-cut the  
 process: A setting of 1 will ask for immediate conversion into the optimized  
 format. A setting of 2 will tell PTB that the Matlab matrix has been already  
@@ -85,14 +85,14 @@ random noise textures or other textures generated from a distribution with
 uncorrelated noise-like pixels, e.g., some power spectrum distribution.  
 'textureShader' - optional: If you provide the handle of an [[OpenGL]] GLSL shader  
 program, then this shader program will be executed (bound) during drawing of  
-this texture via the [[Screen]]('[[DrawTexture]]',...); command -- The normal texture  
+this texture via the [[Screen]]('DrawTexture',...); command -- The normal texture  
 drawing operation is replaced by your customized algorithm. This is useful for  
 two purposes: a) Very basic on-the-fly image processing on the texture. b)  
 Procedural shading: Your texture matrix doesn't encode an image, but only  
 per-pixel parameters as input for some formula to compute the real image during  
 drawing. E.g., instead of defining a gabor patch as image or other standard  
 stimulus, one could define it as a mathematical formula to be evaluated at  
-draw-time. The [[Screen]]('[[SetOpenGLTexture]]') command allows you to create purely  
+draw-time. The [[Screen]]('SetOpenGLTexture') command allows you to create purely  
 virtual textures which only consist of such a shader and some virtual size, but  
 don't have any real data matrix associated with it -- all content is generated  
 on the fly.  

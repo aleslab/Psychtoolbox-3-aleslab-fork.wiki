@@ -15,13 +15,13 @@ to cause serious system malfunctions if not selected properly!
 release the cpu for yieldInterval seconds inbetween unsuccessful polling  
 iterations. Valid range is 0.0 to 0.1 secs, with a reasonable default of 0.001  
 secs ie. 1 msec.  
-'[[MutexEnable]]' - Enable (1) or Disable (0) internal mutex locking of driver data  
+'MutexEnable' - Enable (1) or Disable (0) internal mutex locking of driver data  
 structures to prevent potential race-conditions between internal processing  
 threads. Locking is enabled by default. Only disable locking to work around  
 seriously broken audio device drivers or system setups and be aware that this  
 may have unpleasant side effects and can cause all kinds of malfunctions by  
 itself!  
-'lock[[ToCore1]]' - Deprecated: Enable (1) or Disable (0) locking of all audio  
+'lockToCore1' - Deprecated: Enable (1) or Disable (0) locking of all audio  
 engine processing threads to cpu core 1 on Microsoft Windows systems. By default  
 threads are locked to cpu core 1 to avoid problems with timestamping due to bugs  
 in some microprocessors clocks and in Microsoft Windows itself. If you're  

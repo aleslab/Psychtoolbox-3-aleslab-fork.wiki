@@ -1,4 +1,3 @@
-# [[LoadPsychHID]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[LoadPsychHID]] - Try to get [[PsychHID]] linked and loaded on MS-Windows, no  

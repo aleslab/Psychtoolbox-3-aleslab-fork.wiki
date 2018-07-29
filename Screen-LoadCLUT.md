@@ -26,8 +26,8 @@ by the operating system -- there's nothing we can do about this incredibly wise
 decision of the Microsoft system designers :( , so this function is not suitable  
 for CLUT animation, but only for linearizing or calibrating display devices.  
 PLEASE NOTE: [[LoadCLUT]] is only provided to keep old code from OS-9 PTB and old  
-Windows PTB working. It is just a wrapper around '[[LoadNormalizedGammaTable]]'. Use  
-'[[LoadNormalizedGammaTable]]' for new code. That function is independent of DAC  
+Windows PTB working. It is just a wrapper around 'LoadNormalizedGammaTable'. Use  
+'LoadNormalizedGammaTable' for new code. That function is independent of DAC  
 resolution as it takes values in a normalized range between 0.0 and 1.0 and  
 always gives you the highest possible resolution for your gamma table, despite  
 not knowing the real DAC resolution. This function returns the old CLUT as  

@@ -1,12 +1,11 @@
-# [[KbCheck]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[key[[IsDown]], secs, keyCode, deltaSecs] = [[KbCheck]]([deviceNumber])  
+[keyIsDown, secs, keyCode, deltaSecs] = [[KbCheck]]([deviceNumber])  
   
-Return keyboard status (key[[IsDown]]), time (secs) of the status check, and  
+Return keyboard status (keyIsDown), time (secs) of the status check, and  
 keyboard scan code (keyCode).  
   
-   key[[IsDown]]      1 if any key, including modifiers such as <shift\>,  
+   keyIsDown      1 if any key, including modifiers such as <shift\>,  
                   <control\> or <caps lock\> is down. 0 otherwise.  
   
    secs           Time of keypress as returned by [[GetSecs]].  
@@ -43,7 +42,7 @@ computer.
   
 Some users of Laptops experienced the problem of "stuck keys": Some keys  
 are always reported as "down", so [[KbWait]] returns immediately and [[KbCheck]]  
-always reports key[[IsDown]] == 1. This is often due to special function keys.  
+always reports keyIsDown == 1. This is often due to special function keys.  
 These keys or system functionality are assigned vendor specific  
 key codes, e.g., the status of the Laptop lid (opened/closed) could be  
 reported by some special keycode. Whenever the Laptop lid is open, this key  
@@ -58,7 +57,7 @@ this from happening by disabling keyboard input to Matlab: Add a
 [[ListenChar]](0); to the end of your script to enable/disable transmission of  
 keypresses to Matlab. If your script should abort and your keyboard is  
 dead, press CTRL+C to reenable keyboard input -- It is the same as  
-[[ListenChar]](0). See 'help [[ListenChar]]' for more info.  
+[[ListenChar]](0). See 'help ListenChar' for more info.  
   
 [[GetChar]] and [[CharAvail]] are character-oriented (and slow), whereas [[KbCheck]]  
 and [[KbWait]] are keypress-oriented (and fast). If only a meta key was hit,  
@@ -77,7 +76,7 @@ when multiple keyboards are attached to your machine, you can pass in a
 'deviceNumber':  When 'deviceNumber' is -1, [[KbCheck]] will query all  
 keyboard devices and return their "merged state" - The 'keyCode' vector  
 will represent the state of all keys of all keyboards, and the  
-'key[[IsDown]]' flag will be equal to one if at least one key on any of the  
+'keyIsDown' flag will be equal to one if at least one key on any of the  
 keyboards is pressed. When 'deviceNumber' is -2, [[KbCheck]] will query all  
 keypad devices (if any) and return their "merged state", and when  
 'deviceNumber' is -3, [[KbCheck]] will query all keyboard and keypad devices  
@@ -104,7 +103,7 @@ confused by such surprising changes in hardware configuration.
   
 As a little bonus, [[KbCheck]] can also query other HID human input devices  
 which have keys or buttons as if they were keyboards. If you pass in the  
-deviceIndex of a mouse ([[GetMouseIndices]] will provide with them), it will  
+deviceIndex of a mouse [[(GetMouseIndices]] will provide with them), it will  
 report mouse button state as keyboard state. Similar behaviour usually  
 works with Joysticks, Gamepads and other input controllers.  
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  

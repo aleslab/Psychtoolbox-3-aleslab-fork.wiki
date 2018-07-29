@@ -1,4 +1,3 @@
-# [[psychrethrow]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[psychrethrow]](msg) - Replacement for Matlab 6.5s builtin rethrow().  

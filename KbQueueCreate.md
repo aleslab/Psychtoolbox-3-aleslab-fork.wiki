@@ -1,4 +1,3 @@
-# [[KbQueueCreate]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[KbQueueCreate]]([deviceNumber][, keyList][, numValuators=0][, numSlots=10000][, flags=0])  
@@ -29,7 +28,7 @@ The routines [[KbQueueCreate]], [[KbQueueStart]], [[KbQueueStop]], [[KbQueueChec
  Mouse, Joystick, Gamepad, Touchpad, etc. - Stuff that has buttons or keys  
  to press. This way a mouse or joysticks buttons can be used as response  
  devices, ignoring mouse movements etc. If deviceNumber is not specified, the first   
- device is the default (like [[KbCheck]]). If [[KbQueueCreate]] has not been called   
+ device is the default (like [[KbCheck)]]. If [[KbQueueCreate]] has not been called   
  first, the other routines will generate an error message. Likewise, if   
  [[KbQueueRelease]] has been called more recently than [[KbQueueCreate]], the other   
  routines will generate error messages.  

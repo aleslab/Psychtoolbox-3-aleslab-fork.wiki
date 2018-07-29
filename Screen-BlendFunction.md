@@ -18,14 +18,14 @@ Gd Bd Ad]);
  where blendequation is a function that describes how the new [Rs Gs Bs As]  
 color values and previous old values [Rd Gd Bd Ad] should be combined. You can  
 choose the 'blendequation' from a set of defined blend equations via choice of  
-the 'source[[FactorNew]]' and 'destination[[FactorNew]]' arguments. See help  
+the 'sourceFactorNew' and 'destinationFactorNew' arguments. See help  
 [[PsychAlphaBlending]] and the help texts for the functions in that folder for  
 possible choices of blend factors. The default setting of GL\_ONE, GL\_ZERO  
 disables blending.  
-The most common alpha-blending factors are source[[FactorNew]] = GL\_SRC\_ALPHA and  
-destination[[FactorNew]] = GL\_ONE\_MINUS\_SRC\_ALPHA They are needed for proper  
-anti-aliasing (smoothing) by [[Screen]]('[[DrawLines]]'), [[Screen]]('[[DrawDots]]') and for  
-drawing masked stimuli with the [[Screen]]('[[DrawTexture]]') command. See [[DotDemo]],  
+The most common alpha-blending factors are sourceFactorNew = GL\_SRC\_ALPHA and  
+destinationFactorNew = GL\_ONE\_MINUS\_SRC\_ALPHA They are needed for proper  
+anti-aliasing (smoothing) by [[Screen]]('DrawLines'), [[Screen]]('DrawDots') and for  
+drawing masked stimuli with the [[Screen]]('DrawTexture') command. See [[DotDemo]],  
 [[LinesDemo]], [[AlphaImageDemo]], [[GazeContingentDemo]] for a few applications of  
 alpha-blending.  
   
@@ -34,11 +34,11 @@ You can prevent Psychtoolbox from drawing into and changing the content of one
 or more color channels by disabling the color channel for writing. This allows  
 to perform drawing commands that only affect, e.g., the red chahnnel, but not  
 the blue, green or alpha channel. You choose the channels by specification of  
-the 'color[[MaskNew]]' vector: The first element selects if writing to the red color  
+the 'colorMaskNew' vector: The first element selects if writing to the red color  
 channel are allowed (value greater than zero) or disallowed (value equal zero).  
 The 2nd element selects the green channels state, the 3rd element selects the  
 blue channels state and the 4th element selects the alpha channels state. E.g.,  
-setting color[[MaskNew]] equal to [1 1 0 0] would allow updates of the red and green  
+setting colorMaskNew equal to [1 1 0 0] would allow updates of the red and green  
 channel, but not of the blue and alpha channel. A setting of [0 1 0 1] would  
 allow updates to the green- and alpha channel, but not the red- and blue channel  
 etc. The default writemask is 'all enabled' ie. [1 1 1 1].  

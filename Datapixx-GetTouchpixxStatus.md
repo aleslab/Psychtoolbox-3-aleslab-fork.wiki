@@ -14,19 +14,19 @@ details.
 -"logContinuous" is 1 if continuous position/timetag updates will be logged at  
 200Hz during a panel touch, or 0 if logging only returns initial press and  
 release events.  
--"buffer[[BaseAddress]]" is the acquisition data buffer base address within the  
+-"bufferBaseAddress" is the acquisition data buffer base address within the  
 Datapixx.  
 -"bufferSize" is the number of bytes in the acquisition data buffer.  
--"num[[BufferFrames]]" is the total number of samples which fit in the acquisition  
+-"numBufferFrames" is the total number of samples which fit in the acquisition  
 data buffer.  
--"current[[WriteFrame]]" is the buffer frame which will be written by the next  
+-"currentWriteFrame" is the buffer frame which will be written by the next  
 acquired sample.  
--"current[[ReadFrame]]" is the buffer frame which will be read by the next call to  
+-"currentReadFrame" is the buffer frame which will be read by the next call to  
 [[ReadTouchpixxLog]].  
--"new[[LogFrames]]" = current[[WriteFrame]] - current[[ReadFrame]]. This is the maximum  
+-"newLogFrames" = currentWriteFrame - currentReadFrame. This is the maximum  
 number of frames which can be read by the next call to [[ReadTouchpixxLog]], without  
 causing an underflow.  
--"num[[LogUnderflows]]" is the number of [[ReadTouchpixxLog]] underflows which have  
+-"numLogUnderflows" is the number of [[ReadTouchpixxLog]] underflows which have  
 occurred since [[SetTouchpixxLog]]. See [[ReadTouchpixxLog]] for details.  
 See Touchpixx\*Demo files for examples.  
   

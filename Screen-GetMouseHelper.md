@@ -3,14 +3,14 @@
 
 
 This is a helper function called by [[GetMouse]].  Do not call  
-[[Screen]]('[[GetMouseHelper]]'), use [[GetMouse]] instead.  
-"numButtons" is the number of mouse buttons to return in button[[ValueArray]]. 1 <=  
+[[Screen]]('GetMouseHelper'), use [[GetMouse]] instead.  
+"numButtons" is the number of mouse buttons to return in buttonValueArray. 1 <=  
 numButtons <= 32. Ignored on Linux and Windows.  
 "screenNumber" is the number of the PTB screen whose mouse should be queried on  
 setups with multiple connected mice. This value is optional (defaults to zero)  
 and only honored on GNU/Linux. It's meaningless on OS-X or Windows.  
 Well, not quite. If you pass in an onscreen window handle instead of a  
-screenNumber, then the 4th optional return argument "hs[[KbFocus]]" will return 1 if  
+screenNumber, then the 4th optional return argument "hsKbFocus" will return 1 if  
 the given onscreen window has keyboard input focus, 0 otherwise.  
 "mouseIndex" is the optional index of the (mouse)pointer device. Defaults to  
 system pointer. Only honored on Linux.  

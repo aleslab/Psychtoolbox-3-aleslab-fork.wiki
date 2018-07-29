@@ -3,7 +3,7 @@
 
   
 
-  timebase[[FrequencyHz]] = [[MachAbsoluteTimeClockFrequency]]  
+  timebaseFrequencyHz = [[MachAbsoluteTimeClockFrequency]]  
    
   OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
    
@@ -19,7 +19,7 @@
   set which set priority:  
     
     time\_interval\_in\_mach\_units=   
-         time\_interval\_in\_seconds \* timebase[[FrequencyHz]];  
+         time\_interval\_in\_seconds \* timebaseFrequencyHz;  
    
   For more information on the Mach absolute time clock see Apple Technical  
   Q&A 1398:  

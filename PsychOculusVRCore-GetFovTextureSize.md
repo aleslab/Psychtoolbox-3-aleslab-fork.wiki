@@ -9,7 +9,7 @@ updeg, downdeg]. If 'fov' is omitted, the Oculus runtime will be asked for a
 good default field of view and that will be used. The field of view may be  
 dependent on the settings in the Oculus user profile of the currently selected  
 user.  
-'pixels[[PerDisplay]]' Ratio of the number of render target pixels to display pixels  
+'pixelsPerDisplay' Ratio of the number of render target pixels to display pixels  
 at the center of distortion. Defaults to 1.0 if omitted. Lower values can  
 improve performance, at lower quality.  
   

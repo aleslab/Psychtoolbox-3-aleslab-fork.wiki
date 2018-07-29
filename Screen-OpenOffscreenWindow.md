@@ -6,7 +6,7 @@ Open an offscreen window. This is simply an [[OpenGL]] texture that is treated a
 window, so you can draw to it. Offscreen windows should be used to keep old code  
 from OS-9 Psychtoolbox working, or if you need an offscreen drawing canvas for  
 fast drawing, that you can later use as a texture. For quickly displaying  
-premade Matlab image matrices, use the '[[MakeTexture]]' command instead. It allow  
+premade Matlab image matrices, use the 'MakeTexture' command instead. It allow  
 for significantly higher drawing speeds.  
 You can specify a screen (any windowPtr or a screenNumber\>=0) or no  
 screen(screenNumber=-1), but any real screen must already have an open [[Screen]]  
@@ -25,7 +25,7 @@ offscreen window will use its coordinates: origin at its upper left.)
 legal depth: 8, 16, 24, 32. A pixelSize of 0 or [] is replaced by the default of  
 32 bits per pixel. If you specify a screen number of windowPtr, then the default  
 depth is that of the screen or window. If you run your script with the imaging  
-pipeline enabled (imagingmode flag \> 0 in [[Screen]]('[[OpenWindow]]'), then all  
+pipeline enabled (imagingmode flag \> 0 in [[Screen]]('OpenWindow'), then all  
 Offscreen windows always have 4 color channels RGBA and the selectable depths  
 are additionally 64 bits or 128 bits, corresponding to 16 bits or 32 bits  
 floating point precision per color component. If 64 bits are selected but the  
@@ -40,7 +40,7 @@ if possible. Use of GL\_TEXTURE\_2D format is currently not automatically
 compatible with use of specialFlags setting 2.  
 If you set 'specialFlags' to 2 then the offscreen window will be drawn with  
 especially high precision, see specialFlags setting of 2 in help for  
-[[Screen]]('[[DrawTexture]]') for more explanation.  
+[[Screen]]('DrawTexture') for more explanation.  
 A 'specialFlags' == 8 will prevent automatic mipmap-generation for GL\_TEXTURE\_2D  
 textures.  
 A 'specialFlags' == 32 will prevent automatic closing of the offscreen window by  
@@ -53,11 +53,11 @@ pipeline is active, then [[Screen]] will try to allocate the offscreen window wi
 at least the requested number of samples per pixel for anti-aliasing, but  
 gracefully fall back to lower numbers if the hardware isn't capable of handling  
 the requested number. Please note that anti-aliased offscreen windows can't be  
-directly used for transformations in [[Screen]]('[[TransformTexture]]') or for drawing  
-via [[Screen]]('[[DrawTexture]]') -- this is a hardware limitation. To display or use  
+directly used for transformations in [[Screen]]('TransformTexture') or for drawing  
+via [[Screen]]('DrawTexture') -- this is a hardware limitation. To display or use  
 the content of an anti-aliased offscreen window you must first create a normal  
 offscreen window of the same size and color format (same 'rect' and 'pixelSize'  
-parameter), then use [[Screen]]('[[CopyWindow]]', antialiasedWindowhandle,  
+parameter), then use [[Screen]]('CopyWindow', antialiasedWindowhandle,  
 normalWindowhandle); to copy the content to the normal offscreen window. This  
 will perform the actual conversion into anti-aliased and displayable content.  
 If the imaging pipeline is disabled, the 'multiSample' parameter will be  

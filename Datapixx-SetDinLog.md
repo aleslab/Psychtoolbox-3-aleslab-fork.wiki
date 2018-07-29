@@ -5,12 +5,12 @@
 Configure digital input transition logging. The log reports rising and falling  
 edges of the digital inputs, with associated timetags, and is the best way to  
 monitor button box responses or read parallel port data.  
--"buffer[[BaseAddress]]" specifies the start of the RAM buffer which should hold the  
+-"bufferBaseAddress" specifies the start of the RAM buffer which should hold the  
 logged data inside the Datapixx. Use [[ReadDinLog]] to upload the logged data from  
 this address after calling [[StartDinLog]].  
--"num[[BufferFrames]]" specifies the desired size of the log buffer in the Datapixx  
+-"numBufferFrames" specifies the desired size of the log buffer in the Datapixx  
 RAM. This buffer is circular, so it must be large enough to hold all logged  
-transitions between successive calls to [[ReadDinLog]]. new[[LogFrames]] returned by  
+transitions between successive calls to [[ReadDinLog]]. newLogFrames returned by  
 [[GetDinStatus]] indicates the number of transitions logged since the last call to  
 [[ReadDinLog]].  
 Note that the first call to [[StartDinLog]] must be preceeded by a call to [[SetDinLog]]  

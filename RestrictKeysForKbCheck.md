@@ -1,4 +1,3 @@
-# [[RestrictKeysForKbCheck]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Restrict operation of [[KbCheck]] et al. to a subset of keys on the keyboard.  
@@ -23,7 +22,7 @@ ie., all keys will be enabled again after a "clear all"!
   
 Some users of Laptops experienced the problem of "stuck keys": Some keys  
 are always reported as "down", so [[KbWait]] returns immediately and [[KbCheck]]  
-always reports key[[IsDown]] == 1. This is often due to special function keys.  
+always reports keyIsDown == 1. This is often due to special function keys.  
 These keys or system functionality are assigned vendor specific  
 key codes, e.g., the status of the Laptop lid (opened/closed) could be  
 reported by some special keycode. Whenever the Laptop lid is open, this key  

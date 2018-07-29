@@ -3,10 +3,10 @@
 
 
 Add a buffer filled with audio data samples to movie 'moviePtr'.  
-The movie must have been created in '[[CreateMovie]]' with an options string that  
+The movie must have been created in 'CreateMovie' with an options string that  
 enables writing of an audio track into the movie, otherwise this function will  
 fail.  
-You enable writing of audio tracks by adding the keyword '[[AddAudioTrack]]' to the  
+You enable writing of audio tracks by adding the keyword 'AddAudioTrack' to the  
 options string.  
 Alternatively, if your options string is a gst-launch style pipeline  
 description, it must contain one pipeline element with a name option of  

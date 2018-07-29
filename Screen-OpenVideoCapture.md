@@ -6,14 +6,14 @@ Try to open the video source 'deviceIndex' for video capture into onscreen
 window 'windowPtr' and return a handle 'videoPtr' on success. If 'deviceIndex'  
 is left out, it defaults to zero - use the first capture device attached to your  
 machine. You can get a list of all available video capture devices on your  
-system via a call to [[Screen]]('[[VideoCaptureDevices]]'). The positive 'deviceIndex'  
+system via a call to [[Screen]]('VideoCaptureDevices'). The positive 'deviceIndex'  
 values mentioned there can be used to select a specific video capture device.  
 Certain videocapture devices can't get auto-detected and are therefore not  
 addressable this way. For such devices you must find out the type and unique  
 identifier of the device. Then pass in a negative 'deviceIndex' to tell [[Screen]]  
 you want to select a hidden device by its name or id, and pass in the name or id  
 of that hidden device as string in the argument 'targetmoviename'. See 'help  
-[[VideoCapture]]' for more info.  
+VideoCapture' for more info.  
 'roirectangle' if specified, defines the requested size for captured images. The  
 default is to return the maximum size image provided by the capture device. A  
 'roirectangle' setting of [0 0 width height] will not define a region of  
@@ -48,7 +48,7 @@ the captured video to the specified  movie file on your filesystem. PTB will use
 a default video codec for encoding the video stream. If you want to use a  
 specific codec, you can extend the targetmoviename by a string of format  
 :[[CodecType]]=xxx , where xxx is the numeric type id or name of the codec.  
-Please read 'help [[VideoRecording]]' for many more options for tweaking the video  
+Please read 'help VideoRecording' for many more options for tweaking the video  
 recording process via the 'targetmoviename' parameter.  
 'recordingflags' specify the behaviour of harddisc-recording and some other  
 capture operations. Please note that not all flags are supported on all capture  
@@ -92,11 +92,11 @@ mostly untampered true timing to the live capture. By default, framerate
 conversion applies to recording and live feedback if video recording is enabled.  
 A setting of 512 requests that ROI's as defined by the 'roirectangle' parameter  
 get also applied to recorded video. Without this setting, ROI's only apply to  
-live video as returned by [[Screen]]('[[GetCapturedImage]]',...);  
+live video as returned by [[Screen]]('GetCapturedImage',...);  
 A setting of 1024 disables application of ROI's to live video as returned by  
-[[Screen]]('[[GetCapturedImage]]',...);  
+[[Screen]]('GetCapturedImage',...);  
 A setting of 2048 requests immediate conversion of video textures into a format  
-suitable as offscreen window, for use with [[Screen]]('[[TransformTexture]]') or for  
+suitable as offscreen window, for use with [[Screen]]('TransformTexture') or for  
 drawing with custom user provided GLSL shaders. Normally this happens  
 automatically on first use, asking for it explicitely may have performance or  
 convenience benefits.  
@@ -106,7 +106,7 @@ some error message about ''check your filtered caps, if any.''. By default, if
 the flag is omitted, some performance loss will be present, but capture will be  
 more robust with problematic cameras.  
   
-'capture[[EngineType]]' This optional parameter allows selection of the video  
+'captureEngineType' This optional parameter allows selection of the video  
 capture engine to use for this video source. Allowable values are currently 1  
 and 3. A value of 1 selects Firewire video capture via the free software library  
 libdc1394-V2. That engine only supports high performance machine vision cameras  
@@ -122,8 +122,8 @@ supported on all operating systems and allows for video and sound recording of
 captured video and audio streams. Type 'help [[[[GStreamer]]]]' for installation and  
 setup instructions for the required [[[[GStreamer]]]] runtime libraries.  
   
-If you don't specify 'capture[[EngineType]]', the global setting from  
-[[Screen]]('[[Preference]]', '[[DefaultVideoCaptureEngine]]') will be used. If you don't  
+If you don't specify 'captureEngineType', the global setting from  
+[[Screen]]('[[Preference]]', 'DefaultVideoCaptureEngine') will be used. If you don't  
 specify that either then engine selection will default to [[[[GStreamer]]]].  
   
 To summarize:   

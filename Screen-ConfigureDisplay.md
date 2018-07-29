@@ -11,7 +11,7 @@ Possible values for subfunction parameter 'setting':
 'Brightness': Return or set brightness of an attached display device. Many  
 displays and systems don't support this function.  brightness values are in the  
 range 0.0 to 1.0 from darkest to brightest. Returns old brightness setting.  
-'[[NumberOutputs]]': Return number of active separate display outputs for given  
+'NumberOutputs': Return number of active separate display outputs for given  
 screen 'screenNumber'.  
 'Capture': Capture output 'outputId' of a screen 'screenNumber' for exclusive  
 use by Psychtoolbox.  
@@ -41,7 +41,7 @@ previous disabled by Psychtoolbox. If dithering wasn't disabled, then instead
 the given value will be written into the dither control register to modify  
 dithering settings. The meaning of specific values is GPU and vendor specific  
 and only useful for experts.  
-Example call: [[Screen]]('[[ConfigureDisplay]]', 'Dithering', screenNumber,  
+Example call: [[Screen]]('ConfigureDisplay', 'Dithering', screenNumber,  
 ditherEnable);   
   
 'Scanout': Retrieve or set scanout parameters for a given output 'outputId' of  
@@ -54,7 +54,7 @@ It returns and accepts the following optional parameters:
 in the framebuffer.  
 Readonly properties:  
   
-\* Display size "display[[WidthMM]]" x "display[[HeightMM]]" in millimeters, as reported  
+\* Display size "displayWidthMM" x "displayHeightMM" in millimeters, as reported  
 by attached display.  
 \* Video output name "name".  
   

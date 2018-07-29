@@ -4,7 +4,7 @@
 
 Stop a [[PortAudio]] audio device. The 'pahandle' is the handle of the device to  
 stop.  
-'wait[[ForEndOfPlayback]]' - If set to 1, this method will wait until playback of  
+'waitForEndOfPlayback' - If set to 1, this method will wait until playback of  
 the audio stream finishes by itself. This only makes sense if you perform  
 playback with a defined playback duration. The flag will be ignored when  
 infinite repetition is requested (as playback would never stop by itself,  
@@ -30,27 +30,27 @@ if you just want to use this function to wait until playback stops by itself,
 e.g. because the set number of 'repetitions' or the set 'stopTime' has been  
 reached. You can also use this to just change the 'repetitions' or 'stopTime'  
 settings without waiting for anything.  
-The optional parameter 'block[[UntilStopped]]' defines if the subfunction should  
+The optional parameter 'blockUntilStopped' defines if the subfunction should  
 wait until sound processing has really stopped (at a setting of 1, which is the  
 default), or if the function should return with minimal delay after only  
-scheduling a stop at a zero setting. If 'wait[[ForEndOfPlayback]]' is set to 1, then  
-'block[[UntilStopped]]' is meaningless and the function will always block until the  
+scheduling a stop at a zero setting. If 'waitForEndOfPlayback' is set to 1, then  
+'blockUntilStopped' is meaningless and the function will always block until the  
 stop is completed.  
 The optional parameter 'stopTime' allows to set a defined system time when  
 playback should stop by itself. Similar, the optional 'repetitions' setting  
 allows to change the number of repetitions after which playback should stop by  
 itself. These settings allow you to override the same settings made during a  
-call to the 'Start' or '[[RescheduleStart]]' function.  
+call to the 'Start' or 'RescheduleStart' function.  
 The optional return argument 'startTime' returns an estimate of when the stopped  
 stream actually started its playback and/or recording. Its the same timestamp as  
 the one returned by the start command when executed in waiting mode.  
-'end[[PositionSecs]]' is the final playback/recording position in seconds. 'xruns'  
+'endPositionSecs' is the final playback/recording position in seconds. 'xruns'  
 is the number of buffer over- or underruns. This should be zero if the playback  
 operation was glitch-free, however a zero value doesn't imply glitch free  
 operation, as the glitch detection algorithm can miss some types of glitches.  
-The optional return argument 'est[[StopTime]]' returns an estimate of when playback  
+The optional return argument 'estStopTime' returns an estimate of when playback  
 likely stopped.  
-The return arguments are undefined if you set the 'block[[UntilStopped]]' flag to  
+The return arguments are undefined if you set the 'blockUntilStopped' flag to  
 zero.  
   
 

@@ -4,7 +4,7 @@
 
 Mark start of a new 3D head tracked render cycle for Oculus device 'oculusPtr'.  
 Return values are the vectors which define the two eye cameras positions and  
-orientations for the left eye and right eye 'eye[[PoseL]]' and 'eye[[PoseR]]'. The  
+orientations for the left eye and right eye 'eyePoseL' and 'eyePoseR'. The  
 vectors are of form [tx, ty, tz, rx, ry, rz, rw] - A 3 component 3D position  
 followed by a 4 component rotation quaternion.  
 'tracked' Tracking status flags: 0 = Head not tracked at the moment. 1 = Head  

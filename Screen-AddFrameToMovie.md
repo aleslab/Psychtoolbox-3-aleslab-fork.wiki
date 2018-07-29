@@ -6,7 +6,7 @@ Get an image from a window or texture and add it as a new video frame to a
 movie.  
   
 Calling this function on an onscreen window while an asynchronous flip is  
-pending on the window due to [[Screen]]('[[AsyncFlipBegin]]') is not allowed. Finalize  
+pending on the window due to [[Screen]]('AsyncFlipBegin') is not allowed. Finalize  
 such flips first. Readback of other onscreen or offscreen windows or textures is  
 possible during async flip, but discouraged because it will have a significant  
 impact on performance.  
@@ -18,7 +18,7 @@ whose image should be added.
 The function will only honor the top-left corner of the 'rect' argument, but  
 ignore the bottom-right corner and thereby the width and height as defined by  
 the 'rect'. The size of added video frames is fully defined as the fixed size of  
-movie frames as specified at movie creation time via the [[Screen]]('[[CreateMovie]]')  
+movie frames as specified at movie creation time via the [[Screen]]('CreateMovie')  
 call. The specified image region must be fully contained inside the window.  
   
 "bufferName" is a string specifying the buffer from which to copy the image: The  
@@ -29,11 +29,11 @@ to your display device at that moment. On [[OpenGL]]-ES graphics hardware, all
 'bufferName' settings except 'backBuffer' or 'drawBuffer' will be ignored and  
 image data is always read from either the 'drawBuffer' or the 'backBuffer'. This  
 is an unavoidable system limitation of such embedded hardware.  
-If frame-sequential stereo mode is enabled, 'front[[LeftBuffer]]' returns the image  
-generated for the left eye, 'front[[RightBuffer]]' returns the right-eye view. If  
+If frame-sequential stereo mode is enabled, 'frontLeftBuffer' returns the image  
+generated for the left eye, 'frontRightBuffer' returns the right-eye view. If  
 double-buffering is enabled, you can also return the 'backBuffer', i.e. what  
 your subject will see after the next [[Screen]]('[[Flip]]') command, and for  
-frame-sequential stereo also 'back[[LeftBuffer]]' and 'back[[RightBuffer]]'  
+frame-sequential stereo also 'backLeftBuffer' and 'backRightBuffer'  
 respectively. Both the 'frontBuffer' and 'backBuffer' images and their stereo  
 variants will return the final images as they are really encoded in the system  
 framebuffer and sent to the video outputs of your graphics hardware. These  
@@ -49,32 +49,32 @@ If the imaging pipeline is enabled, you can also return the content of the
 unprocessed backbuffer, ie. before processing by the pipeline, by requesting  
 'drawBuffer'.  
 If the imaging pipeline is enabled, querying the 'backBuffer' will only give you  
-up to date results after you called [[Screen]]('[[Flip]]') or [[Screen]]('[[AsyncFlipBegin]]')  
-or [[Screen]]('[[DrawingFinished]]'), otherwise you may encounter stale results. If our  
+up to date results after you called [[Screen]]('[[Flip]]') or [[Screen]]('AsyncFlipBegin')  
+or [[Screen]]('DrawingFinished'), otherwise you may encounter stale results. If our  
 own homegrown frame-sequential stereo mode is in use, querying the  
-'back[[LeftBuffer]]' and 'back[[RightBuffer]]' is well defined, after a [[Screen]]('[[Flip]]')  
-or [[Screen]]('[[DrawingFinished]]'), but querying the 'front[[LeftBuffer]]' or  
-'front[[RightBuffer]]' or 'frontBuffer' will result in an assignment of left- and  
+'backLeftBuffer' and 'backRightBuffer' is well defined, after a [[Screen]]('[[Flip]]')  
+or [[Screen]]('DrawingFinished'), but querying the 'frontLeftBuffer' or  
+'frontRightBuffer' or 'frontBuffer' will result in an assignment of left- and  
 right- stereo images that is mostly based on chance, e.g., you may get  
 accidentally swapped left- and rightBuffer images!  
   
 "moviePtr" is the optional handle to the movie to which the video frame should  
-be added. You can get this handle from the [[Screen]]('[[CreateMovie]]') function when  
+be added. You can get this handle from the [[Screen]]('CreateMovie') function when  
 creating the movie. By default frames are added to the first movie created with  
-[[Screen]]('[[CreateMovie]]').  
+[[Screen]]('CreateMovie').  
   
 "frameduration" optionally defines the display duration of the added video frame  
-in units of movie frame intervals. See the help for '[[CreateMovie]]' for further  
+in units of movie frame intervals. See the help for 'CreateMovie' for further  
 explanation of "frameduration".  
   
 Movie images are stored with 8 bits or 16 bits resolution per pixel color  
 component. Images are stored as one (RED), three (RGB) or four channel (RGBA)  
 frames. The number of channels and bitdepth is selected in the  
-[[Screen]]('[[CreateMovie]]') call and then kept fixed throughout the movie. [[OpenGL]]-ES  
+[[Screen]]('CreateMovie') call and then kept fixed throughout the movie. [[OpenGL]]-ES  
 hardware only supports 8 bit storage in RGB or RGBA. Not all video codecs allow  
 for lossless encoding or encoding of all color channels.  
   
-See [[Screen]]('[[CreateMovie]]?') for help on movie creation.  
+See [[Screen]]('CreateMovie?') for help on movie creation.  
   
 
 

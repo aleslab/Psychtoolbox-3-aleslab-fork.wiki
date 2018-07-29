@@ -14,7 +14,7 @@ latency for expensive sample rate conversion, sample format conversion, and
 bounds checking/clipping.  
 Instead of a matrix, you can also pass in the bufferhandle of an audio buffer as  
 'bufferdata'. This buffer must have been created beforehand via  
-[[PsychPortAudio]]('[[CreateBuffer]]', ...). Its content must satisfy the same  
+[[PsychPortAudio]]('CreateBuffer', ...). Its content must satisfy the same  
 constraints as in case of passing a Matlab matrix. The content will be copied  
 from the given buffer to the standard audio buffer, so it is safe to delete that  
 source buffer if you want.  
@@ -33,7 +33,7 @@ use if you really know what you're doing!
 It will also fail if you try to refill more than the total buffer capacity.  
 Default is to not do streaming refills, i.e., the buffer is filled in one batch  
 while playback is stopped. Such a refill will also reset any playloop setting  
-done via the '[[SetLoop]]' subfunction to the full size of the refilled buffer.  
+done via the 'SetLoop' subfunction to the full size of the refilled buffer.  
 If the 'streamingrefill' flag is non-zero and the optional 'startIndex' argument  
 is provided, then the refilling of the buffer will happen at the provided linear  
 sample index 'startIndex'. If the argument is omitted, new data will be appended  
@@ -44,13 +44,13 @@ Optionally the function returns the following values:
 'underflow' A flag: If 1 then the audio buffer underflowed because you didn't  
 refill it in time, ie., some audible glitches were present in playback and your  
 further playback timing is screwed.  
-'next[[SampleStartIndex]]' This is the absolute index in samples since start of  
+'nextSampleStartIndex' This is the absolute index in samples since start of  
 playback of the sample that would follow after the last sample you added during  
-this '[[FillBuffer]]' call, ie., the first sample during a successive '[[FillBuffer]]'  
+this 'FillBuffer' call, ie., the first sample during a successive 'FillBuffer'  
 call.  
-'next[[SampleETASecs]]' This value is undefined ([[NaN]]) if playback isn't running.  
+'nextSampleETASecs' This value is undefined [[(NaN)]] if playback isn't running.  
 During a streaming refill, it contains the predicted audio onset time in seconds  
-of the sample with index 'next[[SampleStartIndex]]'. Please note that this  
+of the sample with index 'nextSampleStartIndex'. Please note that this  
 prediction can accumulate a prediction error if your buffer is so large that it  
 contains samples that will only playback far in the future.  
   

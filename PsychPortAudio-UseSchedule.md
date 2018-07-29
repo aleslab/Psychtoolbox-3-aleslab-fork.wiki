@@ -26,7 +26,7 @@ reset and rewrite a schedule each time after playback/processing of a schedule
 has finished or has been stopped.  
 A 'enableSchedule' setting of 3 will reactivate an existing schedule, ie.  
 prepare it for a replay.  
-See the subfunction '[[AddToSchedule]]' on how to populate the schedule with actual  
+See the subfunction 'AddToSchedule' on how to populate the schedule with actual  
 entries.  
   
 

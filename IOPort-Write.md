@@ -12,7 +12,7 @@ sent/written in the background while your code continues to execute - There may
 be an arbitrary delay until data transmission is really finished. The default  
 setting is 1, ie. blocking writes - The function waits until data transmission  
 is really finished. You can also use blocking == 2 to request a different mode  
-for blocking writes, where [[[[IOPort]]]] is polling for write-completion instead of a  
+for blocking writes, where [[IOPort]] is polling for write-completion instead of a  
 more cpu friendly wait. This may decrease latency for certain applications.  
 Another even more agressive polling method is implemented via blocking == 3 on  
 Linux systems with some limited set of hardware, e.g., real native serial ports.  

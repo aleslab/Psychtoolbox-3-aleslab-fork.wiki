@@ -5,32 +5,32 @@
 Add a new item to an existing schedule for audio playback on audio device  
 'pahandle'.  
 The schedule must have been created and enabled already via a previous call to  
-'[[UseSchedule]]'. The function returns if the addition of a new item was  
+'UseSchedule'. The function returns if the addition of a new item was  
 successfull via the return argument 'success' (1=Success, 0=Failed), and the  
 number of remaining free slots in 'freeslots'. Failure to add an item can happen  
 if the schedule is full. If playback is running, you can simply retry after some  
 time, because eventually the playback will consume and thereby free at least one  
 slot in the schedule. If playback is stopped and you get this failure, you  
 should reallocate the schedule with a bigger size via a proper call to  
-'[[UseSchedule]]'.  
+'UseSchedule'.  
 Please note that after playback/processing of a schedule has finished by itself,  
 or due to 'Stop'ping the playback via the stop function, you should clear or  
 reactivate the schedule and rewrite it, otherwise results at next call to  
 'Start' may be undefined. You can clear/reactivate a schedule efficiently  
-without resizing it by calling '[[UseSchedule]]' with an enableFlag of 2 or 3.  
+without resizing it by calling 'UseSchedule' with an enableFlag of 2 or 3.  
   
 The following optional paramters can be used to define the new slot in the  
 schedule:  
 'bufferHandle' Handle of the audio buffer which should be used for playback of  
 this slot. The default value zero will play back the standard audio buffer  
-created by a call to '[[FillBuffer]]'.  
+created by a call to 'FillBuffer'.  
 'repetitions' How often should playback of this slot be repeated. Fractional  
 positive values are allowed, the value zero (ie. infinite repetition) is not  
 allowed in this driver release.  
 'startSample' and 'endSample' define a playback loop - a subsegment of the audio  
-buffer to which playback should be restricted, and '[[UnitIsSeconds]]' tells if the  
+buffer to which playback should be restricted, and 'UnitIsSeconds' tells if the  
 given loop boundaries are expressed in audio sample frames, or in seconds  
-realtime. See the help for the '[[SetLoop]]' function for more explanation.  
+realtime. See the help for the 'SetLoop' function for more explanation.  
   
 'specialFlags' is an optional parameter to pass in some special mode flags to  
 alter processing of a slot: Defaults to zero. If the value '1' is used (or  

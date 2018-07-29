@@ -1,4 +1,3 @@
-# [[TouchEventFlush]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 nflushed = [[TouchEventFlush]](deviceIndex)  

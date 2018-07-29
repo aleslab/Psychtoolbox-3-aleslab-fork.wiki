@@ -1,4 +1,3 @@
-# [[KbQueueFlush]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
  nflushed = [[KbQueueFlush]]([deviceIndex][flushType=1])  

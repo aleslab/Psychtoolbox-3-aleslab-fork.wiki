@@ -30,7 +30,7 @@ assuming input data that is of type 'gltype' and in numeric data format
 data. This is mostly useful for injecting high dynamic range texture images and  
 other exotic texture formats.  
 'specialFlags' Special optional texture flags, see help for  
-[[Screen]]('[[MakeTexture]]').  
+[[Screen]]('MakeTexture').  
 The function returns the textureHandle of the PTB texture and its defining  
 rectangle. This routine allows external C-Code (Mex- or Oct-Files) to inject raw  
 image data as a texture into PTB.   

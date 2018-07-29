@@ -1,4 +1,3 @@
-# [[KbQueueCheck]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
  [pressed, firstPress, firstRelease, lastPress, lastRelease] = [[KbQueueCheck]]([deviceIndex])  

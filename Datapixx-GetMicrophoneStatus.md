@@ -17,24 +17,24 @@ or 0 if stopped.
 -"scheduleRate" is the audio sample rate in samples per second.  
 -"lrMode" is the left/right ear acquisition mode (see [[SetMicrophoneSchedule]] for  
 details).  
--"buffer[[BaseAddress]]" is the acquisition data buffer base address within the  
+-"bufferBaseAddress" is the acquisition data buffer base address within the  
 Datapixx.  
 -"bufferSize" is the number of bytes in the acquisition data buffer.  
--"num[[BufferFrames]]" is the total number of samples which fit in the acquisition  
+-"numBufferFrames" is the total number of samples which fit in the acquisition  
 data buffer.  
--"current[[WriteFrame]]" is the buffer frame which will be written by the next  
+-"currentWriteFrame" is the buffer frame which will be written by the next  
 acquired audio sample.  
--"current[[ReadFrame]]" is the buffer frame which will be read by the next streaming  
+-"currentReadFrame" is the buffer frame which will be read by the next streaming  
 call to [[ReadMicrophoneBuffer]].  
--"new[[BufferFrames]]" = current[[WriteFrame]] - current[[ReadFrame]]. This is the maximum  
+-"newBufferFrames" = currentWriteFrame - currentReadFrame. This is the maximum  
 number of frames which can be read by the next call to [[ReadMicrophoneBuffer]] in  
 streaming mode, without causing a streaming underflow.  
--"max[[ScheduleFrames]]", if non-0, is the value of current[[WriteFrame]] which will  
+-"maxScheduleFrames", if non-0, is the value of currentWriteFrame which will  
 automatically stop the schedule.  
--"num[[StreamUnderflows]]" is the number of [[ReadMicrophoneBuffer]] streaming  
+-"numStreamUnderflows" is the number of [[ReadMicrophoneBuffer]] streaming  
 underflows which have occurred since [[SetMicrophoneSchedule]]. See  
 [[ReadMicrophoneBuffer]] for details.  
--"num[[StreamOverflows]]" is the number of [[ReadMicrophoneBuffer]] streaming overflows  
+-"numStreamOverflows" is the number of [[ReadMicrophoneBuffer]] streaming overflows  
 which have occurred since [[SetMicrophoneSchedule]]. See [[ReadMicrophoneBuffer]] for  
 details.  
 See [[DatapixxMicrophone]]\*Demo and [[DatapixxAudioFeedbackDemo]] files for examples.  

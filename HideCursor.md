@@ -1,4 +1,3 @@
-# [[HideCursor]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[HideCursor]]([screenid=0][, mouseid])  

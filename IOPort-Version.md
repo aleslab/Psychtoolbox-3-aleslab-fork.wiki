@@ -2,7 +2,7 @@
 ## [[Psychtoolbox]] &#8250; [[IOPort]].{mex*,dll} subfunction
 
 
-return the version of [[[[IOPort]]]] in a struct  
+return the version of [[IOPort]] in a struct  
 
 
 <<=====See also:=====

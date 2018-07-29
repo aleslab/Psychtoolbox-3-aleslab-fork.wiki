@@ -11,7 +11,7 @@ Normal, bold, and italic styles are supported on all systems and renderers.
 Underline is supported on OSX and Windows. Outline is supported on Linux.  
 Condense and Extend are supported on Linux and OSX.  
 You can assign a default font style for new windows via a call to  
-[[Screen]]('[[Preference]]', '[[DefaultFontStyle]]'). The initial default font style is  
+[[Screen]]('[[Preference]]', 'DefaultFontStyle'). The initial default font style is  
 operating system dependent.  
 Not all fonts support all style settings. Unsupported settings for the currently  
 selected font will be silently ignored.  

@@ -1,34 +1,33 @@
-# [[ScreenDrawDots]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-Workaround-Wrapper for the [[Screen]]('[[DrawDots]]') function.  
+Workaround-Wrapper for the [[Screen]]('DrawDots') function.  
   
 Usage: [[ScreenDrawDots]](windowPtr, xy [, dotdiameter=1][, dotcolor=white][, center2D][, dot\_type=1]);  
   
-This function is the equivalent of the [[Screen]]('[[DrawDots]]') subfunction  
+This function is the equivalent of the [[Screen]]('DrawDots') subfunction  
 for fast drawing of 2D dots. It has the same parameters as that function,  
 so it can be used as a drop-in replacement in many cases.  
   
-On most systems, this function will simply call [[Screen]]('[[DrawDots]]',...);  
+On most systems, this function will simply call [[Screen]]('DrawDots',...);  
 passing it all parameters you provided, so you'll get exactly that  
 functionality, minus a little bit of performance loss due to the extra  
 call overhead.  
   
 On severely broken systems (like the piece of junk that Apple calls Snow  
 Leopard 10.6.3), where the iPhone company managed to screw up their [[OpenGL]]  
-implementation so badly that even [[Screen]]('[[DrawDots]]') doesn't work, it  
-will try to use a different method to emulate '[[DrawDots]]' behaviour as  
+implementation so badly that even [[Screen]]('DrawDots') doesn't work, it  
+will try to use a different method to emulate 'DrawDots' behaviour as  
 closely as possible. This is a hack! It will incur significant  
 performance loss and it will provide an imperfect emulation which  
-should work ok for simple cases of usage of '[[DrawDots]]', but may not work  
+should work ok for simple cases of usage of 'DrawDots', but may not work  
 perfectly (or at all) for complex usage or with high precision framebuffers.  
   
 For syntax and further help, see help of "[[Screen]] [[DrawDots]]?"  
   
-To replace direct calls to [[Screen]]('[[DrawDots]]',...); with calls to this  
+To replace direct calls to [[Screen]]('DrawDots',...); with calls to this  
 function, simply use text search & replace of your text editor to search  
 for:  
-      [[Screen]]('[[DrawDots]]'  
+      [[Screen]]('DrawDots'  
   
 ### and set the replace text to:  
   

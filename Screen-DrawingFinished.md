@@ -3,7 +3,7 @@
 
 
 Tell Psychtoolbox that no further drawing commands will be issued to 'windowPtr'  
-before the next [[Screen]]('[[Flip]]') or [[Screen]]('[[AsyncFlipBegin]]') command.  
+before the next [[Screen]]('[[Flip]]') or [[Screen]]('AsyncFlipBegin') command.  
   
 This is a hint that allows to optimize drawing performance on some occasions.  
 Don't issue this command multiple times between a [[Flip]], it will degrade  

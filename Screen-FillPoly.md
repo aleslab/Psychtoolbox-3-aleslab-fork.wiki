@@ -15,7 +15,7 @@ self-intersecting polygons is much slower (\> 30x slower), and drawing concave
 self-intersecting polygons is extremely slow, e.g. \> 2000 times slower. If you  
 have to draw very irregular polygons with may points, it might be a good idea to  
 preprocess them in some way and maybe break them up into a sequence of more  
-convex/regular polygons before submitting them to '[[FillPoly]]'. Or you may want to  
+convex/regular polygons before submitting them to 'FillPoly'. Or you may want to  
 use some custom written drawing function for your purpose which is optimized for  
 drawing your type of polygons.   
 

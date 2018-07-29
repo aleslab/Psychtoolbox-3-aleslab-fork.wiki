@@ -1,4 +1,3 @@
-# [[KbTriggerWait]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 secs = [[KbTriggerWait]](keyCode, [deviceNumber])  
@@ -6,7 +5,7 @@ secs = [[KbTriggerWait]](keyCode, [deviceNumber])
 Waits until one or more trigger keys have been pressed and returns the  
 time of the first key press in seconds. The keyCode argument can be a  
 vector of key indices. For example, to check for the 't' key as the  
-trigger use [[KbTriggerWait]]([[KbName]]('t')), to check for 't' and the escape  
+trigger use [[KbTriggerWait]][[(KbName]]('t')), to check for 't' and the escape  
 key, use [[KbTriggerWait]]([[[KbName]]('t'), [[KbName]]('ESCAPE')]).  
   
 You cannot use [[KbTriggerWait]] while a queue created by [[KbQueueCreate]]  

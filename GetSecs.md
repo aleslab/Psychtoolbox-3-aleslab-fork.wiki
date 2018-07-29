@@ -25,7 +25,7 @@
   On Windows machines the high precision [[QueryPerformanceCounter]]() call   
   is used to get the number of seconds since system start up, if a   
   performance counter is available. Otherwise, or if the high precision timer  
-  is found to be defective or unreliable, the less accurate time[[GetTime]]()  
+  is found to be defective or unreliable, the less accurate timeGetTime()  
   system call is used. Some windows systems and pc's are known to have  
   defective or unreliable timing facilities under some conditions.  
   Psychtoolbox tries to detect and handle such systems at runtime - it  

@@ -1,4 +1,3 @@
-# [[psychlasterror]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[psychlasterror]] - Replacement for Matlab-7 'lasterror'.  

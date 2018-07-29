@@ -1,4 +1,3 @@
-# [[PredictVisualOnsetForTime]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 tonset = [[PredictVisualOnsetForTime]](window, when [, refreshinterval])  
@@ -7,7 +6,7 @@ Map a specific requested 'when' visual onset time, as you would pass it as
 'when' parameter to [[Screen]]('[[Flip]]', window, when); to the estimated onset  
 time of the "flipped" stimulus.  
   
-By default, the refresh interval from [[Screen]]('[[GetFlipInterval]]', window);  
+By default, the refresh interval from [[Screen]]('GetFlipInterval', window);  
 is used for calculation, but you can provide an optional  
 'refreshinterval' to override this choice.  
   
@@ -29,7 +28,7 @@ prediction will be wrong.
 ### Accuracy of prediction:  
   
 On Linux with FOSS graphics drivers on Intel, AMD and [[NVidia]] hardware,  
-and some dedicated [[SoC]]'s, precision should be accurate to the low usecs  
+and some dedicated SoC's, precision should be accurate to the low usecs  
 range.  
   
 On other systems that support timing via beamposition queries, the prediction  

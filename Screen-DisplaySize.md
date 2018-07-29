@@ -3,7 +3,7 @@
 
 
 Return the physical width and height of the output display device associated  
-with '[[ScreenNumber]]'. The size is returned in units of millimeters as reported by  
+with 'ScreenNumber'. The size is returned in units of millimeters as reported by  
 the display device itself to the OS. On [[MacOS]]-X, if Extended Display  
 Identification Data (EDID) for the display device is not available, the size is  
 estimated by OS-X based on the device width and height in pixels, with an  

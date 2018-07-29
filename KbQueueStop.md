@@ -1,4 +1,3 @@
-# [[KbQueueStop]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[KbQueueStop]]([deviceIndex])  

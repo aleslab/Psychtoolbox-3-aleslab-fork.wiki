@@ -1,4 +1,3 @@
-# [[KbWait]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [secs, keyCode, deltaSecs] = [[KbWait]]([deviceNumber][, forWhat=0][, untilTime=inf])  
@@ -44,8 +43,8 @@ via:
  [[KbWait]]([], 2);  
   
 If you would set 'forWhat' to 3 then it would wait for releasing the key  
-after pressing it againg, ie. wait[[ForAllKeysReleased]] -\> wait[[ForKeypress]]  
--\> wait[[ForAllKeysReleased]] -\> Return [secs, keyCode] of the key press.  
+after pressing it againg, ie. waitForAllKeysReleased -\> waitForKeypress  
+-\> waitForAllKeysReleased -\> Return [secs, keyCode] of the key press.  
   
   
 OSX and Linux: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
@@ -64,7 +63,7 @@ change, the function can be reset using "clear [[KbWait]]".
   
 As a little bonus, [[KbWait]] can also query other HID human input devices  
 which have keys or buttons as if they were keyboards. If you pass in the  
-deviceIndex of a mouse ([[GetMouseIndices]] will provide with them), it will  
+deviceIndex of a mouse [[(GetMouseIndices]] will provide with them), it will  
 treat mouse button state as keyboard state. Similar behaviour usually  
 works with Joysticks, Gamepads and other input controllers.  
   

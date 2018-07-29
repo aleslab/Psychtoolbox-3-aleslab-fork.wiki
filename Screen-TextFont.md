@@ -12,7 +12,7 @@ The font name can be a string of at most 255 characters length, e.g.
 'Helvetica', or a list containing one string of at most 255 characters, e.g.  
 {'Helvetica'}. The default font depends on the operating system and is selected  
 for good readability. You can query and change it via a call to  
-[[Screen]]('[[Preference]]', '[[DefaultFontName]]').  
+[[Screen]]('[[Preference]]', 'DefaultFontName').  
 It's ok to request a non-existent font; this will have no effect. If you care,  
 call [[TextFont]] again to find out whether you got the font you requested. See  
 [[FontDemo]].  
@@ -29,7 +29,7 @@ Depending on the selected text renderer, Linux can be picky about the supplied
 fonts - if you request a non-existent font with the legacy text renderer, the  
 [[DrawText]] command will fail with an error message. However, with the default FTGL  
 text renderer on Linux, Linux will be lenient in its font selection. If you call  
-[[Screen]]('[[TextFont]]') after you've drawn some text, the command will return the  
+[[Screen]]('TextFont') after you've drawn some text, the command will return the  
 font family name of the true selected font.   
 
 

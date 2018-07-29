@@ -4,7 +4,7 @@
 
 Draw many textures at once, either one texture to many locations or many  
 textures.  
-This function accepts the same parameters as [[Screen]]('[[DrawTexture]]'), but it is  
+This function accepts the same parameters as [[Screen]]('DrawTexture'), but it is  
 optimized for drawing many textures. You can leave out each argument, a default  
 setting will be used in that case, provide it once to apply it to all drawn  
 items, or provide a vector or matrix with a individual setting for each drawn  

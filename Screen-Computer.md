@@ -12,7 +12,7 @@ the time of the Psychtoolbox release, ie., if the given system was tested and
 shown to work with the given Psychtoolbox, so there can be some expectation of  
 Psychtoolbox working with this system. This doesn't mean that you will get  
 support in case of problems though, as support for your system may have ended if  
-it isn't a recent enough system. '[[MACAddress]]' may contain the MAC address of  
+it isn't a recent enough system. 'MACAddress' may contain the MAC address of  
 your ethernet adapter.  
 All other fields or additional sub-structures are platform-dependent, so their  
 presence can not be relied on.  

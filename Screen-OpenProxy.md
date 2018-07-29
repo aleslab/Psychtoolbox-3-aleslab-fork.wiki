@@ -11,16 +11,16 @@ different image processing subtasks, attach proper user defined hook chains to
 it, and then switch between different hook chains by simply passing different  
 proxy objects to the image processing functions. This way we are not limited to  
 a fixed number of imaging hooks but can create new ones dynamically. Read 'help  
-[[PsychGLImageProcessing]]' for more infos about proxies and the pipeline.   
+PsychGLImageProcessing' for more infos about proxies and the pipeline.   
   
 'windowPtr' is a handle to an associated parent onscreen window. Just pass the  
 handle of the onscreen window for which image processing is supposed to take  
 place. The routine returns a handle 'proxyPtr' to the new proxy object. You can  
 delete proxy objects via the regular [[Screen]]('[[Close]]', proxyPtr) or  
-[[Screen]]('[[CloseAll]]'); command as you would do with textures or windows. You can  
+[[Screen]]('CloseAll'); command as you would do with textures or windows. You can  
 add or modify hook functions by passing the 'proxyPtr' to the  
 [[Screen]]('Hookfunction', ...) subfunction. You can apply a proxy via the  
-[[Screen]]('[[TransformTexture]]') function. 'imagingmode' flags to define the boundary  
+[[Screen]]('TransformTexture') function. 'imagingmode' flags to define the boundary  
 conditions for image processing.   
 
 

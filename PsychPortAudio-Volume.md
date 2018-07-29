@@ -37,11 +37,11 @@ know about such additional settings and can't control them in any way!
   
 If you need to modulate output volume over time, you can also attach an  
 additional slave device whose opMode is set to act as an [[AMmodulator]] to a master  
-or slave device, see help for '[[OpenSlave]]'. Such a slave device will not output  
+or slave device, see help for 'OpenSlave'. Such a slave device will not output  
 sound itself, but use the data stored in its playback buffers to modulate the  
 amplitude of its parent slave, or of the summed signal of all previously  
 attached slaves for a master over time. Example: You create a master device,  
-then '[[OpenSlave]]' three regular slave devices, then '[[OpenSlave]]' a [[AMmodulator]]  
+then 'OpenSlave' three regular slave devices, then 'OpenSlave' a [[AMmodulator]]  
 slave device. During playback, the sound signals of the three regular slaves  
 will be mixed together. The combined signal will be multiplied by the per-sample  
 volume values provided by the [[AMmodulator]] slave device, thereby modulating the  
@@ -51,8 +51,8 @@ after the [[AMmodulator]], their signal would not get modulated, but simply adde
 the modulated signal of the first three devices.  
   
 You can also modulate only the signals of a specific slave device, by attaching  
-the modulator to that slave device in the '[[OpenSlave]]' call. You'd simply pass  
-the handle of the slave that should be modulated to '[[OpenSlave]]', instead of the  
+the modulator to that slave device in the 'OpenSlave' call. You'd simply pass  
+the handle of the slave that should be modulated to 'OpenSlave', instead of the  
 handle of a master device.  
   
   

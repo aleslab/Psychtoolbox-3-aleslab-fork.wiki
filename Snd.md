@@ -1,4 +1,3 @@
-# [[Snd]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 err = [[Snd]](command,[signal],[rate],[sampleSize])  
@@ -11,7 +10,7 @@ Have a look at the help for [[PsychPortAudio]] ("help [[PsychPortAudio]]" and
 driver, which is recommended for most purposes.  
   
 [[Snd]]() is a rather dumb and primitive wrapper around the [[PsychPortAudio]]()  
-driver. It uses [[PsychPortAudio]]'s most basic functionality to achieve  
+driver. It uses PsychPortAudio's most basic functionality to achieve  
 "sort of ok" sound playback. The driver is used in high-latency,  
 low-timing precision mode, so [[Snd]]()'s audio playback timing will likely  
 be very unreliable.  
@@ -38,7 +37,7 @@ available and this function will fail!
   
 [[Snd]]('Play', signal [, rate][, sampleSize]) plays a sound.  
   
-rate=[[Snd]]('[[DefaultRate]]') returns the default sampling rate in Hz, which  
+rate=[[Snd]]('DefaultRate') returns the default sampling rate in Hz, which  
 currently is 22254.5454545454 Hz on all platforms for the old style sound  
 implementation, and the default device sampling rate if [[PsychPortAudio]] is  
 used. This default may change in the future, so please either specify a  
@@ -61,7 +60,7 @@ implementation and is silently ignored .
   
 [[Snd]]('Wait') waits until the sound is done playing.  
   
-isPlaying=[[Snd]]('[[IsPlaying]]') returns true if any sound is playing, and  
+isPlaying=[[Snd]]('IsPlaying') returns true if any sound is playing, and  
 false (0) otherwise.  
   
 [[Snd]]('Quiet') stops the sound currently playing and flushes the queue, but  
@@ -80,7 +79,7 @@ and supply the appropriately modified array to [[Snd]].)
 played. We suggest you always specify the "rate" parameter. If not  
 specified, the sample "rate", on all platforms, defaults to OS9's  
 standard hardware sample rate of 22254.5454545454 Hz. That value is  
-returned by [[Snd]]('[[DefaultRate]]'). Other values can be specified.  
+returned by [[Snd]]('DefaultRate'). Other values can be specified.  
   
 OSX & WIN: "samplesize". [[Snd]] accepts the sampleSize argument and passes  
 it to the Matlab SOUND command.  SOUND (and therefore [[Snd]] also) obeys the  
@@ -109,7 +108,7 @@ raising the issue.)
 NOTE: We suggest you always specify the "rate" parameter. If not  
 specified, the sample rate, on all platforms, defaults to OS9's  
 standard hardware sample rate of 22254.5454545454 Hz. That value is returned  
-by [[Snd]]('[[DefaultRate]]').  
+by [[Snd]]('DefaultRate').  
   
 See also [[PsychPortAudio]], [[Beeper]], AUDIOPLAYER, PLAY, [[MakeBeep]], READSND, and WRITESND.  
 

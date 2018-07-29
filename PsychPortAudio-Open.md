@@ -22,7 +22,7 @@ mode. Master devices themselves are not directly used to playback or capture
 sound. Instead one can create (multiple) slave devices that are attached to a  
 master device. Each slave can be controlled independently to playback or record  
 sound through a subset of the channels of the master device. This basically  
-allows to virtualize a soundcard. See help for subfunction '[[OpenSlave]]' for more  
+allows to virtualize a soundcard. See help for subfunction 'OpenSlave' for more  
 info.  
 'reqlatencyclass' Allows to select how aggressive [[PsychPortAudio]] should be about  
 minimizing sound latency and getting good deterministic timing, i.e. how to  

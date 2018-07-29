@@ -38,19 +38,19 @@ value '8' included to define it as a master (see 'Open').
 However, a mode flag of '8' for master operation is not allowed for obvious  
 reasons. Also, the given 'mode' flags must be a subset of the 'mode' set on the  
 master device! E.g., you can't specify a audio capture mode flag if the master  
-device isn't enabled for capture as well. As an exception k[[PortAudioMonitoring]]  
+device isn't enabled for capture as well. As an exception kPortAudioMonitoring  
 mode is allowed to be present on a slave while missing on the associated master  
 device.  
-The slave-only mode flag 32 (k[[PortAudioIsAMModulator]]) defines a slave device not  
+The slave-only mode flag 32 (kPortAudioIsAMModulator) defines a slave device not  
 as a source of audio data, but as a source of amplitude modulation (AM) envelope  
 data. Its samples don't create sound, but gain-modulate the sound of other  
 slaves attached to the master to allow precisely timed AM modulation. See the  
 help for [[PsychPortAudio]]('Volume') for more details about AM.  
   
-The slave-only mode flag 64 (k[[PortAudioIsOutputCapture]]) defines a slave capture  
+The slave-only mode flag 64 (kPortAudioIsOutputCapture) defines a slave capture  
 device that captures audio data from the \*output channels\* of the master device,  
 i.e., it records the audio stream that is sent to the speakers. This may be  
-useful for capturing [[PsychPortAudio]]'s audio output for documentation or debug  
+useful for capturing PsychPortAudio's audio output for documentation or debug  
 purposes.  
   
 All slave devices share the same settings for latencymode, timing, sampling  

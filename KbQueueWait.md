@@ -1,20 +1,19 @@
-# [[KbQueueWait]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 secs=[[KbQueueWait]]([deviceIndex][, forWhat=0][, untilTime=inf])  
   
 Waits for any key to be pressed and returns the time of the press. The  
 optional 'forWhat' parameter controls what kind of event is waited for  
-(similar to [[KbWait]]).  
+(similar to [[KbWait)]].  
 forWhat:  
 0: return as soon as a key is down  
 1: return as soon as no keys are down  
 2: wait for a key press (so if a key is already down upon function  
    entering, it is ignored):  
-   wait[[ForAllKeysReleased]] -\> wait[[ForKeypress]]  
+   waitForAllKeysReleased -\> waitForKeypress  
 3: wait for a keystroke like, 2, but wait until key is released after  
    pressing it:  
-   wait[[ForAllKeysReleased]] -\> wait[[ForKeypress]] -\> wait[[ForAllKeysReleased]]  
+   waitForAllKeysReleased -\> waitForKeypress -\> waitForAllKeysReleased  
   
 If the optional parameter 'untilTime' is provided, [[KbWait]] will only wait  
 until that time and then return regardless if anything happened on the  

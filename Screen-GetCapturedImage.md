@@ -4,17 +4,17 @@
 
 Try to fetch a new image from video capture device 'capturePtr' for visual  
 playback/display in window 'windowPtr' and return a texture-handle 'texturePtr'  
-on successfull completion. 'wait[[ForImage]]' If set to 1 (default), the function  
+on successfull completion. 'waitForImage' If set to 1 (default), the function  
 will wait until the image becomes available. If set to zero, the function will  
 just poll for a new image. If none is ready, it will return a texturePtr of  
 zero, or -1 if none will become ready because capture has been stopped. Set  
-'wait[[ForImage]]' = 2 if you just want to get the summed intensity or timestamp of  
-the image. 'wait[[ForImage]]' = 3 will behave as a setting of 2, but it will only  
+'waitForImage' = 2 if you just want to get the summed intensity or timestamp of  
+the image. 'waitForImage' = 3 will behave as a setting of 2, but it will only  
 poll, not block. Note: Settings 2 and 3 will not return textures, therefore the  
 returned 'texturePtr' will always be zero, irrespective of availabilty of new  
 frames. You'll have to check the other return arguments for indication that a  
 frame has arrived, e.g., non-zero summed\_intensity.  
-The setting 'wait[[ForImage]]' = 4 is special: It will not block, nor will it return  
+The setting 'waitForImage' = 4 is special: It will not block, nor will it return  
 any information, but will make sure the capture engine keeps running. This is  
 useful if you want PTB to perform harddisk recording of video footage in the  
 background without any need to access information about the capture process or  
@@ -30,7 +30,7 @@ The optional argument 'specialmode' allows to request special treatment of
 textures. Currently, specialmode = 1 will ask PTB to use GL\_TEXTURE\_2D textures  
 instead of other formats. This is sometimes less efficient, unless you want to  
 do realtime blurring of images. If you set specialmode = 2, then the optional  
-return value 'average\_intensity[[OrRawImageMatrix]]' will not return the summed  
+return value 'average\_intensityOrRawImageMatrix' will not return the summed  
 pixel intensity, but a Matlab uint8 or uint16 matrix with the captured raw image  
 data for direct use within Matlab, e.g., via the image processing toolbox. uint8  
 matrices return intensities in the range 0 - 255. uint16 matrices for high  
@@ -46,7 +46,7 @@ of returning it as a matrix in the fourth return argument. The buffer is
 expected to be of sufficient size, otherwise a crash of Matlab or Octave will  
 occur (Experts only!).  
 A 'specialmode' == 8 will require high-precision drawing, see the specialFlag ==  
-2 setting in [[Screen]]('[[MakeTexture]]') for a description of its meaning. A  
+2 setting in [[Screen]]('MakeTexture') for a description of its meaning. A  
 'specialMode' == 16 will prevent automatic mipmap-generation for GL\_TEXTURE\_2D  
 textures. A 'specialMode' == 32 will prevent closing of the texture by a call to  
 [[Screen]]('[[Close]]');  
@@ -59,9 +59,9 @@ timestamp may become just a rough approximation of unknown precision.
 The (optional) return value 'droppedcount' contains the number of captured  
 frames that had to be dropped to keep in sync with realtime or due to internal  
 shortage of buffer memory. If you didn't specify the 'dropFrames' flag in  
-[[Screen]]('[[StartVideoCapture]]') then it will report the number of pending buffers  
+[[Screen]]('StartVideoCapture') then it will report the number of pending buffers  
 which can be fetched, i.e., how many more buffers are queued up for delivery.  
-The (optional) return value 'average\_intensity[[OrRawImageMatrix]]' contains the  
+The (optional) return value 'average\_intensityOrRawImageMatrix' contains the  
 average of all pixel intensity values of all channels of the image - some  
 measure of overall brightness. The value is normalized to the 0.0 - 1.0 range,  
 where an all-black image would return 0.0 and an all-white saturated image would  

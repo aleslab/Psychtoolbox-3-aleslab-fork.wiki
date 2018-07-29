@@ -1,14 +1,13 @@
-# [[TouchEventGet]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[event, nremaining] = [[TouchEventGet]](deviceIndex, windowHandle [, max[[WaitTimeSecs]]=0])  
+[event, nremaining] = [[TouchEventGet]](deviceIndex, windowHandle [, maxWaitTimeSecs=0])  
   
 Return oldest pending event, if any, in return argument 'event', and the  
 remaining number of recorded events in the event buffer of a touch  
 queue in the return argument 'nremaining'.  
   
-[[TouchEventGet]]() will wait up to 'max[[WaitTimeSecs]]' seconds for at least one  
-event to show up before it gives up. By default, if 'max[[WaitTimeSecs]]' is 0  
+[[TouchEventGet]]() will wait up to 'maxWaitTimeSecs' seconds for at least one  
+event to show up before it gives up. By default, if 'maxWaitTimeSecs' is 0  
 or empty or omitted, it doesn't wait but just gives up if there aren't any  
 events queued at time of invocation. In that case it returns an empty 'event'.  
   
@@ -57,11 +56,11 @@ the associated onscreen window for the touch event. Use 'mappedX' and 'mappedY'
 below if you always want onscreen window relative coordinates, transformed to the  
 top-left corner of the provided 'windowHandle'.  
   
-'[[NormX]]' = Normalized x-position in range 0 - 1. Constant 0 if unavailable.  
-'[[NormY]]' = Normalized y-position in range 0 - 1. Constant 0 if unavailable.  
+'NormX' = Normalized x-position in range 0 - 1. Constant 0 if unavailable.  
+'NormY' = Normalized y-position in range 0 - 1. Constant 0 if unavailable.  
   
-'[[MappedX]]' = x-position relative to provided onscreen window with 'windowHandle'.  
-'[[MappedY]]' = y-position relative to provided onscreen window with 'windowHandle'.  
+'MappedX' = x-position relative to provided onscreen window with 'windowHandle'.  
+'MappedY' = y-position relative to provided onscreen window with 'windowHandle'.  
   
 'Time' = The [[GetSecs]] time when the event was received.  
   

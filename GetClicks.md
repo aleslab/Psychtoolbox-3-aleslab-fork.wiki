@@ -1,7 +1,6 @@
-# [[GetClicks]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[clicks,x,y,whichButton] = [[GetClicks]]([window[[PtrOrScreenNumber]]][, interclickSecs][, mouseDev])  
+[clicks,x,y,whichButton] = [[GetClicks]]([windowPtrOrScreenNumber][, interclickSecs][, mouseDev])  
   
 Wait for the user to click the mouse, count the number of clicks  
 that occur within a inter-click interval of each other, and  
@@ -19,7 +18,7 @@ global ptb\_mouseclick\_timeout; ptb\_mouseclick\_timeout = 1; would set the
 inter-click interval to 1 second. By default, the interval is 500 msecs.  
   
 You can also specify an override interval in the optional argument  
-'inter[[ClickSecs]]' for a given call to [[GetClicks]]. A setting of zero would  
+'interClickSecs' for a given call to [[GetClicks]]. A setting of zero would  
 disable multi-click detection, ie., only wait for first mouse-click or  
 press, then return immediatly.  
   

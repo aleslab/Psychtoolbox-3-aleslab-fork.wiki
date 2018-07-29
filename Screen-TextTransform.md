@@ -21,7 +21,7 @@ transformation is silently ignored during text drawing. As of February 2016 only
 the standard FTGL text renderer supports affine transforms in a meaningful way.  
 The legacy Apple OSX [[CoreText]] renderer only supports transforms in a somewhat  
 broken and limited manner, at drastically reduced performance.  
-The precision of text bounding boxes as returned by [[Screen]]('[[TextBounds]]') may be  
+The precision of text bounding boxes as returned by [[Screen]]('TextBounds') may be  
 impaired if non-identity affine transformations are applied. Text positioning  
 may also be impaired. Different text renderers may provide inconsistent results  
 wrt. text positioning and bounding boxes.  

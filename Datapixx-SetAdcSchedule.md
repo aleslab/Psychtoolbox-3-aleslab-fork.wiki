@@ -16,12 +16,12 @@ If units = 3, then the rate is interpreted as double precision seconds/sample
 (sample period).  
 Regardless of the actual format chosen, the resulting sample rate cannot exceed  
 200 kHz.  
--"max[[ScheduleFrames]]" has two modes, depending on whether the acquisition dataset  
+-"maxScheduleFrames" has two modes, depending on whether the acquisition dataset  
 has a fixed known length. If the dataset length is known (eg: 100000 samples),  
-then just pass 100000 to max[[ScheduleFrames]]. In this mode, once the ADC  
+then just pass 100000 to maxScheduleFrames. In this mode, once the ADC  
 acquisition schedule is started with [[StartAdcSchedule]], the schedule will  
-terminate automatically when max[[ScheduleFrames]] has been acquired. If the dataset  
-length is not known in advance, then pass 0 to max[[ScheduleFrames]]. In this mode,  
+terminate automatically when maxScheduleFrames has been acquired. If the dataset  
+length is not known in advance, then pass 0 to maxScheduleFrames. In this mode,  
 the acquisition will continue until the schedule is manually stopped using  
 [[StopAdcSchedule]].  
 -"channelList" is a 2D matrix of the ADC channels which should be saved to the  
@@ -47,25 +47,25 @@ and ADC1 could be acquired single-ended while ADC2 is referenced to ADC3, and
 ADC4/5/6/7 could be referenced to REF0. It is also possible to pass only a  
 single row of ADC channels to channelList. In this case, all of the ADC channels  
 will be acquired single-ended.  
--"buffer[[BaseAddress]]" specifies the start of the RAM buffer which should hold the  
+-"bufferBaseAddress" specifies the start of the RAM buffer which should hold the  
 acquired data inside the Datapixx. Use [[ReadAdcBuffer]] to upload the acquired data  
 from this address after calling [[StartAdcSchedule]].  
--"num[[BufferFrames]]" specifies the desired size of the acquisition buffer in the  
+-"numBufferFrames" specifies the desired size of the acquisition buffer in the  
 Datapixx RAM. For many applications, the Datapixx has enough RAM to acquire a  
-complete dataset without streaming. In these cases, num[[BufferFrames]] could be  
-left at its default value of max[[ScheduleFrames]]. The Datapixx typically has 128  
+complete dataset without streaming. In these cases, numBufferFrames could be  
+left at its default value of maxScheduleFrames. The Datapixx typically has 128  
 MB of internal RAM which is shared between all I/O subsystems (DAC/ADC/AUDIO,  
-etc). Datapixx('[[GetRamSize]]') can be used to query the quantity of RAM in your  
-system. If max[[ScheduleFrames]] is larger than num[[BufferFrames]] (or 0), then each  
-time the acquisition frame counter reaches a multiple of num[[BufferFrames]], the  
-acquisition buffer address automatically wraps back to buffer[[BaseAddress]]. This  
+etc). Datapixx('GetRamSize') can be used to query the quantity of RAM in your  
+system. If maxScheduleFrames is larger than numBufferFrames (or 0), then each  
+time the acquisition frame counter reaches a multiple of numBufferFrames, the  
+acquisition buffer address automatically wraps back to bufferBaseAddress. This  
 circular buffer effect can be used for acquiring arbitrarily long analog  
-datasets. Simply monitor new[[BufferFrames]] returned by [[GetAdcStatus]], and use  
+datasets. Simply monitor newBufferFrames returned by [[GetAdcStatus]], and use  
 [[ReadAdcBuffer]] in streaming mode to upload newly acquired data from the Datapixx  
 RAM to the host.  
 Note that every call to [[StartAdcSchedule]] must be preceeded by a call to  
 [[SetAdcSchedule]] (ie: multiple calls to [[StartAdcSchedule]] each require their own  
-call to [[SetAdcSchedule]]).  
+call to [[SetAdcSchedule)]].  
 Note that schedule timing is implemented in hardware with microsecond precision.  
 See [[DatapixxAdc]]\*Demo files for examples.  
   

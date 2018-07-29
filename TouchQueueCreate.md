@@ -1,4 +1,3 @@
-# [[TouchQueueCreate]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[TouchQueueCreate]](windowHandle, deviceNumber [, numSlots=100000][, numValuators=auto][, keyList=all])  

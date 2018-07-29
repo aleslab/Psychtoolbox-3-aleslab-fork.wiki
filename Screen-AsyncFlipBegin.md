@@ -16,16 +16,16 @@ return results of the most recently finished async or sync flip. Waiting for
 previous flips to complete and returning their results is a convenience  
 function. In most cases, in order to have more control over the execution of  
 your script and your flip timing, you will rather want to use one of the  
-finalizer commands [[Screen]]('[[AsyncFlipCheckEnd]]') or [[Screen]]('[[AsyncFlipEnd]]')  
+finalizer commands [[Screen]]('AsyncFlipCheckEnd') or [[Screen]]('AsyncFlipEnd')  
 mentioned below to collect information about the final result and timing of the  
 asynchronous flip operation.  
   
-The difference between [[Screen]]('[[AsyncFlipBegin]]',...); and the more commonly used  
+The difference between [[Screen]]('AsyncFlipBegin',...); and the more commonly used  
 [[Screen]]('[[Flip]]', ...); is that [[Screen]]('[[Flip]]') operates synchronously: Execution of  
 your code is paused until the flip operation has finished, ie. at least until  
 the requested onset deadline 'when' has passed.  
   
-[[Screen]]('[[AsyncFlipBegin]]') will prepare everything for a flip at the requested  
+[[Screen]]('AsyncFlipBegin') will prepare everything for a flip at the requested  
 time 'when' - or at next vertical retrace if 'when' is omitted - but then  
 immediately return control to your code. Your code can continue to execute and  
 do other things, e.g., schedule flips for other onscreen windows, perform  
@@ -33,7 +33,7 @@ keyboard or mouse queries, etc.
   
 You can check the progress state of asynchronous flips or wait for them to  
 finish and collect timing information for the finalized flip by use of the  
-commands [[Screen]]('[[AsyncFlipCheckEnd]]') and [[Screen]]('[[AsyncFlipEnd]]');  
+commands [[Screen]]('AsyncFlipCheckEnd') and [[Screen]]('AsyncFlipEnd');  
   
 In general you should avoid using asynchronous flips and instead use  
 conventional '[[Flip]]' unless you have a good reason to do otherwise, because async  
@@ -48,7 +48,7 @@ flips come with a couple of strings attached:
 - If you enable the Psychtoolbox image processing pipeline, most restrictions  
   on drawing during async flips are relaxed: You can draw into any windows while  
   async flips are pending, even the window for which the flip is pending. Only  
-  use of the [[Screen]]('[[GetImage]]') command is forbidden on async flipping onscreen  
+  use of the [[Screen]]('GetImage') command is forbidden on async flipping onscreen  
   windows and potentially problematic on offscreen windows while an async flip  
   is in progress. However, this is somewhat theoretical. In practice many  
   operating systems, graphics drivers and graphics cards can't really handle the  
@@ -80,7 +80,7 @@ flips come with a couple of strings attached:
 - Stereo stimulus display in stereomode 10 (two separate onscreen windows) will  
   likely not work with reliable timing or have possible tearing artifacts.  
   
-- Use of the '[[UserspaceBufferDrawingPrepare]]' hook-chain of the imaging  
+- Use of the 'UserspaceBufferDrawingPrepare' hook-chain of the imaging  
   pipeline is not allowed.  
   
   

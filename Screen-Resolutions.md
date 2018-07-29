@@ -12,7 +12,7 @@ Returns an array of structs "resolutions", where each element in the array is a
 struct that describes one valid combination of resolution, color depth and  
 refresh rate. Fields are self explanatory.  
 Please note that unless you have good reason to do so, especially the color  
-depth value "new[[PixelSize]]" should usually not be changed. Usually it is 32 bpp  
+depth value "newPixelSize" should usually not be changed. Usually it is 32 bpp  
 or 24 bpp. A setting of 16 bpp will disable alpha-blending and create  
 drastically reduced color resolution of 5 bits per color channel. A setting of 8  
 bpp is not supported at all on [[MacOS]]/X and will create artifacts on all other  

@@ -1,7 +1,6 @@
-# [[GetMouse]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[x,y,buttons,focus,valuators,valinfo] = [[GetMouse]]([window[[PtrOrScreenNumber]]][, mouseDev])  
+[x,y,buttons,focus,valuators,valinfo] = [[GetMouse]]([windowPtrOrScreenNumber][, mouseDev])  
   
 Returns the current (x,y) position of the cursor and the up/down state  
 of the mouse buttons. "buttons" is a 1xN matrix where N is the number of  
@@ -84,7 +83,7 @@ end
 fprintf('You clicked! Thanks.\n');  
   
 NOTE: [[GetMouse]] no longer supports this obsolete usage:  
-xy = [[GetMouse]]([window[[PtrOrScreenNumber]]])  
+xy = [[GetMouse]]([windowPtrOrScreenNumber])  
 where xy is a 1x2 vector containing the x, y coordinates.  
   
 OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  

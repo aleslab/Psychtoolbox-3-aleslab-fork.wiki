@@ -13,23 +13,23 @@ latency for expensive sample rate conversion, sample format conversion, and
 bounds checking/clipping.  
 You must call this function once before start of capture operations to allocate  
 an internal buffer that stores captured audio data inbetween your periodic  
-calls. Provide 'amount[[ToAllocateSecs]]' as requested buffersize in seconds. After  
+calls. Provide 'amountToAllocateSecs' as requested buffersize in seconds. After  
 start of capture you must call this function periodically at least every  
-'amount[[ToAllocateSecs]]' seconds to drain the internal buffer into your  
+'amountToAllocateSecs' seconds to drain the internal buffer into your  
 Matlab/Octave matrix 'audiodata'. If you fail to call the function frequently  
 enough, sound data will get lost!  
-'minimum[[AmountToReturnSecs]]' optional minimum amount of recorded data to return  
+'minimumAmountToReturnSecs' optional minimum amount of recorded data to return  
 at each call. The driver will only return control to your script when it was  
 able to collect at least that amount of seconds of sound data - or if the  
 capture engine was stopped. If you don't set this parameter, the driver will  
 return immediately, giving you whatever amount of sound data was available -  
 including an empty matrix if nothing was available.  
-'maximum[[AmountToReturnSecs]]' allows you to optionally restrict the amount of  
+'maximumAmountToReturnSecs' allows you to optionally restrict the amount of  
 returned sound data to a specific duration in seconds. By default, you'll get  
 whatever is available.  
-If you provide both, 'minimum[[AmountToReturnSecs]]' and 'maximum[[AmountToReturnSecs]]'  
+If you provide both, 'minimumAmountToReturnSecs' and 'maximumAmountToReturnSecs'  
 and set them to equal values (but significantly lower than the  
-'amount[[ToAllocateSecs]]' buffersize!!) then you'll always get an 'audiodata'  
+'amountToAllocateSecs' buffersize!!) then you'll always get an 'audiodata'  
 matrix back that is of a fixed size. This may be convenient for postprocessing  
 in Matlab. It may also reduce or avoid Matlab memory fragmentation...  
 'singleType' if set to 1 will return a sound data matrix of single() type  
@@ -52,7 +52,7 @@ didn't manage to call this function frequent enough, the capacity of the
 internal recording buffer was exceeded and therefore you lost captured sound  
 data, i.e., there is a gap in your recording. When initially allocating the  
 internal buffer, make sure to allocate it big enough so it is able to easily  
-store all recorded data inbetween your calls to '[[GetAudioData]]'. Example: You  
+store all recorded data inbetween your calls to 'GetAudioData'. Example: You  
 expect to call this routine once every second in your trial loop, then allocate  
 a sound buffer of at least 2 seconds for some security headroom. If you know  
 that the recording time of each recording has an upper bound then you can  

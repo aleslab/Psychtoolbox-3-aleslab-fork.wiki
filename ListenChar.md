@@ -1,4 +1,3 @@
-# [[ListenChar]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 function [[ListenChar]]([listenFlag])  
@@ -22,7 +21,7 @@ Reenabling keypresses into Matlab and Octave is only possible via a call
 with listenFlag 0 if suppression was enabled with listenFlag -1. Use of  
 listenFlag -1 does not block keyboard queues, so if you want to get keyboard  
 input, the better way might be to use keyboard queues (see [[KbEventAvail]],  
-[[KbEventGet]] and [[KbEventFlush]]) for input and [[ListenChar]](-1) and [[ListenChar]](0)  
+[[KbEventGet]] and [[KbEventFlush)]] for input and [[ListenChar]](-1) and [[ListenChar]](0)  
 to suppress characters into the Matlab/Octave command window or console.  
   
 This function isn't entirely necessary to turn on listening as calling  

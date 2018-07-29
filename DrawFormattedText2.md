@@ -1,4 +1,3 @@
-# [[DrawFormattedText2]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [nx, ny, textbounds, cache, wordbounds] = [[DrawFormattedText2]](tstring, key-value pairs)  
@@ -18,8 +17,8 @@ example call:
   
 Draws a string of text 'tstring' into Psychtoolbox window 'win'. Allows  
 some formatting and precise positioning. Only works with the FTGL-based  
-text plugin (see help [[DrawTextPlugin]]), activate it with  
-[[Screen]]('[[Preference]]','[[TextRenderer]]', 1);  
+text plugin (see help [[DrawTextPlugin)]], activate it with  
+[[Screen]]('[[Preference]]','TextRenderer', 1);  
 This function is \_not\_ made to be fast. Test carefully if you want it to  
 work within a screen refresh if you throw a lot of text at it.  
   
@@ -59,14 +58,14 @@ value. Using the HEX values, color values range from 0 to 255. Example:
 FPN format consists of 1, 3 or 4 comma separated floating point color  
 values (luminance, RGB, or RGBA) that can take on any value, but will be  
 processed according to the current color settings for the window as  
-indicated by [[Screen]]('[[ColorRange]]'). Typically, the values provided will  
+indicated by [[Screen]]('ColorRange'). Typically, the values provided will  
 range from 0.0--1.0 per component. Floating point values should include  
 the decimal point to ensure that single element FPN values are parsed  
 correctly. Examples: <color=1.,0.,0.\> and <color=.5\>. If a floating point  
-value is specified but [[Screen]]('[[ColorRange]]') returns 255, indicating 8bit  
+value is specified but [[Screen]]('ColorRange') returns 255, indicating 8bit  
 color values are used for the window, the floating point color values  
 provided are automatically scaled and rounded to the 0-255 range. If the  
-HEX format is used but [[Screen]]('[[ColorRange]]') returns 1.0, indicating  
+HEX format is used but [[Screen]]('ColorRange') returns 1.0, indicating  
 floating point color values are used for the window, the uint8 color  
 values are automatically converted to the 0.0-1.0 range.  
 A size/font command before a newline can change the height of the line on  
@@ -107,7 +106,7 @@ after invocation of this function.
 'wrapat', if provided, will automatically break text strings longer than  
 'wrapat' characters into newline separated strings of roughly 'wrapat'  
 characters. This is done by calling the [[WrapString]] function (See 'help  
-[[WrapString]]'). 'wrapat' mode may not work reliably with non-ASCII text  
+WrapString'). 'wrapat' mode may not work reliably with non-ASCII text  
 strings, e.g., UTF-8 encoded uint8 strings on all systems. It also does  
 not necessarily lead to lines of roughly equal length, unless using a  
 monospace font.  
@@ -204,7 +203,7 @@ One difference in the return values from this function and
 [[DrawFormattedText]] is that the new (nx, ny) position of the text drawing  
 cursor output is the baseline of the text. So to use (nx,ny) as the new  
 start position for connecting further text strings, you need to draw  
-these strings with y[[PositionIsBaseline]]==true. Another difference is that  
+these strings with yPositionIsBaseline==true. Another difference is that  
 the returned textbounds bounding box includes the height of an empty line  
 at the end if the input string ended with a carriage return.  
 [[DrawFormattedText]] only moved (nx,ny) but did not include the empty line  

@@ -4,7 +4,7 @@
 
 Try to fetch a new texture image from movie object 'moviePtr' for visual  
 playback/display in onscreen window 'windowPtr' and return a texture-handle  
-'texturePtr' on successfull completion. 'wait[[ForImage]]' If set to 1 (default),  
+'texturePtr' on successfull completion. 'waitForImage' If set to 1 (default),  
 the function will wait until the image becomes available. If set to zero, the  
 function will just poll for a new image. If none is ready, it will return a  
 texturePtr of zero, or -1 if none will become ready because movie has reached  
@@ -24,10 +24,10 @@ presentation timestamp.
 'specialFlags' (optional) encodes special requirements for the returned texture.  
 A setting of 1 will try to create the texture as a GL\_TEXTURE\_2D texture.  
 However this is not well supported with a setting of 2 (see below) or with use  
-of a special 'pixelFormat' \> 4 in [[Screen]]('[[OpenMovie]]'). A setting of 2 will  
+of a special 'pixelFormat' \> 4 in [[Screen]]('OpenMovie'). A setting of 2 will  
 request that the texture is prepared for drawing it with highest possible  
 spatial precision. See explanation of 'specialFlags' == 2 in  
-[[Screen]]('[[MakeTexture]]') for details. A 'specialFlags' == 8 will prevent automatic  
+[[Screen]]('MakeTexture') for details. A 'specialFlags' == 8 will prevent automatic  
 mipmap-generation for GL\_TEXTURE\_2D textures. A 'specialflags' == 32 will  
 prevent closing the texture by a call to [[Screen]]('[[Close]]');  
 'specialFlags2' (optional) More special flags: A setting of 1 tells the function  

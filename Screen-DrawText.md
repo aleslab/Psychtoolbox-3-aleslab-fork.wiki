@@ -7,8 +7,8 @@ A standard Matlab/Octave char()acter text string is interpreted according to
 [[Screen]]'s current character encoding setting. By default this is the "system  
 default locale", as selected in the language settings of your user account. You  
 can change the encoding anytime via a call to [[Screen]]('[[Preference]]',  
-'[[TextEncodingLocale]]', newencoding); E.g., for UTF-8 multibyte character encoding  
-you'd call [[Screen]]('[[Preference]]','[[TextEncodingLocale]]','UTF-8');  
+'TextEncodingLocale', newencoding); E.g., for UTF-8 multibyte character encoding  
+you'd call [[Screen]]('[[Preference]]','TextEncodingLocale','UTF-8');  
 If you have a non-ASCII text string and want to make sure that Matlab or Octave  
 doesn't meddle with your string, convert it into a uint8() datatype before  
 passing to this function.  
@@ -29,18 +29,18 @@ default produces black.
 "backgroundColor" is the color of the background area behind the text. By  
 default, text is drawn transparent in front of whatever image content is stored  
 in the window. You need to set an explicit backgroundColor and possibly enable  
-user defined alpha-blending with [[Screen]]('[[Preference]]', '[[TextAlphaBlending]]', 1);  
+user defined alpha-blending with [[Screen]]('[[Preference]]', 'TextAlphaBlending', 1);  
 and [[Screen]]('Blendfunction', ...) to make use of text background drawing.  
 Appearance of the background + text may be different accross different operating  
 systems and text renderers, or it may not be supported at all, so this is not a  
 feature to rely on.  
-"y[[PositionIsBaseline]]" If specified, will override the global preference setting  
+"yPositionIsBaseline" If specified, will override the global preference setting  
 for text positioning: It defaults to off. If it is set to 1, then the "y" pen  
 start location defines the base line of drawn text, otherwise it defines the top  
 of the drawn text. Old PTB's had a behaviour equivalent to setting 1,  
 unfortunately this behaviour wasn't replicated in early versions of  
 Psychtoolbox-3, so now we stick to the new behaviour by default.  
-"swap[[TextDirection]]" If specified and set to 1, then the direction of the text is  
+"swapTextDirection" If specified and set to 1, then the direction of the text is  
 swapped from the default left-to-right to the swapped right-to-left direction,  
 e.g., to handle scripts with right-to-left writing order like hebrew.  
 "newX, newY" optionally return the final pen location.  
@@ -49,7 +49,7 @@ this is not supported by the current text renderer.
 Btw.: [[Screen]]('[[Preference]]', ...); provides a couple of interesting text  
 preference settings that affect text drawing, e.g., setting alpha blending and  
 anti-aliasing modes.  
-Selectable text renderers: The [[Screen]]('[[Preference]]', '[[TextRenderer]]', Type);  
+Selectable text renderers: The [[Screen]]('[[Preference]]', 'TextRenderer', Type);  
 command allows to select among different text rendering engines with different  
 properties:  
 Type 0 is the legacy OS specific text renderer: On Linux this is implemented as  

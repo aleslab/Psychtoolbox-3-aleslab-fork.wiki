@@ -7,7 +7,7 @@ will be initiated by the next [[RegWr]]\* command, and then the first waveform s
 will hit the [[DACs]] after the scheduleOnset specified in [[SetDacSchedule]].  
 Note that every call to [[StartDacSchedule]] must be preceeded by a call to  
 [[SetDacSchedule]] (ie: multiple calls to [[StartDacSchedule]] each require their own  
-call to [[SetDacSchedule]]).  
+call to [[SetDacSchedule)]].  
 See [[DatapixxDac]]\*Demo files for examples.  
   
 

@@ -1,4 +1,3 @@
-# [[KbEventFlush]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 nflushed = [[KbEventFlush]]([deviceIndex])  

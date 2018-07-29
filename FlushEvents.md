@@ -1,4 +1,3 @@
-# [[FlushEvents]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[FlushEvents]](['mouseUp'],['mouseDown'],['keyDown'],['autoKey'],['update'],...)  
@@ -8,7 +7,7 @@ Remove events from the system event queue.
 Removes all events of the specified types from the event queue.  
 The arguments can be in any order. Empty strings are ignored.  
   
-Please read the 'help [[ListenChar]]' carefully to understand various  
+Please read the 'help ListenChar' carefully to understand various  
 limitations and caveats of this function, and to learn about - often  
 better - alternatives.  
   

@@ -14,8 +14,8 @@ will return an empty matrix. This is the default.
 If 'blocking' is set to 1, you must specify the 'amount' of bytes to receive and  
 the function will wait until that exact amount of data is available, then return  
 it.Even in blocking mode, the function will return if no data becomes available  
-within the time period specified by the configuration setting '[[ReadTimeout]]' (see  
-help for '[[OpenSerialPort]]' for description). In some situations, the read  
+within the time period specified by the configuration setting 'ReadTimeout' (see  
+help for 'OpenSerialPort' for description). In some situations, the read  
 function may return less data than requested, e.g., in specific error cases,  
 where a read could only get partially satisfied.  
 

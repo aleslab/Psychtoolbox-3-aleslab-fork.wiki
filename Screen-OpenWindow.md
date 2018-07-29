@@ -15,7 +15,7 @@ normal window instead of a fullscreen window is convenient for debugging, but
 drawing performance, stimulus onset timing and onset timestamping may be  
 impaired, so be careful.  
 "pixelSize" sets the depth (in bits) of each pixel; default is to leave depth  
-unchanged. "number[[OfBuffers]]" is the number of buffers to use. Setting anything  
+unchanged. "numberOfBuffers" is the number of buffers to use. Setting anything  
 else than 2 will be useful for development/debugging of PTB itself but will mess  
 up any real experiment. "stereomode" Type of stereo display algorithm to use: 0  
 (default) means: Monoscopic viewing. 1 means: Stereo output via [[OpenGL]] on any  
@@ -38,15 +38,15 @@ color. Higher numbers provide better quality but consume more video memory and
 lead to a reduction in framerate due to the higher computational demand. The  
 maximum number of samples is hardware dependent. Psychtoolbox will silently  
 clamp the number to the maximum supported by your hardware if you ask for too  
-much. On very old hardware, the value will be ignored. Read 'help [[AntiAliasing]]'  
+much. On very old hardware, the value will be ignored. Read 'help AntiAliasing'  
 for more in-depth information about multi-sampling. "imagingmode" This optional  
 parameter enables PTB's internal image processing pipeline. The pipeline is off  
-by default. Read 'help [[PsychImaging]]' for information about typical use and  
+by default. Read 'help PsychImaging' for information about typical use and  
 benefits of this feature.  
 "specialFlags" This optional parameter enables some special window behaviours if  
 the sum of certain flags is passed. A currently supported flag is the symbolic  
-constant k[[PsychGUIWindow]]. It enables windows to behave more like regular GUI  
-windows on your system. See 'help k[[PsychGUIWindow]]' for more info.  
+constant kPsychGUIWindow. It enables windows to behave more like regular GUI  
+windows on your system. See 'help kPsychGUIWindow' for more info.  
 "clientRect" This optional parameter allows to define a size of the onscreen  
 windows drawing area that is different from the actual size of the windows  
 framebuffer. If set, then the imaging pipeline is started and a virtual  
@@ -56,13 +56,13 @@ get scaled to the size of the true onscreen window, a process known as
 panel-scaling or panel-fitting. This allows to decouple the size of a stimulus  
 as drawn by your code from the actual resolution of the display device. The  
 feature is mostly useful if you need to run the same presentation code on  
-different setups with different native resolutions. See the 'help [[PsychImaging]]'  
-section about '[[UsePanelFitter]]' for more info.  
+different setups with different native resolutions. See the 'help PsychImaging'  
+section about 'UsePanelFitter' for more info.  
   
 Opening or closing a window takes about one to three seconds, depending on type  
 of connected display. COMPATIBILITY TO OS-9 PTB: If you absolutely need to run  
 old code for the old [[MacOS]]-9 or Windows Psychtoolbox, you can switch into a  
-compatibility mode by adding the command [[Screen]]('[[Preference]]', '[[EmulateOldPTB]]',  
+compatibility mode by adding the command [[Screen]]('[[Preference]]', 'EmulateOldPTB',  
 1) at the very top of your script. This will restore Offscreen windows and  
 [[WaitBlanking]] functionality, but at the same time disable most of the new  
 features of the [[OpenGL]] Psychtoolbox. Please do not write new experiment code in  

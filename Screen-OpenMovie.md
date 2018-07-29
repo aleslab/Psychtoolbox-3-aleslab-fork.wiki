@@ -20,7 +20,7 @@ If you want to play multiple movies in succession with lowest possible delay
 inbetween the movies then you can ask PTB to load a movie in the background  
 while another movie is still playing: Call this function with the 'async' flag  
 set to 1. This will initiate the background load operation. After some  
-sufficient time has passed, you can call the '[[OpenMovie]]' function again, this  
+sufficient time has passed, you can call the 'OpenMovie' function again, this  
 time with the 'async' flag set to zero. Now the function will return a valid  
 movie handle for playback.  
 If all your movies have exactly the same format and only differ in duration and  
@@ -59,7 +59,7 @@ entertainment. A flag of 8 will ask the video decoder to skip all B-Frames
 during decoding to reduce processor load on very slow machines. Not all codecs  
 may support flags 4 or 8, in which case these flags are silently ignored. A flag  
 of 16 asks [[Screen]] to convert all video textures immediately into a format which  
-makes them useable as offscreen windows, and for the [[Screen]]('[[TransformTexture]]')  
+makes them useable as offscreen windows, and for the [[Screen]]('TransformTexture')  
 function as well as for drawing them with your own custom GLSL shaders. Normally  
 this conversion would be deferred until needed, ie. it would get skipped if you  
 would just draw the texture regularly. If you know already that you want to use  
@@ -67,7 +67,7 @@ the texture with one of the given functions, manually triggering the conversion
 via this flag may be a bit more efficient - or convenient if you want to use  
 your own GLSL shaders.  
 The optional flags 32, 64 and 128 influence how looped playback is performed if  
-usercode requests such repetitive playback via [[Screen]]('[[PlayMovie]]', ...) with the  
+usercode requests such repetitive playback via [[Screen]]('PlayMovie', ...) with the  
 'loop' flag set to one. Different strategies exist to handle different quirks  
 with some movie file formats and encodings and some versions of [[[[GStreamer]]]]: A  
 flag of 32 requests looped playback via gapless reloading of the movie instead  
@@ -80,7 +80,7 @@ This is useful to prevent some internal color data conversions, e.g., of pure
 grayscale data, which can cause slightly lossy decoding of lossless video data.  
 A 'specialFlags1' setting of 512 marks the movie as encoded in Psychtoolbox's  
 own proprietary 16 bpc high precision format. Grayscale movies in this format  
-can be created by specifying the keyword [[UsePTB16BPC]] in [[Screen]]('[[CreateMovie]]') or  
+can be created by specifying the keyword [[UsePTB16BPC]] in [[Screen]]('CreateMovie') or  
 in the firewire videocapture engine as part of the codec spec string. RGB movies  
 can also get created this way. Encoding or decoding of such 16 bpc movies with a  
 channel count other than 1 or 3 for gray or RGB is not supported.  
@@ -88,8 +88,8 @@ A 'specialFlags1' setting of 1024 tells the movie playback that this movies
 video frames are encoded as raw Bayer sensor data and that they should get  
 converted to RGB images during playback via software Bayer filtering. You must  
 set the 'pixelFormat' parameter to 1 for this to work. You can choose the Bayer  
-filtering method via '[[DebayerMethod]]' setting and the color sensor filter pattern  
-via '[[OverrideBayerPattern]]' setting in [[Screen]]('[[SetVideoCaptureParameter]]', -1,  
+filtering method via 'DebayerMethod' setting and the color sensor filter pattern  
+via 'OverrideBayerPattern' setting in [[Screen]]('SetVideoCaptureParameter', -1,  
 ...). By default, fast nearest neighbour debayering with an assumed sensor image  
 layout of RGGB is performed.  
 'pixelFormat' optional argument specifying the pixel format of decoded video  
@@ -110,11 +110,11 @@ the H264 and [[HuffYUV]] video codecs on any GPU with shader support, can be
 especially efficient for fast playback of high resolution video. As this format  
 uses shaders for post-processing, it should be fast for texture drawing, but can  
 incur significant overhead if you try to draw into a texture of this format, or  
-try to post-process it via [[Screen]]('[[TransformTexture]]'). If you try to attach your  
-own shaders to such a texture during [[Screen]]('[[DrawTexture]]'), you will need to  
+try to post-process it via [[Screen]]('TransformTexture'). If you try to attach your  
+own shaders to such a texture during [[Screen]]('DrawTexture'), you will need to  
 implement color conversion yourself in your shaders, as your shaders would  
 override [[Screen]]'s builtin color conversion shader.  
-'max[[NumberThreads]]' Optional parameter which allows to set the maximum number of  
+'maxNumberThreads' Optional parameter which allows to set the maximum number of  
 parallel processing threads that should be used by multi-threaded video codecs  
 to decode the movie. The parameter has no effect on single threaded codecs and  
 default behaviour is to let the codec do whatever it wants. A setting of zero  
@@ -142,9 +142,9 @@ chooses audio output and parameters, based on your system and user settings.
 Most often this is what you want. Sometimes you may want to have more control  
 over outputs, e.g., if your system has multiple sound cards installed and you  
 want to route audio output to a specific card and output connector. Example use  
-of the parameter: '[[AudioSink]]=pulseaudiosink device=[[MyCardsOutput1]]' would use the  
+of the parameter: 'AudioSink=pulseaudiosink device=MyCardsOutput1' would use the  
 Linux pulseaudiosink plugin to send sound data to the output named  
-'[[MyCardsOutput1]]' via the [[PulseAudio]] sound server commonly used on Linux desktop  
+'MyCardsOutput1' via the [[PulseAudio]] sound server commonly used on Linux desktop  
 systems.  
 If you set a [[Screen]]() verbosity level of 4 or higher, [[Screen]]() will print out  
 the actually used audio output at the end of movie playback on operating systems  

@@ -16,10 +16,10 @@ when the first sample hit the speakers. Same goes for pure playback.
 of when the first sound sample was captured. In pure capture mode, this is  
 nearly identical to [[StartTime]], but whenever playback is active, [[StartTime]] and  
 [[CaptureStartTime]] will differ. [[CaptureStartTime]] doesn't take the user provided  
-'[[LatencyBias]]' into account.  
+'LatencyBias' into account.  
 [[RequestedStopTime]]: The requested stop / sound offset time for playback of  
 sounds, as selected via the 'stopTime' paramter in the 'Start',  
-'[[RescheduleStart]]' or 'Stop' function. This will show a very large (~ infinite)  
+'RescheduleStart' or 'Stop' function. This will show a very large (~ infinite)  
 value if no stop time has been sprecified.  
 [[EstimatedStopTime]]: Estimated time when sound playback has stopped. This is an  
 estimate of when exactly the last audio sample will leave the speaker. The value  
@@ -27,12 +27,12 @@ is zero as long as the estimate isn't available. Due to the latency involved in
 sound playback, the value may become available a few msecs before or after  
 actual sound offset.  
 [[CurrentStreamTime]]: Estimate of when the most recently submitted sample will hit  
-the speaker. This corresponds roughly to '[[PositionSecs]]' below, but in absolute  
+the speaker. This corresponds roughly to 'PositionSecs' below, but in absolute  
 realtime.  
 [[ElapsedOutSamples]]: Total number of samples played out since start of playback.  
 This count increments monotonically from start of playback to stop of playback.  
 This denotes the absolute sample position that will hit the speaker at time  
-'[[CurrentStreamTime]]'.   
+'CurrentStreamTime'.   
 [[PositionSecs]] is an estimate of the current stream playback position in seconds  
 within the current playback loop of the current buffer. it's not totally  
 accurate, because it measures how much sound has been submitted to the sound  
@@ -60,13 +60,13 @@ may require dozens or hundreds of milliseconds of headstart. Caution: In
 full-duplex mode, this value only refers to the latency on the sound output, not  
 in the sound input! Also, this is just an estimate, not 100% reliable.  
 [[LatencyBias]]: Is an additional bias setting you can impose via  
-[[PsychPortAudio]]('[[LatencyBias]]', pahandle, bias); in case our drivers estimate is a  
+[[PsychPortAudio]]('LatencyBias', pahandle, bias); in case our drivers estimate is a  
 bit off. Allows fine-tuning.  
 [[SampleRate]]: Is the sampling rate for playback/recording in samples per second  
 (Hz).  
 [[OutDeviceIndex]]: Is the deviceindex of the playback device, or -1 if not opened  
-for playback. You can pass [[OutDeviceIndex]] to [[PsychPortAudio]]('[[GetDevices]]', [],  
-[[OutDeviceIndex]]); to query information about the device.  
+for playback. You can pass [[OutDeviceIndex]] to [[PsychPortAudio]]('GetDevices', [],  
+[[OutDeviceIndex)]]; to query information about the device.  
 [[InDeviceIndex]]: Is the deviceindex of the capture device, or -1 if not opened for  
 capture.  
 [[RecordedSecs]]: Is the total amount of recorded sound data (in seconds) since  

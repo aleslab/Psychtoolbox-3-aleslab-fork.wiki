@@ -1,4 +1,3 @@
-# [[PsychTweak]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[PsychTweak]]() - Apply tweaks to various Psychtoolbox parameters.  
@@ -24,7 +23,7 @@ Available subfunctions:
 -- Reset some, but not all, tweaks to defaults.  
   
   
-[[PsychTweak]]('[[PrepareForVirtualMachine]]');  
+[[PsychTweak]]('PrepareForVirtualMachine');  
   
 -- Tweak some settings so Psychtoolbox can sort of run inside a Virtual  
 Machine - or at least limp along in a way that is unsuitable for  
@@ -32,14 +31,14 @@ production use, but good enough for some basic testing & development of
 the toolbox itself, or maybe for some simple demos.  
   
   
-[[PsychTweak]]('[[ScreenVerbosity]]', verbosity);  
+[[PsychTweak]]('ScreenVerbosity', verbosity);  
   
 -- Set initial level of verbosity for [[Screen]](). This can be overriden via  
 [[Screen]]('[[Preference]]','Verbosity'). The default verbosity is 3 = Errors,  
 Warnings and some Info output.  
   
   
-[[PsychTweak]]('[[UseGPUIndex]]', gpuidx);  
+[[PsychTweak]]('UseGPUIndex', gpuidx);  
 -- Use GPU with index 'gpuidx' for low-level access on Linux and OSX,  
 instead of the automatically chosen GPU. This only works on multi-gpu  
 systems. Hybrid-Graphics [[MacBookPro]] laptops are automatically handled,  
@@ -53,14 +52,14 @@ allows to override that choice.
 # Debugging of [[[[GStreamer]]]] based functions  
   
   
-[[PsychTweak]]('[[GStreamerDebug]]', debugconfig);  
+[[PsychTweak]]('GStreamerDebug', debugconfig);  
   
 -- Select level of verbosity for [[[[GStreamer]]]] low-level debug output.  
 See <http://docs.gstreamer.com/display/[[GstSDK]]/Basic+tutorial+11%3A+Debugging+tools\>  
 for explanation of debug options.  
   
   
-[[PsychTweak]]('[[GStreamerDumpFilterGraph]]', targetDirectory);  
+[[PsychTweak]]('GStreamerDumpFilterGraph', targetDirectory);  
   
 -- [[Ask]] [[[[GStreamer]]]] to dump a snapshot of its current media processing  
 pipeline into a .dot file at each important pipeline state change. These  
@@ -70,7 +69,7 @@ processing pipeline. `targetDirectory` must be the full path to an
 existing directory where the .dot files should be written to.  
   
   
-[[PsychTweak]]('[[GStreamerPlaybackThreadingMethod]]', methodId);  
+[[PsychTweak]]('GStreamerPlaybackThreadingMethod', methodId);  
 -- [[Ask]] [[[[GStreamer]]]] to use multi-threaded video decoding method 'methodId'  
 for video playback if multi-threaded video decoding is requested by  
 user-code. Only some codecs support this. Currently available values are:  
@@ -81,7 +80,7 @@ threading. By default, Frame+Slice threading will be used.
 # Debugging of USB based functions  
   
   
-[[PsychTweak]]('[[LibUSBDebug]]', verbosity);  
+[[PsychTweak]]('LibUSBDebug', verbosity);  
   
 -- Select level of verbosity for low-level debug output of USB functions.  
 This currently sets the debug level of libusb-1.0 based functions, e.g,  
@@ -92,7 +91,7 @@ Warnings, 3 = Errors + Warnings + Info messages.
   
 # MS-Windows only tweaks  
   
-[[PsychTweak]]('[[BackwardTimejumpTolerance]]', secs);  
+[[PsychTweak]]('BackwardTimejumpTolerance', secs);  
   
 -- Allow system clock to report a time that is up to `secs` in the past,  
 ie., for time to jump backwards, without triggering any clock error  
@@ -108,7 +107,7 @@ Some Intel Core i5 / i7 cpu's have been reported to exhibit errors of
 multiple microseconds, sometimes up to even over 10 microseconds!  
   
   
-[[PsychTweak]]('[[ForwardTimejumpTolerance]]', secs);  
+[[PsychTweak]]('ForwardTimejumpTolerance', secs);  
   
 -- Allow system clock to report a time that is up to `secs` in the future,  
 ie., for time to jump forward, without triggering any clock error  
@@ -124,7 +123,7 @@ the detection logic needs to allow some room for fuzzyness to avoid false
 alerts on heavily loaded systems.  
   
   
-[[PsychTweak]]('[[ExecuteOnCPUCores]]', corelist);  
+[[PsychTweak]]('ExecuteOnCPUCores', corelist);  
   
 -- Restrict execution of timing sensitive Psychtoolbox processing threads  
 to a subset of logical processor cores on a multi-core / multi-processor  
@@ -147,7 +146,7 @@ automatically switch to single-core operation on any OS if timing bugs
 are detected -- it tries to fix itself.  
   
   
-[[PsychTweak]]('[[ClockWorkarounds]]' [, warning = 1][, lockCores = 1][, lowres = 0][, abort = 0][, defaultlowres = 0]);  
+[[PsychTweak]]('ClockWorkarounds' [, warning = 1][, lockCores = 1][, lowres = 0][, abort = 0][, defaultlowres = 0]);  
   
 -- Define how PTB should behave if it detects clock problems due to  
 broken or misconfigured hardware. All flags are boolean with 1 = enable,  
@@ -190,7 +189,7 @@ This setting is off by default.
   
 History:  
  9.07.2012  mk  Wrote it.  
-31.08.2014  mk  Remove '[[DisableCVDisplayLink]]' option, [[CVDisplayLinks]]  
+31.08.2014  mk  Remove 'DisableCVDisplayLink' option, [[CVDisplayLinks]]  
                 are off by default as of PTB 3.0.12 and must be enabled  
                 by selecting a [[VBLTimestampingmode]] \> 0 via [[Screen]]('[[Preference]]'),  
                 as they are way too unreliable and crash prone.  

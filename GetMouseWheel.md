@@ -1,4 +1,3 @@
-# [[GetMouseWheel]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 wheelDelta = [[GetMouseWheel]]([mouseIndex])  

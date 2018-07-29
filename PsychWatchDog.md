@@ -1,4 +1,3 @@
-# [[PsychWatchDog]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[PsychWatchDog]] - Watchdog mechanism and error handler for Psychtoolbox.  

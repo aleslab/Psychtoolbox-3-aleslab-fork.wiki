@@ -1,4 +1,3 @@
-# [[CharAvail]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [avail, numChars] = [[CharAvail]]  
@@ -10,7 +9,7 @@ number of characters in the event queue, but in some system
 configurations it is just empty, so do not rely on numChars providing  
 meaningful results, unless you've tested it on your specific setup.  
   
-Please read the 'help [[ListenChar]]' carefully to understand various  
+Please read the 'help ListenChar' carefully to understand various  
 limitations and caveats of this function, and to learn about - often  
 better - alternatives.  
   

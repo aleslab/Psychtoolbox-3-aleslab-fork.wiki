@@ -24,7 +24,7 @@ should be used in pixelSequence.
 -timeout is the maximum number of video frames (0-65535) which the Datapixx  
 should wait before continuing to process USB traffic. If the timeout is reached  
 without the specified pixel sequence having been displayed, then the  
-pixel[[SyncTimeout]] field returned by [[GetVideoStatus]] will return true after the  
+pixelSyncTimeout field returned by [[GetVideoStatus]] will return true after the  
 next [[RegWrRd]]\* command.  
 See [[DatapixxDacSyncDemo]].m for examples.  
   

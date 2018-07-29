@@ -1,4 +1,3 @@
-# [[PsychtoolboxRegistration]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[PsychtoolboxRegistration]] - This function does nothing.  

@@ -9,7 +9,7 @@ stimulus drawing may be much smaller than the real area occupied by the window.
 Example: In interleaved stereo modes, the effective useable height of a window  
 is only half the real height of the window. Use this function to get the actual  
 useable drawing area for a window or screen.  
-If the optional 'real[[FBSize]]' flag is set to 1, then the function returns the  
+If the optional 'realFBSize' flag is set to 1, then the function returns the  
 real size of the windows framebuffer. This is mostly for Psychtoolbox internal  
 use, not for regular user-code.  
   

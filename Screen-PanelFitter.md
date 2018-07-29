@@ -5,7 +5,7 @@
 Change operating parameters of builtin panel fitter.  
   
 The size of the source framebuffer is given by the 'clientRect' parameter in  
-[[Screen]]('[[OpenWindow]]'), the size of the destination framebuffer is given by the  
+[[Screen]]('OpenWindow'), the size of the destination framebuffer is given by the  
 'rect' parameter in that function. Default panel fitter behaviour is to rescale  
 the source content to completely fit into the destination buffer, something that  
 may not preserve aspect-ratio unless care is taken by the user to make sure  
@@ -23,7 +23,7 @@ rotation is requested. The angle and rotCX and rotCY parameters are optional and
 assumed to be zero if omitted, ie., no rotation. rotCX and rotCY define the  
 center of rotation if a rotation is requested.  
 You usually won't call this function directly, but leave the job to a  
-higher-level setup routine, e.g., [[PsychImaging]]() and its '[[UsePanelFitter]]' setup  
+higher-level setup routine, e.g., [[PsychImaging]]() and its 'UsePanelFitter' setup  
 code.  
   
   

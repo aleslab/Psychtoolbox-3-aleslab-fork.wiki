@@ -1,9 +1,8 @@
-# [[RemapMouse]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [xo, yo] = [[RemapMouse]](win, viewId, xm, ym); -- Map mouse position to stimulus position.  
   
-Certain operations, e.g., [[PsychImaging]]('[[AddTask]]', ..., '[[GeometryCorrection]]', ...);  
+Certain operations, e.g., [[PsychImaging]]('AddTask', ..., 'GeometryCorrection', ...);  
 to perform geometric display correction, will break the 1:1  
 correspondence between stimulus pixel locations (xo,yo) and the mouse  
 cursor position, ie. a mouse cursor positioned at display position  
@@ -15,7 +14,7 @@ function to perform the neccessary coordinate transformation.
 'win' is the window handle of the onscreen window to remap.  
   
 'viewId' is the view id to remap, the same name you specified in  
-[[PsychImaging]]() to setup a geometry correction, e.g., '[[AllViews]]'.  
+[[PsychImaging]]() to setup a geometry correction, e.g., 'AllViews'.  
   
 (xm,ym) is the 2D position in display device space, e.g., as returned  
 from [[GetMouse]]() for a mouse cursor position query. Please make sure  

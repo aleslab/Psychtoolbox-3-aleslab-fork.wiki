@@ -1,4 +1,3 @@
-# [[DisableKeysForKbCheck]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 olddisabledkeys = [[DisableKeysForKbCheck]]([disablekeys])  
@@ -17,7 +16,7 @@ Caution: This setting is reset to "empty" during a "clear all" command!
   
 Some users of Laptops experienced the problem of "stuck keys": Some keys  
 are always reported as "down", so [[KbWait]] returns immediately and [[KbCheck]]  
-always reports key[[IsDown]] == 1. This is often due to special function keys.  
+always reports keyIsDown == 1. This is often due to special function keys.  
 These keys or system functionality are assigned vendor specific  
 key codes, e.g., the status of the Laptop lid (opened/closed) could be  
 reported by some special keycode. Whenever the Laptop lid is open, this key  

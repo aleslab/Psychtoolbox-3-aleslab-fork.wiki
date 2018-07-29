@@ -4,7 +4,7 @@
 
 Stop running an audio waveform playback schedule. The actual hardware schedule  
 will be terminated by the next [[RegWr]]\* command.  
-Note that if max[[ScheduleFrames]] was assigned a non-0 value in [[SetAudioSchedule]],  
+Note that if maxScheduleFrames was assigned a non-0 value in [[SetAudioSchedule]],  
 then the schedule can be left to terminate automatically without having to call  
 [[StopAudioSchedule]].  
 See [[DatapixxAudio]]\*Demo files for examples.  

@@ -2,7 +2,7 @@
 ## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
 
 
-Start video capture device specified by 'capturePtr'. If 'capture[[RateFPS]]' is  
+Start video capture device specified by 'capturePtr'. If 'captureRateFPS' is  
 provided, the device is requested to capture at that rate. Otherwise it is  
 requested to operate at 25 Hz. The real capture rate may differ from the  
 requested one, depending on the capabilities of your capture device. For  
@@ -16,7 +16,7 @@ framerate that your capture device supports at the given video resolution and
 other settings.  
 Some capture devices may only support a small set of framerates and may fail to  
 start completely if you or PTB on your behalf request a unsupported  
-'capture[[RateFPS]]'. Some devices ignore the requested framerate completely and run  
+'captureRateFPS'. Some devices ignore the requested framerate completely and run  
 at whatever rate they like, e.g., Apples iSight cameras adjust their framerate  
 depending on lighting conditions. You may need to tinker a bit here, the  
 auto-selection of framerates is not fool-proof.  

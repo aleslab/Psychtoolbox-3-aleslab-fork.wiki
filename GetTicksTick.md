@@ -1,4 +1,3 @@
-# [[GetTicksTick]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
  tickPeriod = [[GetTicksTick]]  

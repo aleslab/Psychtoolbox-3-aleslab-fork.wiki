@@ -9,8 +9,8 @@ Return parameters needed for rendering and undistortion for Oculus device
 'inputHeight' = Height of the rendered input image buffer in pixels.  
 'fov' Optional field of view in degrees, from line of sight: [leftdeg, rightdeg,  
 updeg, downdeg]. You can pass in the 'fovPort' value returned from  
-[[PsychOculusVR]]('[[GetFovTextureSize]]'); Defaults to whatever has been set for the  
-given eye in the last call to [[PsychOculusVR]]('[[GetFovTextureSize]]'); if omitted.  
+[[PsychOculusVR]]('GetFovTextureSize'); Defaults to whatever has been set for the  
+given eye in the last call to [[PsychOculusVR]]('GetFovTextureSize'); if omitted.  
   
 Return values:  
 [width, height] = Width and height of client renderbuffers in pixels. Same as  
@@ -30,7 +30,7 @@ the vertex mesh 'meshVertices' for building a mesh out of triangles.
 'meshVertices' is a matrix with as many columns as mesh vertices, each column  
 encoding one vertex. Each row encodes for one vertex property. See the Oculus  
 developers manual for explanation of the format.  
-[uv[[ScaleX]], uv[[ScaleY]], uv[[OffsetX]], uv[[OffsetY]]] Scaling factors and offsets for  
+[uvScaleX, uvScaleY, uvOffsetX, uvOffsetY] Scaling factors and offsets for  
 texture coordinates in normalized device coordinates.  
   
 

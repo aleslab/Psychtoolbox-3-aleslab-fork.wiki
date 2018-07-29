@@ -14,11 +14,11 @@ we want you to provide audio data exactly at the optimal format and sample rate,
 so the driver can safe computation time and latency for expensive sample rate  
 conversion, sample format conversion, and bounds checking/clipping.  
   
-You can refill the buffer anytime via the [[PsychPortAudio]]('[[RefillBuffer]]') call.  
-You can delete the buffer via the [[PsychPortAudio]]('[[DeleteBuffer]]') call, once it  
+You can refill the buffer anytime via the [[PsychPortAudio]]('RefillBuffer') call.  
+You can delete the buffer via the [[PsychPortAudio]]('DeleteBuffer') call, once it  
 is not used anymore.   
 You can attach the buffer to an audio playback schedule for actual audio  
-playback via the [[PsychPortAudio]]('[[AddToSchedule]]') call.  
+playback via the [[PsychPortAudio]]('AddToSchedule') call.  
 The same buffer can be attached to and used by multiple audio devices  
 simultaneously, or multiple times within one or more playback schedules.   
 

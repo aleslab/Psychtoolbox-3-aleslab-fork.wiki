@@ -17,14 +17,14 @@ linear interpolation. The default color is white if colors is omitted. "smooth"
 is a flag that determines whether lines should be smoothed: 0 (default) no  
 smoothing, 1 smoothing (with anti-aliasing), 2 = high quality smoothing. If you  
 use smoothing, you'll also need to set a proper blending mode with  
-[[Screen]]('[[BlendFunction]]').  
+[[Screen]]('BlendFunction').  
 "lenient" If set to 1, will not check the widths of lines for validity, so you  
 can try requesting widths bigger than what the hardware claims to support.  
   
-The optional return arguments [min[[SmoothLineWidth]], max[[SmoothLineWidth]],  
-min[[AliasedLineWidth]], max[[AliasedLineWidth]]] allow you to query the minimum and  
+The optional return arguments [minSmoothLineWidth, maxSmoothLineWidth,  
+minAliasedLineWidth, maxAliasedLineWidth] allow you to query the minimum and  
 maximum allowed 'width' for smooth anti-aliased lines and for non anti-aliased  
-lines. Calling [...] = [[Screen]]('[[DrawLines]]', windowPtr) will only query these  
+lines. Calling [...] = [[Screen]]('DrawLines', windowPtr) will only query these  
 width limits without drawing any lines.  
   
 

@@ -1,4 +1,3 @@
-# [[ShowCursor]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 oldType = [[ShowCursor]]([type] [, screenid][, mouseid])  
@@ -19,10 +18,10 @@ OSX, WINDOWS, LINUX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 ### Cursor shape can be selected. These types are defined by name:  
   
 'Arrow' = Standard mouse-pointer arrow.  
-'[[CrossHair]]' = A cross-hair cursor.  
+'CrossHair' = A cross-hair cursor.  
 'Hand' = A hand symbol.  
-'[[SandClock]]' = Some sort of sand clock/hour-glass (not available on OSX).  
-'[[TextCursor]]' = A text selection/caret placement cursor (AKA I Beam).  
+'SandClock' = Some sort of sand clock/hour-glass (not available on OSX).  
+'TextCursor' = A text selection/caret placement cursor (AKA I Beam).  
   
 Apart from that names, you can pass integral numbers for type to select  
 further shapes. The mapping of numbers to shapes is operating system  

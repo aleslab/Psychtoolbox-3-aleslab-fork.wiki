@@ -11,7 +11,7 @@ and on Linux/Wayland with support for the presentation\_feedback extension.
   
 The function allows you to enable logging of timestamps and other status  
 information about all completed bufferswaps, as triggered via [[Screen]]('[[Flip]]'),  
-[[Screen]]('[[AsyncFlipBegin]]') etc. Whenever a flip completes, a little info struct is  
+[[Screen]]('AsyncFlipBegin') etc. Whenever a flip completes, a little info struct is  
 stored in a internal queue. This function allows you to fetch these info structs  
 from the queue. It allows you to enable and disable logging of these info  
 structs. Logging is disabled by default.  
@@ -39,11 +39,11 @@ returned for 'infoType' zero.
 GPU.  
 [[BackendFeedbackString]]: A string with more info, which is specific to a display  
 backend, e.g., GLX vs. Wayland.  
-Note: Currently only flips with a '[[SwapType]]' field containing the (sub-)string  
+Note: Currently only flips with a 'SwapType' field containing the (sub-)string  
 'Pageflip' are considered to have reliable timing and trustworthy timestamps. On  
-Wayland dislay servers a '[[SwapType]]' of '[[ImpreciseCopy]]' also has good timing,  
+Wayland dislay servers a 'SwapType' of 'ImpreciseCopy' also has good timing,  
 although likely with less precise and accurate onset timestamps.  
-'[[ImprecisePageflip]]' is also considered having slightly less precise and accurate  
+'ImprecisePageflip' is also considered having slightly less precise and accurate  
 onset timestamps. Other types of 'Pageflip's should be high quality in the time  
 domain.  
   

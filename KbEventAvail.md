@@ -1,4 +1,3 @@
-# [[KbEventAvail]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 navail = [[KbEventAvail]]([deviceIndex])  

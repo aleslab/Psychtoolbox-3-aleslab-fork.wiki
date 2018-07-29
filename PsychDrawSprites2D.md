@@ -1,16 +1,15 @@
-# [[PsychDrawSprites2D]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 Draw little texture in multiple places, with a similar syntax as  
-[[Screen]]('[[DrawDots]]').  
+[[Screen]]('DrawDots').  
   
 Usage: [[PsychDrawSprites2D]](windowPtr, spriteTex, xy [, spriteScale=1][, spriteAngle=0][, spriteColor=white][, center2D=[0,0]][, spriteShader]);  
   
-This is basically a '[[DrawDots]]' work-alike, just that it doesn't draw nice  
+This is basically a 'DrawDots' work-alike, just that it doesn't draw nice  
 round dots, but many copies of nice little texture images, each  
 individually colored, scaled, positioned, shaded and rotated.  
   
-It is a convenience wrapper around the [[Screen]]('[[DrawTextures]]') command, a  
+It is a convenience wrapper around the [[Screen]]('DrawTextures') command, a  
 more low-level, more flexible command for drawing of many textures at  
 once.  
   

@@ -1,4 +1,3 @@
-# [[TouchQueueStop]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[TouchQueueStop]](deviceIndex)  

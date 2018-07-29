@@ -1,4 +1,3 @@
-# [[GetBusTicks]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 ticks = [[GetBusTicks]]  
@@ -13,7 +12,7 @@ units.
 Bus ticks returned by [[GetBusTicks]] are not the same as ticks returned by  
 [[GetTicks]].  The [[GetBusTicks]] clock is fast and precise, derived directly  
 from the CPU clock and typically faster than 1/10 of its speed. On  
-Allen's 1[[GHz]] G4 the [[GetBusTicks]] clock is 133 [[MHz]].  
+Allen's 1GHz G4 the [[GetBusTicks]] clock is 133 [[MHz]].  
   
 The [[GetTicks]] clock is slow, always 1/60.15 seconds. On OS  
 X [[GetTicks]] is obsolete and provided only for compatability with older  

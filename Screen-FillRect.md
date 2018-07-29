@@ -8,7 +8,7 @@ the standard CLUT for this window's pixelSize. Default "rect" is entire window,
 so you can use this function to clear the window. Please note that clearing the  
 entire window will set the background color of the window to the clear color,  
 ie., future [[Screen]]('[[Flip]]') commands will clear to the new background clear color  
-specified in [[Screen]]('[[FillRect]]').  
+specified in [[Screen]]('FillRect').  
 Instead of filling one rectangle, you can also specify a list of multiple  
 rectangles to be filled - this is much faster when you need to draw many  
 rectangles per frame. To fill n rectangles, provide "rect" as a 4 rows by n  

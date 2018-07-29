@@ -1,4 +1,3 @@
-# [[PsychKinect]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[PsychKinect]] -- Control and access the Microsoft Kinect depth camera.  
@@ -50,45 +49,45 @@ FUNCTIONNAME being the name of the function you want to get help for.
 - Release all internal resources of [[PsychKinect]].  
   
   
-[[PsychKinect]]('[[ApplyCalibrationFile]]', kinect, calib[[FileName]]);  
-- Load Kinect calibration from a .yml calibration file 'calib[[FileName]]', as  
+[[PsychKinect]]('ApplyCalibrationFile', kinect, calibFileName);  
+- Load Kinect calibration from a .yml calibration file 'calibFileName', as  
 created by rgbDemo software and apply it to Kinect with handle 'kinect'.  
   
   
-kobject = [[PsychKinect]]('[[CreateObject]]', window, kinect [, oldkobject]);  
+kobject = [[PsychKinect]]('CreateObject', window, kinect [, oldkobject]);  
 - Create a new kobject for the specified 'window', using the Kinect box  
 specified by the given 'kinect' handle. Recycle 'oldkobject' so save  
 memory and resources if 'oldkobject' is provided. Otherwise create a new  
 object.  
   
-Do not use within creen('[[BeginOpenGL]]', window); and [[Screen]]('[[EndOpenGL]]',  
+Do not use within creen('BeginOpenGL', window); and [[Screen]]('EndOpenGL',  
 window); calls, as 2D mode is needed.  
   
   
 kobject encodes the 3D geometry of the scene as sensed by the Kinect. It  
 corresponds to the currently selected "3d video frame" from the kinect,  
-as selected by [[PsychKinect]]('[[GrabFrame]]', kinect);  
+as selected by [[PsychKinect]]('GrabFrame', kinect);  
 kobject can then by accessed directly (it is a struct variable) or passed  
 to other [[PsychKinect]] functions for display and processing.  
   
-[[PsychKinect]]('[[DeleteObject]]', window, kobject);  
+[[PsychKinect]]('DeleteObject', window, kobject);  
 - Delete given 'kobject' for given 'window' once you no longer need it.  
 During a work-loop you could also pass 'kobject' to the next  
-[[PsychKinect]]('[[CreateObject]]', ...); call as 'oldkobject' to recycle it for  
+[[PsychKinect]]('CreateObject', ...); call as 'oldkobject' to recycle it for  
 reasons of computational efficiency.  
   
-Do not use within creen('[[BeginOpenGL]]', window); and [[Screen]]('[[EndOpenGL]]',  
+Do not use within creen('BeginOpenGL', window); and [[Screen]]('EndOpenGL',  
 window); calls, as 2D mode is needed.  
   
   
-[[PsychKinect]]('[[DrawObject]]', window, kobject [, drawtype=0]);  
+[[PsychKinect]]('DrawObject', window, kobject [, drawtype=0]);  
 Draw the 3D scene stored in 'kobject' into the 'window' selected. Use the  
 current [[OpenGL]] settings for this. 'drawtype' is optional and defines kind  
 of rendering: 0 (the default) draws a colored point-cloud of all sensed  
 3D points. 1 draws a dense textured 3D surface mesh.  
   
-This function must be enclosed between [[Screen]]('[[BeginOpenGL]]', window);  
-and [[Screen]]('[[EndOpenGL]]', window); calls, as 3D mode is needed.  
+This function must be enclosed between [[Screen]]('BeginOpenGL', window);  
+and [[Screen]]('EndOpenGL', window); calls, as 3D mode is needed.  
   
 
 

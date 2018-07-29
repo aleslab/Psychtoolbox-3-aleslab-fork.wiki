@@ -47,22 +47,22 @@ texture of arbitrary shape, possibly with alpha channel, then draw it with
 'modulateColor' set to the wanted color and global alpha value.  
 'textureShader' (optional): If you provide a valid handle of a GLSL shader, this  
 shader will be applied to the texture during drawing. If the texture already has  
-a shader assigned (via [[Screen]]('[[MakeTexture]]') or automatically by PTB for some  
+a shader assigned (via [[Screen]]('MakeTexture') or automatically by PTB for some  
 reason), then the shader provided here as 'textureShader' will silently override  
 the shader assigned earlier. Application of shaders this way is mostly useful  
 for application of simple single-pass image processing operations to a texture,  
 e.g., a simple blur or a deinterlacing operation for a video texture. If you  
 intend to use this texture multiple times or if you need more complex image  
 processing, e.g., multi-pass operations, better use the  
-[[Screen]]('[[TransformTexture]]') command. It allows for complex operations to be  
+[[Screen]]('TransformTexture') command. It allows for complex operations to be  
 applied and is more flexible.  
 'specialFlags' optional argument: Allows to pass a couple of special flags to  
 influence the drawing. The flags can be combined by mor() ing them together. A  
-value of k[[PsychUseTextureMatrixForRotation]] will use a different mode of  
+value of kPsychUseTextureMatrixForRotation will use a different mode of  
 operation for drawing of rotated textures, where the drawn 'dstRect' texture  
 rectangle is always upright, but texels are retrieved at rotated positions, as  
 if the 'srcRect' rectangle would be rotated. If you set a value of  
-k[[PsychDontDoRotation]] then the rotation angle will not be used to rotate the  
+kPsychDontDoRotation then the rotation angle will not be used to rotate the  
 texture. Instead it will be passed to a bount texture shader (if any), which is  
 free to interpret the 'rotationAngle' parameters is it wants - e.g., to  
 implement custom texture rotation.  
@@ -73,10 +73,10 @@ shader (if any is bound) as 'auxParameter0....n'. The current implementation
 supports at most 32 values per draw call. This is mostly useful when drawing  
 procedural textures if one needs to pass more additional parameters to define  
 the texture than can fit into other parameter fields. See 'help  
-[[ProceduralShadingAPI]]' for more info.   
+ProceduralShadingAPI' for more info.   
   
 If you want to draw many textures to the same onscreen- or offscreen window, use  
-the function [[Screen]]('[[DrawTextures]]'). It accepts the same arguments as this  
+the function [[Screen]]('DrawTextures'). It accepts the same arguments as this  
 function, but is optimized to draw many textures in one call.  
 
 

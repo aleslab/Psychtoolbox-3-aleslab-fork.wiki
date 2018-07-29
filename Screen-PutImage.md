@@ -12,7 +12,7 @@ numerical array displays in the Command Window. The first pixel is in the upper
 left, and the rows are horizontal. imageArray can be a pure luminance matrix, a  
 RGB color matrix, or a RGBA color matrix with alpha channel. Its data type can  
 be uint8 (faster) or double. Please note that this function is relatively slow  
-and inflexible. Have a look at the '[[MakeTexture]]' and '[[DrawTexture]]' functions for  
+and inflexible. Have a look at the 'MakeTexture' and 'DrawTexture' functions for  
 a faster and more flexible way of drawing image matrices.   
 
 

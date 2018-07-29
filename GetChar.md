@@ -1,14 +1,13 @@
-# [[GetChar]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[ch, when] = [[GetChar]]([get[[ExtendedData]]], [get[[RawCode]]])  
+[ch, when] = [[GetChar]]([getExtendedData], [getRawCode])  
   
 Wait for a typed character and return it.  If a character was typed  
 before calling [[GetChar]] then [[GetChar]] will return that character immediatly.  
 Characters flushed by [[FlushEvents]] are all ignored by [[GetChar]]. Characters  
 are returned in the first return argument "ch".  
   
-Please read the 'help [[ListenChar]]' carefully to understand various  
+Please read the 'help ListenChar' carefully to understand various  
 limitations and caveats of this function, and to learn about - often  
 better - alternatives.  
   
@@ -44,10 +43,10 @@ address of the input device, and the state of all the modifier keys
 derived sometime from a timebase different from the timebase of [[GetSecs]],  
 times returned by [[GetSecs]] are not directly comparable to when.secs.  
   
-By setting get[[ExtendedData]] to 0, all extended timing/modifier information  
+By setting getExtendedData to 0, all extended timing/modifier information  
 will not be collected and "when" will be returned empty.  This speeds up  
 calls to this function. If ommitted or set to 1, the "when" data  
-structure is filled.  get[[RawCode]] set to 1 will set "ch" to be the integer  
+structure is filled.  getRawCode set to 1 will set "ch" to be the integer  
 ACII code of the available character.  If ommitted or set to 0, "ch" will  
 be in char format. When running under Linux in "matlab -nojvm" mode or on  
 Octave, "when" will be returned empty. When running on any other  
@@ -72,7 +71,7 @@ There can be some delay between when the key is pressed and when [[CharAvail]]
 or [[GetChar]] detects it, due to internal processing overhead in Matlabs Java  
 implementation. [[GetChar]] internally collects timestamps in the timebase  
 used by Matlabs Java implementation, whereas other Psychtoolbox timing functions  
-([[GetSecs]], [[Screen]]('[[Flip]]'), [[KbCheck]], [[KbWait]], ...) use time reported by some  
+[[(GetSecs]], [[Screen]]('[[Flip]]'), [[KbCheck]], [[KbWait]], ...) use time reported by some  
 high precision system timer. The "when.secs" time reported by [[GetChar]] is  
 converted from Java timebase to Psychtoolboxs timebase. Due to conversion  
 errors mostly out of our control, the reported values can be off by  
@@ -97,7 +96,7 @@ static classpath. Normally this is done by the Psychtoolbox installer by
 editing the Matlab file "classpath.txt" (enter which('classpath.txt') to  
 find the location of that file). If the installer fails to edit the file  
 properly, you'll need to perform that step manually by following the  
-instructions of the installer. See 'help [[PsychJavaTrouble]]' for more infos  
+instructions of the installer. See 'help PsychJavaTrouble' for more infos  
 on this.  
   
 KEYSTROKES IN THE BACKGROUND: To detect keypresses made before the  

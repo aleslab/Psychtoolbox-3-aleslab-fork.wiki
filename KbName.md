@@ -1,7 +1,6 @@
-# [[KbName]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-kb[[NameResult]] = [[KbName]](arg)  
+kbNameResult = [[KbName]](arg)  
   
 [[KbName]] maps between [[KbCheck]]-style key codes and key names.  
   
@@ -18,29 +17,29 @@ kb[[NameResult]] = [[KbName]](arg)
   one-second delay preceeding the call to [[KbCheck]] avoids catching the  
   <return\> keypress used to execute the [[KbName]] function.  
   
-\* If arg is '[[UnifyKeyNames]]', [[KbName]] will switch its internal naming  
+\* If arg is 'UnifyKeyNames', [[KbName]] will switch its internal naming  
   scheme from the operating system specific scheme (which was used in  
   the old Psychtoolboxes on [[MacOS]]-9 and on Windows) to the [[MacOS]]-X  
   naming scheme, thereby allowing to use one common naming scheme for  
   all operating systems, increasing portability of scripts. It is  
-  recommended to call [[KbName]]('[[UnifyKeyNames]]'); at the beginning of each  
+  recommended to call [[KbName]]('UnifyKeyNames'); at the beginning of each  
   new experiment script.  
   CAUTION: This function may contain bugs. Please report them (or fix  
   them) if you find some.  
   
-\* If arg is '[[KeyNames]]', [[KbName]] will print out a table of all  
+\* If arg is 'KeyNames', [[KbName]] will print out a table of all  
   keycodes-\>keynames mappings.  
   
-\* If arg is '[[KeyNamesOSX]]', [[KbName]] will print out a table of all  
+\* If arg is 'KeyNamesOSX', [[KbName]] will print out a table of all  
   keycodes-\>keynames mappings for [[MacOS]]-X.  
   
-\* If arg is '[[KeyNamesOS9]]', [[KbName]] will print out a table of all  
+\* If arg is 'KeyNamesOS9', [[KbName]] will print out a table of all  
   keycodes-\>keynames mappings for [[MacOS]]-9.  
   
-\* If arg is '[[KeyNamesWindows]]', [[KbName]] will print out a table of all  
+\* If arg is 'KeyNamesWindows', [[KbName]] will print out a table of all  
   keycodes-\>keynames mappings for M$-Windows.  
   
-\* If arg is '[[KeyNamesLinux]]', [[KbName]] will print out a table of all  
+\* If arg is 'KeyNamesLinux', [[KbName]] will print out a table of all  
   keycodes-\>keynames mappings for GNU/Linux, X11.  
   
 [[KbName]] deals with keys, not characters. See [[KbCheck]] help for an  
@@ -96,7 +95,7 @@ used only on OSX or on Linux. For a lists of key names common to all
 platforms and unique to each see the comments in the  body of [[KbName]].m.  
   
 [[KbName]] will try to use a mostly shared name mapping if you add the  
-command [[KbName]]('[[UnifyKeyNames]]'); at the top of your experiment script.  
+command [[KbName]]('UnifyKeyNames'); at the top of your experiment script.  
 At least the names of special keys like cursor keys, function keys and  
 such will be shared between the operating systems.  
   

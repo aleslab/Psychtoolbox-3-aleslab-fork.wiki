@@ -167,8 +167,8 @@ transtexid = Screen('[TransformTexture](Screen-TransformTexture)', sourceTexture
     [[Screen]]  
    
   For explanation of any particular screen function, just add a question  
-  mark "?". E.g. for '[[OpenWindow]]', try either of these equivalent forms:  
-    [[Screen]]('[[OpenWindow]]?')  
+  mark "?". E.g. for 'OpenWindow', try either of these equivalent forms:  
+    [[Screen]]('OpenWindow?')  
     [[Screen]] [[OpenWindow]]?  
    
   All the [[Screen]] [[Preference]] settings are documented together:  
@@ -176,7 +176,7 @@ transtexid = Screen('[TransformTexture](Screen-TransformTexture)', sourceTexture
     
   General [[Screen]] ARGUMENTS, common to most subfunctions of [[Screen]]:  
     
-  "windowPtr" argument: [[Screen]] '[[OpenWindow]]' and '[[OpenOffscreenWindow]]' both  
+  "windowPtr" argument: [[Screen]] 'OpenWindow' and 'OpenOffscreenWindow' both  
   return a windowPtr, a number that designates the window you just  
   created. You can create many windows. To use a window, you pass its  
   windowPtr to the [[Screen]] function you want to apply to that window.  
@@ -210,8 +210,8 @@ transtexid = Screen('[TransformTexture](Screen-TransformTexture)', sourceTexture
   "clear mex" to flush all the MEX files. When flushed, as part of its   
   exit sequence, [[Screen]] closes all its windows, restores the screen's normal   
   color table, and shows the cursor. Or you can get just those effects,   
-  without flushing, by calling [[Screen]]('[[CloseAll]]') or [[sca]] - which is an   
-  abbreviation for [[Screen]]('[[CloseAll]]').  
+  without flushing, by calling [[Screen]]('CloseAll') or [[sca]] - which is an   
+  abbreviation for [[Screen]]('CloseAll').  
    
   You can use Matlab's EVAL command to do this for you automatically. E.g.  
   if your program is called "foo.m", run your program by calling EVAL:  
@@ -245,20 +245,20 @@ transtexid = Screen('[TransformTexture](Screen-TransformTexture)', sourceTexture
   and then show them as a movie, in real time, one per video frame:  
    
         % make movie  
-        window=[[Screen]]('[[OpenWindow]]', 0, 0);  
+        window=[[Screen]]('OpenWindow', 0, 0);  
         rect=[0 0 200 200];  
         white = [[WhiteIndex]](window);  
         for i=1:100  
-            movie(i)=[[Screen]]('[[OpenOffscreenWindow]]', window, 0, rect);  
-            [[Screen]]('[[FillOval]]', movie(i), white, [0 0 2 2]\*(i-1));  
+            movie(i)=[[Screen]]('OpenOffscreenWindow', window, 0, rect);  
+            [[Screen]]('FillOval', movie(i), white, [0 0 2 2]\*(i-1));  
         end;  
    
         % show movie  
         for i=[1:100 100:-1:1] % forwards and backwards  
-            [[Screen]]('[[CopyWindow]]',movie(i),window,rect,rect);  
+            [[Screen]]('CopyWindow',movie(i),window,rect,rect);  
             [[Screen]]('[[Flip]]', window);  
         end;  
-        [[Screen]]('[[CloseAll]]');  
+        [[Screen]]('CloseAll');  
    
    
   Stopping programs:  

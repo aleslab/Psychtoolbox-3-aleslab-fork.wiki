@@ -1,4 +1,3 @@
-# [[DrawFormattedText]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [nx, ny, textbounds, wordbounds] = [[DrawFormattedText]](win, tstring [, sx][, sy][, color][, wrapat][, flipHorizontal][, flipVertical][, vSpacing][, righttoleft][, winRect])  
@@ -52,7 +51,7 @@ triplet or [r g b a] quadruple). If color is left out, the current text
 color from previous text drawing commands is used. 'wrapat', if provided,  
 will automatically break text strings longer than 'wrapat' characters  
 into newline separated strings of roughly 'wrapat' characters. This is  
-done by calling the [[WrapString]] function (See 'help [[WrapString]]'). 'wrapat'  
+done by calling the [[WrapString]] function (See 'help WrapString'). 'wrapat'  
 mode may not work reliably with non-ASCII text strings, e.g., UTF-8  
 encoded uint8 strings on all systems.  
   

@@ -1,4 +1,3 @@
-# [[PsychtoolboxDate]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[PsychtoolboxDate]] returns the release date, e.g. '1 August 1998'.  

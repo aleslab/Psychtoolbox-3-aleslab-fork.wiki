@@ -101,24 +101,24 @@ outData = PsychHID('USBControlTransfer', usbHandle, bmRequestType, bRequest, wVa
     
   \>\> [[PsychHID]]  
   Usage:  
-  number[[OfDevices]]=[[PsychHID]]('[[NumDevices]]')  
-  number[[OfElements]]=[[PsychHID]]('[[NumElements]]',deviceNumber)  
-  number[[OfCollections]]=[[PsychHID]]('[[NumCollections]]',deviceNumber)  
+  numberOfDevices=[[PsychHID]]('NumDevices')  
+  numberOfElements=[[PsychHID]]('NumElements',deviceNumber)  
+  numberOfCollections=[[PsychHID]]('NumCollections',deviceNumber)  
   devices=[[PsychHID]]('Devices')  
   elements=[[PsychHID]]('Elements',deviceNumber)  
   collections=[[PsychHID]]('Collections',deviceNumber)  
-  elementState=[[PsychHID]]('[[RawState]]',deviceNumber,elementNumber)  
-  elementState=[[PsychHID]]('[[CalibratedState]]',deviceNumber,elementNumber)  
-  [key[[IsDown]],secs,keyCode]=[[PsychHID]]('[[KbCheck]]',[deviceNumber])  
-  [report,err]=[[PsychHID]]('[[GetReport]]',deviceNumber,reportType,reportID,reportBytes)  
-  err=[[PsychHID]]('[[SetReport]]',deviceNumber,reportType,reportID,report)  
+  elementState=[[PsychHID]]('RawState',deviceNumber,elementNumber)  
+  elementState=[[PsychHID]]('CalibratedState',deviceNumber,elementNumber)  
+  [keyIsDown,secs,keyCode]=[[PsychHID]]('KbCheck',[deviceNumber])  
+  [report,err]=[[PsychHID]]('GetReport',deviceNumber,reportType,reportID,reportBytes)  
+  err=[[PsychHID]]('SetReport',deviceNumber,reportType,reportID,report)  
      
   For help on a specific [[PsychHID]] subcommand, call [[PsychHID]] with the  
   subcommand suffixed with a question mark, for example:  
      
     \>\> [[PsychHID]] [[NumDevices]]?  
     Usage:  
-    number[[OfDevices]]=[[PsychHID]]('[[NumDevices]]')  
+    numberOfDevices=[[PsychHID]]('NumDevices')  
     Return the the number of USB HID devices connected to your computer.  
      
   [[PsychHIDTest]] shows a list of all the HID-compliant devices.  
@@ -128,7 +128,7 @@ outData = PsychHID('USBControlTransfer', usbHandle, bmRequestType, bRequest, wVa
   utilities project, its companion project, HID Explorer and related:  
   http://developer.apple.com/samplecode/HID\_Utilities\_Source/HID\_Utilities\_Source.html  
   http://developer.apple.com/samplecode/HID\_Explorer/HID\_Explorer.html  
-  http://developer.apple.com/samplecode/Hardware/idx[[HumanInterfaceDeviceForceFeedback]]-date.html  
+  http://developer.apple.com/samplecode/Hardware/idxHumanInterfaceDeviceForceFeedback-date.html  
      
   OS9 & Windows with Matlab versions older than R2007a: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
      

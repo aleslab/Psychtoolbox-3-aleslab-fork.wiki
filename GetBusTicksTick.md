@@ -1,7 +1,6 @@
-# [[GetBusTicksTick]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-bus[[TickPeriod]] = [[GetBusTicksTick]]  
+busTickPeriod = [[GetBusTicksTick]]  
   
 OS X: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
   

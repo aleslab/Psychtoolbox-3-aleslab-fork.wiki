@@ -1,10 +1,9 @@
-# [[LoadClut]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[err]=[[LoadClut]](window[[PtrOrScreenNumber]],clut,[startEntry],[bits])  
+[err]=[[LoadClut]](windowPtrOrScreenNumber,clut,[startEntry],[bits])  
   
 Load the hardware color lookup table (CLUT) of a video screen. It uses  
-[[Screen]]('[[LoadCLUT]]'), as appropriate, to leave the hardware CLUT  
+[[Screen]]('LoadCLUT'), as appropriate, to leave the hardware CLUT  
 containing the numbers you provide in "clut", with no transformation.  
 There \*are\* restrictions: On Microsoft Windows you can't use [[CLUTs]] for  
 animation, as the operating system requires all [[CLUTs]] to contain mono-  
@@ -17,7 +16,7 @@ Apart from that, all pixelSizes are supported. It should works with all
 graphics cards on [[MacOS]]-X, Windows and Linux. Fully supports 8-or-more-bit  
 [[DACs]].   
   
-We \*strongly\* suggest that all users use [[Screen]]('[[LoadNormalizedGammaTable]]')  
+We \*strongly\* suggest that all users use [[Screen]]('LoadNormalizedGammaTable')  
 in new code. Its values range between 0.0 and 1.0 and are independent  
 of DAC size, the system automatically maps the range 0.0 - 1.0 to the  
 range really available on your graphics card, so no need for you (or for   
@@ -56,8 +55,8 @@ Some ATI Radeon's have 10-bit [[DACs]]. The BITS++ adapter from Cambridge
 Research Systems has 14-bit [[DACs]].  
 http://www.crsltd.com/catalog/bits++/  
   
-See also [[Screen]] subfunctions '[[LoadCLUT]]', '[[LoadNormalizedGammaTable]]',  
-'[[ReadNormalizedGammaTable]]'  
+See also [[Screen]] subfunctions 'LoadCLUT', 'LoadNormalizedGammaTable',  
+'ReadNormalizedGammaTable'  
 
 
 

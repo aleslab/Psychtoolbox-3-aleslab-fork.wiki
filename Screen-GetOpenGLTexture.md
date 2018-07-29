@@ -11,8 +11,8 @@ get them mapped to the proper [[OpenGL]] texture coordinates. Return values:
 [[OpenGL]] texture target to use. 'texcoord\_u' and 'texcoord\_v' [[OpenGL]] texture  
 coordinates corresponding to 'x' and 'y'. Immediately after calling this  
 routine, the proper [[OpenGL]] rendering context for the requested texture is  
-activated for use. Example of usage: gl[[BindTexture]](gltextarget, gltexid); //  
-Activate and bind req. texture. gl[[TexCoord2d]](texcoord\_u, texcoord\_v); // Assign  
+activated for use. Example of usage: glBindTexture(gltextarget, gltexid); //  
+Activate and bind req. texture. glTexCoord2d(texcoord\_u, texcoord\_v); // Assign  
 texture pixel (x,y) to next vertex. For more info, read an [[OpenGL]] book.   
 
 

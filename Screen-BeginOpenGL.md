@@ -10,7 +10,7 @@ Murrays [[OpenGL]] for Matlab wrapper), the new Eyelink-Toolbox and third party
 Matlab Mex-Files which contain [[OpenGL]] rendering routines. You \*have to\* call  
 this command once before using any of those external drawing commands for the  
 window. After drawing, you \*must\* switch back to PTB's rendering via the  
-[[Screen]]('[[EndOpenGL]]', windowPtr); command. Normally, you won't provide the  
+[[Screen]]('EndOpenGL', windowPtr); command. Normally, you won't provide the  
 optional flag 'sharecontext', so PTB will automatically isolate the [[OpenGL]] state  
 of your code from its internal state. However, if you provide sharecontext=1,  
 then PTB will allow your code to use and affect [[PTBs]] internal context. Only do  
@@ -22,7 +22,7 @@ and gpu's, e.g., not on OSX, so avoid if you can! The context state isolation is
 as strict as possible without seriously affecting performance and functionality:  
 All [[OpenGL]] context state is separated, with two exceptions: The framebuffer  
 binding (if any) is always synchronized with PTB (and reset to zero when calling  
-'[[EndOpenGL]]' or another [[Screen]] command) to allow external code to transparently  
+'EndOpenGL' or another [[Screen]] command) to allow external code to transparently  
 render into [[PTBs]] internal framebuffers - Needed for the imaging pipeline to  
 work. Ressources like textures, display lists, [[FBOs]], [[VBOs]], [[PBOs]] and GLSL shaders  
 are shared between PTB and your code as well for efficiency reasons. Both types  

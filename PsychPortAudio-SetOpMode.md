@@ -6,8 +6,8 @@ Override basic mode of operation of an open audio device 'pahandle' and/or
 return old/current mode.  
 The device must be open for this setting to take effect and operations must be  
 stopped. If the device isn't stopped, it will be forcefully stopped. The  
-current/old opMode is returned in the optional return value 'old[[OpMode]]'.  
-'op[[ModeOverride]]' is the optional new opMode: At device open time, the initial  
+current/old opMode is returned in the optional return value 'oldOpMode'.  
+'opModeOverride' is the optional new opMode: At device open time, the initial  
 opMode is assigned via the 'mode' parameter of [[PsychPortAudio]]('Open', ...); and  
 defaults to audio playback if omitted.  
   

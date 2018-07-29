@@ -15,7 +15,7 @@ to the biggest integral number displayable by your video hardware, e.g., 255 for
 a standard 8 bit per color component framebuffer as present on most consumer  
 graphics hardware.   
 A maximumvalue == 1.0 has special meaning: A maximumvalue of 1.0 will enable PTB  
-to pass color values in [[OpenGL]]'s native floating point color range of 0.0 to  
+to pass color values in OpenGL's native floating point color range of 0.0 to  
 1.0: This has two advantages: First, your color values are independent of  
 display device depth, i.e. no need to rewrite your code when running it on  
 higher resolution hardware. Second, PTB can skip any color range remapping  
@@ -40,14 +40,14 @@ created \*after\* this function call, not ones created before. It's therefore
 recommended to execute this function immediately after creating an onscreen  
 window to guarantee consistent behaviour of your code. Color values provided as  
 uint8 arrays or as textures, e.g., from video capture, movies or  
-[[Screen]]('[[MakeTexture]]') are not rescaled, asthey are (expected) to be in a proper  
-format for the given color depth already. However, the [[Screen]]('[[MakeTexture]]')  
+[[Screen]]('MakeTexture') are not rescaled, asthey are (expected) to be in a proper  
+format for the given color depth already. However, the [[Screen]]('MakeTexture')  
 command has an optional flag 'floatprecision' that allows you to pass image  
 matrices unclamped and with either 16 bpc or 32 bpc floating point color  
 precision if you want.  
-Additionally you can force [[Screen]]('[[MakeTexture]]') to apply the 'maximumvalue'  
+Additionally you can force [[Screen]]('MakeTexture') to apply the 'maximumvalue'  
 setting to regular textures which are provided as Matlab double type matrices by  
-setting the optional parameter 'apply[[ToDoubleInputMakeTexture]]' to 1. This will  
+setting the optional parameter 'applyToDoubleInputMakeTexture' to 1. This will  
 allow an input range of double values between zero and 'maximumvalue' to make  
 your code more consistent, but it will still limit the range of valid values to  
 that range and will represent that range only with 8 bit for 256 different  

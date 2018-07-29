@@ -1,7 +1,6 @@
-# [[SetMouse]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
-[[SetMouse]](x, y [, window[[PtrOrScreenNumber]]][, mouseid][, detach[[FromMouse]]=0])  
+[[SetMouse]](x, y [, windowPtrOrScreenNumber][, mouseid][, detachFromMouse=0])  
   
 Position the mouse cursor on the screen.  
   
@@ -15,7 +14,7 @@ On Linux with X11, the optional 'mouseid' parameter allows to select
 which of potentially multiple cursors should be repositioned. On OS/X and  
 Windows this parameter is silently ignored.  
   
-On OSX, the optional 'detach[[FromMouse]]' parameter, if set to 1 instead of  
+On OSX, the optional 'detachFromMouse' parameter, if set to 1 instead of  
 its default value of zero, will detach mouse cursor movements from mouse  
 movements. The cursor will be frozen in place and can only be moved via  
 [[SetMouse]](), but no longer via mouse movements. On Linux and Windows this  

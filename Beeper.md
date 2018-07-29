@@ -1,4 +1,3 @@
-# [[Beeper]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 function [[Beeper]](frequency, [fVolume], [durationSec]);  

@@ -1,4 +1,3 @@
-# [[psychassert]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [[psychassert]](expression, ...) - Replacement for Matlab 7 builtin assert().  

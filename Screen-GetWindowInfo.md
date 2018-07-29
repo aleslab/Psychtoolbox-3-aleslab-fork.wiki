@@ -21,17 +21,17 @@ If set to 3, low-level window server settings are changed according to
 the relevant PTB source code!  
   
 If set to 4, returns a single value with the current activity status of  
-asynchronous flips. 1 if a [[Screen]]('[[AsyncFlipBegin]]') was called and the flip is  
-still active, ie., hasn't been finished with a matching [[Screen]]('[[AsyncFlipEnd]]')  
-or [[Screen]]('[[AsyncFlipCheckEnd]]');, zero otherwise.You can call this function with  
+asynchronous flips. 1 if a [[Screen]]('AsyncFlipBegin') was called and the flip is  
+still active, ie., hasn't been finished with a matching [[Screen]]('AsyncFlipEnd')  
+or [[Screen]]('AsyncFlipCheckEnd');, zero otherwise.You can call this function with  
 an infoType of zero only if no async flips are active, or if the imaging  
 pipeline is fully enabled. This is why you need to use the special infoType 4 to  
 find out if async flips are active.  
   
 If set to 5, will start measurement of GPU time for render operations. The clock  
 will start on the next drawing command after this call. The clock will by  
-default stop at the next call to [[Screen]]('[[Flip]]'), [[Screen]]('[[AsyncFlipBegin]]'), or  
-[[Screen]]('[[DrawingFinished]]'). Measured time will include all the time spent by the  
+default stop at the next call to [[Screen]]('[[Flip]]'), [[Screen]]('AsyncFlipBegin'), or  
+[[Screen]]('DrawingFinished'). Measured time will include all the time spent by the  
 GPU for preparing the final visual stimulus image for the next flip, including  
 all post-processing operations performed by the imaging pipeline.  
   
@@ -42,11 +42,11 @@ spent between the infoType=5 call and the infoType=6 call will be reported,
 excluding any later drawing commands or imaging pipeline post-processing.  
   
 After the measured GPU operations complete, the elapsed rendertime will be  
-returned in the '[[GPULastFrameRenderTime]]' field of the struct that you get when  
+returned in the 'GPULastFrameRenderTime' field of the struct that you get when  
 calling with infoType=0.  
 Due to the asynchronous nature of GPU rendering, the measured time may not be  
 immediately available after the clock is stopped. In this case,  
-'[[GPULastFrameRenderTime]]' will be zero and you will need to repeat the infoType=0  
+'GPULastFrameRenderTime' will be zero and you will need to repeat the infoType=0  
 query later.  
 Please note that not all GPU's and operating systems support this function. If  
 the function is unsupported, a value of zero will be returned in the info struct  
@@ -89,13 +89,13 @@ measurement method.
 [[GLVendor]], [[GLRenderer]], [[GLVersion]]: Vendor name, renderer name and version of the  
 [[OpenGL]] implementation.  
 [[StereoMode]]: Currently selected stereomode, as requested in call to  
-[[Screen]]('[[OpenWindow]]', ...);  
+[[Screen]]('OpenWindow', ...);  
 [[StereoDrawBuffer]]: Current drawbuffer for stereo display (0 = left eye, 1 = right  
 eye, 2 = None in mono mode).  
 [[ImagingMode]]: Currently selected imging pipeline mode, as requested in call to  
-[[Screen]]('[[OpenWindow]]', ...);  
+[[Screen]]('OpenWindow', ...);  
 [[MultiSampling]]: Currently selected multisample anti-aliasing mode, as requested  
-in call to [[Screen]]('[[OpenWindow]]', ...);  
+in call to [[Screen]]('OpenWindow', ...);  
 [[MissedDeadlines]]: Number of missed [[Screen]]('[[Flip]]') stimulus onset deadlines,  
 according to internal skip detector.  
 [[FlipCount]]: Total number of flip command executions, ie., of stimulus updates.  

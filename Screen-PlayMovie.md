@@ -9,7 +9,7 @@ playback at other rates than normal speed forward. 'loop' Enable looped playback
 if set to a value greater than zero. A value of 1 will enable repetitive looped  
 playback with the default strategy, or the special strategy selected via the  
 optional 'specialFlags1' settings provided during the call to  
-[[Screen]]('[[OpenMovie]]', ...). Values greater than 1 select different repetition  
+[[Screen]]('OpenMovie', ...). Values greater than 1 select different repetition  
 strategies when combined together. Different strategies exist to handle  
 different quirks with some movie file formats and encodings and with some  
 versions of [[[[GStreamer]]]]: A flag of 2 requests looped playback via gapless  

@@ -1,4 +1,3 @@
-# [[KbStrokeWait]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 [secs, keyCode, deltaSecs] = [[KbStrokeWait]]([deviceNumber][, untilTime=inf][, more optional args for [[KbWait]]]);  

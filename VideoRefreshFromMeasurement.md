@@ -1,4 +1,3 @@
-# [[VideoRefreshFromMeasurement]]
 ## [[Psychtoolbox]] &#8250; [[PsychBasic]]
 
 ifi = [[VideoRefreshFromMeasurement]](window [, samples=600]);  
@@ -21,7 +20,7 @@ by your system:
 2. If that fails it tries to get the measurement from the beamposition  
    measurement method.  
 3. If that fails it returns the measurment from  
-   [[Screen]]('[[GetFlipInterval]]').  
+   [[Screen]]('GetFlipInterval').  
   
 
 
