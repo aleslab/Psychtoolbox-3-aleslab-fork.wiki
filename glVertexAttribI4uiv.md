@@ -1,0 +1,20 @@
+## [[Psychtoolbox]] &#8250; [[PsychOpenGL]] &#8250; [[MOGL]] &#8250; [[wrap]]
+
+glVertexAttribI4uiv  Interface to [[OpenGL]] function glVertexAttribI4uiv  
+  
+usage:  glVertexAttribI4uiv( index, v )  
+  
+C function:  void glVertexAttribI4uiv[[(GLuint]] index, const [[GLuint]]\* v)  
+
+
+
+
+<div class="code_header" style="text-align:right;">
+  <span style="float:left;">Path&nbsp;&nbsp;</span> <span class="counter">Retrieve <a href=
+  "https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/beta/%s">current version from GitHub</a> | View <a href=
+  "https://github.com/Psychtoolbox-3/Psychtoolbox-3/commits/beta/%s">changelog</a></span>
+</div>
+<div class="code">
+  <code>%s</code>
+</div>
+
