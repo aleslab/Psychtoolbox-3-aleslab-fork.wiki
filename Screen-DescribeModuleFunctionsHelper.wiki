@@ -1,0 +1,15 @@
+# [Screen('DescribeModuleFunctionsHelper')](Screen-DescribeModuleFunctionsHelper) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Return a cell array of strings naming all subfunctions supported by this module<br />
+if the optional 'subfunctionName' argument is omitted. If 'subfunctionName' is a<br />
+string with a valid subfunction name for the module, and 'mode' is 1, return a 3<br />
+element cell array of strings which describe the detailed syntax, help and see<br />
+also strings for that function - the text you'd get for<br />
+Modulename('subfunctionName?'); <br />
+
+
+<<=====See also:=====
+
+<<

@@ -1,0 +1,36 @@
+# [Screen('BeginOpenGL')](Screen-BeginOpenGL) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Prepare window 'windowPtr' for [[OpenGL]] rendering by external [[OpenGL]] code. This<br />
+allows to use [[OpenGL]] drawing routines other than the ones implemented in<br />
+[[Screen]]() to draw to a Psychtoolbox onscreen- or offscreen window via execution<br />
+of [[OpenGL]] commands. Typical clients of this function are mogl (Richard F.<br />
+Murrays [[OpenGL]] for Matlab wrapper), the new Eyelink-Toolbox and third party<br />
+Matlab Mex-Files which contain [[OpenGL]] rendering routines. You \*have to\* call<br />
+this command once before using any of those external drawing commands for the<br />
+window. After drawing, you \*must\* switch back to PTB's rendering via the<br />
+[[Screen]]('EndOpenGL', windowPtr); command. Normally, you won't provide the<br />
+optional flag 'sharecontext', so PTB will automatically isolate the [[OpenGL]] state<br />
+of your code from its internal state. However, if you provide sharecontext=1,<br />
+then PTB will allow your code to use and affect [[PTBs]] internal context. Only do<br />
+this if you really know what you're doing! If you provide sharecontext=2 then<br />
+PTB will give you your own private context, but it will synchronize the state of<br />
+that context with its internal state - Seldomly needed, but here for your<br />
+convenience. Caution: sharecontext=2 is not supported on all operating systems<br />
+and gpu's, e.g., not on OSX, so avoid if you can! The context state isolation is<br />
+as strict as possible without seriously affecting performance and functionality:<br />
+All [[OpenGL]] context state is separated, with two exceptions: The framebuffer<br />
+binding (if any) is always synchronized with PTB (and reset to zero when calling<br />
+'EndOpenGL' or another [[Screen]] command) to allow external code to transparently<br />
+render into [[PTBs]] internal framebuffers - Needed for the imaging pipeline to<br />
+work. Ressources like textures, display lists, [[FBOs]], [[VBOs]], [[PBOs]] and GLSL shaders<br />
+are shared between PTB and your code as well for efficiency reasons. Both types<br />
+of ressource sharing shouldn't be a problem, because either you are a beginner<br />
+or advanced [[OpenGL]] programmer and won't use those facilities anyway, or you are<br />
+an expert user - in which case you'll know how to prevent any conflicts easily.<br />
+
+
+<<=====See also:=====
+EndOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
+<<

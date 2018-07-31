@@ -1,0 +1,21 @@
+# [Screen('AsyncFlipEnd')](Screen-AsyncFlipEnd) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Wait for completion of a previously scheduled asynchronous flip operation (see<br />
+[[Screen]] [[AsyncFlipBegin]]? for help).<br />
+This command will wait for completion on onscreen window "windowPtr", then<br />
+return the result of the operation, ie. all the stimulus onset timestamps and<br />
+other diagnostic information. See help for [[Screen]] [[Flip]]? for explanation of the<br />
+returned info. If you call this function without having called 'AsyncFlipBegin'<br />
+before, it will return immediately with the results of the last completed flip,<br />
+regardless if it was a synchronous [[Screen]]('[[Flip]]') or an asynchronous flip long<br />
+finished ago.<br />
+[[Screen]]('AsyncFlipCheckEnd') provides a non-blocking, polling version of this<br />
+command -- one that doesn't pause if the referenced operation hasn't completed<br />
+yet.<br />
+
+
+<<=====See also:=====
+DrawingFinished WaitUntilAsyncFlipCertain AsyncFlipBegin AsyncFlipCheckEnd AsyncFlipEnd Flip
+<<

@@ -1,0 +1,16 @@
+# [Screen('GlobalRect')](Screen-GlobalRect) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Get global rect of window or screen. This is the real position / rectangular<br />
+area occupied by a screen or onscreen window, with respect to the origin (0,0)<br />
+of the desktop coordinate system. A secondary display screen will have its<br />
+top-left corner not at (0,0), but at a proper offset, depending if mirror mode<br />
+is on or off, and how your displays are arranged in the display settings dialog.<br />
+An onscreen window which is not displayed in fullscreen mode will have its<br />
+top-left and bottom-right corners properly set. <br />
+
+
+<<=====See also:=====
+
+<<

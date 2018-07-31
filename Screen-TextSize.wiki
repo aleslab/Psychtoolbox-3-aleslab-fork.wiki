@@ -1,0 +1,13 @@
+# [Screen('TextSize')](Screen-TextSize) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Read/Set the text size for the specified window.<br />
+You can assign a default font size for new windows via a call to<br />
+[[Screen]]('[[Preference]]', 'DefaultFontSize'). The initial default font size is<br />
+operating system dependent.<br />
+
+
+<<=====See also:=====
+
+<<

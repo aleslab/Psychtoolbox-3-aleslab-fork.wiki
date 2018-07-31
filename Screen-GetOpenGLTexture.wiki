@@ -1,0 +1,21 @@
+# [Screen('GetOpenGLTexture')](Screen-GetOpenGLTexture) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Returns information about the [[OpenGL]] texture corresponding to a Psychtoolbox<br />
+texture. "windowPtr" is the handle of the onscreen window for which texture<br />
+should be returned. 'textureHandle' is the Psychtoolbox handle for the requested<br />
+texture. Optionally you can pass in Psychtoolbox texture coordinates (x,y) and<br />
+get them mapped to the proper [[OpenGL]] texture coordinates. Return values:<br />
+'gltexid' [[OpenGL]] texture id for binding the texture. 'gltextarget' type of<br />
+[[OpenGL]] texture target to use. 'texcoord\_u' and 'texcoord\_v' [[OpenGL]] texture<br />
+coordinates corresponding to 'x' and 'y'. Immediately after calling this<br />
+routine, the proper [[OpenGL]] rendering context for the requested texture is<br />
+activated for use. Example of usage: glBindTexture(gltextarget, gltexid); //<br />
+Activate and bind req. texture. glTexCoord2d(texcoord\_u, texcoord\_v); // Assign<br />
+texture pixel (x,y) to next vertex. For more info, read an [[OpenGL]] book. <br />
+
+
+<<=====See also:=====
+SetOpenGLTexture
+<<

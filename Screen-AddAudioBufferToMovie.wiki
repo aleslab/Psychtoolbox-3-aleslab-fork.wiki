@@ -1,0 +1,25 @@
+# [Screen('AddAudioBufferToMovie')](Screen-AddAudioBufferToMovie) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Add a buffer filled with audio data samples to movie 'moviePtr'.<br />
+The movie must have been created in 'CreateMovie' with an options string that<br />
+enables writing of an audio track into the movie, otherwise this function will<br />
+fail.<br />
+You enable writing of audio tracks by adding the keyword 'AddAudioTrack' to the<br />
+options string.<br />
+Alternatively, if your options string is a gst-launch style pipeline<br />
+description, it must contain one pipeline element with a name option of<br />
+'name=ptbaudioappsrc'.<br />
+'audioBuffer' must be 'numChannels' rows by 'numSamples' columns double matrix<br />
+of audio data. Each row encodes one audio channel, each column element in a row<br />
+encodes a sample. E.g., a 2-by-48000 matrix would encode 48000 samples for a two<br />
+channel stereo sound track.<br />
+[[Sample]] values must lie in the range between -1.0 and +1.0.<br />
+The audio buffer is converted into a movie specific sound format and then<br />
+appended to the audio samples already stored in the audio track.<br />
+
+
+<<=====See also:=====
+FinalizeMovie AddFrameToMovie CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
+<<

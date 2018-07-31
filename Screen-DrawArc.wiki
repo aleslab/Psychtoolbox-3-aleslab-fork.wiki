@@ -1,0 +1,13 @@
+# [Screen('DrawArc')](Screen-DrawArc) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Draw an arc inscribed within the rect. 'color' is the clut index (scalar or [r g<br />
+b] triplet) that you want to poke into each pixel; default produces black with<br />
+the standard CLUT for this window's pixelSize. Default 'rect' is entire window.<br />
+Angles are measured clockwise from vertical.<br />
+
+
+<<=====See also:=====
+FrameArc FillArc
+<<

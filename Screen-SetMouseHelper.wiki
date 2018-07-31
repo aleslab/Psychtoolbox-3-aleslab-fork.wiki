@@ -1,0 +1,13 @@
+# [Screen('SetMouseHelper')](Screen-SetMouseHelper) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+This is a helper function called by [[SetMouse]].  Do not call<br />
+[[Screen]]('SetMouseHelper'), use [[SetMouse]] instead.<br />
+Move the mouse pointer, also potentially detach it from the mouse on supported<br />
+systems, currently OSX.<br />
+
+
+<<=====See also:=====
+
+<<

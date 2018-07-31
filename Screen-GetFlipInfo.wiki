@@ -1,0 +1,48 @@
+# [Screen('GetFlipInfo')](Screen-GetFlipInfo) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Returns a struct with miscellaneous info about finished flips on the specified<br />
+onscreen window.<br />
+This function is currently only supported on Linux X11/GLX with the free<br />
+graphics drivers,<br />
+and on Linux/Wayland with support for the presentation\_feedback extension.<br />
+The function allows you to enable logging of timestamps and other status<br />
+information about all completed bufferswaps, as triggered via [[Screen]]('[[Flip]]'),<br />
+[[Screen]]('AsyncFlipBegin') etc. Whenever a flip completes, a little info struct is<br />
+stored in a internal queue. This function allows you to fetch these info structs<br />
+from the queue. It allows you to enable and disable logging of these info<br />
+structs. Logging is disabled by default.<br />
+"windowPtr" is the handle of the onscreen window for which info should be<br />
+returned.<br />
+"infoType" If left out or set to zero, the flip handle for the last invocation<br />
+of flip is returned. E.g., if a value of 53 is returned, then the info struct<br />
+with a info.[[SwapbuffersCount]] field of 53 will contain the info for that last<br />
+invocation of flip.<br />
+This allows to associate specific flips with the returned logged timestamps and<br />
+other info.<br />
+If set to 1, logging of flip completion info is enabled.<br />
+If set to 2, logging of flip completion info is disabled.<br />
+If set to 3, the oldest stored flip completion info is returned in a struct<br />
+'info'.<br />
+# The info struct contains the following fields<br />
+[[OnsetTime]]: Visual stimulus onset time of the completed [[Screen]]('[[Flip]]') operation.<br />
+[[OnsetVBLCount]]: Video refresh cycle count when the flip completed.<br />
+[[SwapbuffersCount]]: Serial number of this info struct. Corresponds to the handle<br />
+returned for 'infoType' zero.<br />
+[[SwapType]]: How was the flip executed? Low level info about strategy chosen by<br />
+GPU.<br />
+[[BackendFeedbackString]]: A string with more info, which is specific to a display<br />
+backend, e.g., GLX vs. Wayland.<br />
+Note: Currently only flips with a 'SwapType' field containing the (sub-)string<br />
+'Pageflip' are considered to have reliable timing and trustworthy timestamps. On<br />
+Wayland dislay servers a 'SwapType' of 'ImpreciseCopy' also has good timing,<br />
+although likely with less precise and accurate onset timestamps.<br />
+'ImprecisePageflip' is also considered having slightly less precise and accurate<br />
+onset timestamps. Other types of 'Pageflip's should be high quality in the time<br />
+domain.<br />
+
+
+<<=====See also:=====
+OpenWindow, Flip, NominalFrameRate
+<<

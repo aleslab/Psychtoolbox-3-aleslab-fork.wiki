@@ -1,0 +1,12 @@
+# [Screen('HideCursorHelper')](Screen-HideCursorHelper) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+This is a helper function called by [[HideCursor]].  Do not call<br />
+[[Screen]]('HideCursorHelper'), use [[HideCursor]] instead.<br />
+Hides the mouse pointer<br />
+
+
+<<=====See also:=====
+ShowCursorHelper
+<<

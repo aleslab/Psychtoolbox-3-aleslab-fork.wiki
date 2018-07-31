@@ -1,0 +1,287 @@
+# [[Screen]]
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+Usage:<br />
+<br />
+% Activate compatibility mode: Try to behave like the old MacOS-9 Psychtoolbox:<br />
+oldEnableFlag=Screen('[[Screen-Preference|Preference]]', 'EmulateOldPTB', [enableFlag]);<br />
+<br />
+% Open or close a window or texture:<br />
+[windowPtr,rect]=Screen('[[Screen-OpenWindow|OpenWindow]]',windowPtrOrScreenNumber [,color] [,rect] [,pixelSize] [,numberOfBuffers] [,stereomode] [,multisample][,imagingmode][,specialFlags][,clientRect]);<br />
+[windowPtr,rect]=Screen('[[Screen-OpenOffscreenWindow|OpenOffscreenWindow]]',windowPtrOrScreenNumber [,color] [,rect] [,pixelSize] [,specialFlags] [,multiSample]);<br />
+textureIndex=Screen('[[Screen-MakeTexture|MakeTexture]]', WindowIndex, imageMatrix [, optimizeForDrawAngle=0] [, specialFlags=0] [, floatprecision=0] [, textureOrientation=0] [, textureShader=0]);<br />
+oldParams = Screen('[[Screen-PanelFitter|PanelFitter]]', windowPtr [, newParams]);<br />
+Screen('[[Screen-Close|Close]]', [windowOrTextureIndex or list of textureIndices/offscreenWindowIndices]);<br />
+Screen('[[Screen-CloseAll|CloseAll]]');<br />
+<br />
+%  Draw lines and solids like QuickDraw and DirectX (OS 9 and Windows):<br />
+currentbuffer = Screen('[[Screen-SelectStereoDrawBuffer|SelectStereoDrawBuffer]]', windowPtr [, bufferid] [, param1]);<br />
+Screen('[[Screen-DrawLine|DrawLine]]', windowPtr [,color], fromH, fromV, toH, toV [,penWidth]);<br />
+Screen('[[Screen-DrawArc|DrawArc]]',windowPtr,[color],[rect],startAngle,arcAngle)<br />
+Screen('[[Screen-FrameArc|FrameArc]]',windowPtr,[color],[rect],startAngle,arcAngle[,penWidth] [,penHeight] [,penMode])<br />
+Screen('[[Screen-FillArc|FillArc]]',windowPtr,[color],[rect],startAngle,arcAngle)<br />
+Screen('[[Screen-FillRect|FillRect]]', windowPtr [,color] [,rect] );<br />
+Screen('[[Screen-FrameRect|FrameRect]]', windowPtr [,color] [,rect] [,penWidth]);<br />
+Screen('[[Screen-FillOval|FillOval]]', windowPtr [,color] [,rect] [,perfectUpToMaxDiameter]);<br />
+Screen('[[Screen-FrameOval|FrameOval]]', windowPtr [,color] [,rect] [,penWidth] [,penHeight] [,penMode]);<br />
+Screen('[[Screen-FramePoly|FramePoly]]', windowPtr [,color], pointList [,penWidth]);<br />
+Screen('[[Screen-FillPoly|FillPoly]]', windowPtr [,color], pointList [, isConvex]);<br />
+<br />
+% New OpenGL functions for OS X:<br />
+Screen('[[Screen-glPoint|glPoint]]', windowPtr, color, x, y [,size]);<br />
+Screen('[[Screen-gluDisk|gluDisk]]', windowPtr, color, x, y [,size]);<br />
+[minSmoothPointSize, maxSmoothPointSize, minAliasedPointSize, maxAliasedPointSize] = Screen('[[Screen-DrawDots|DrawDots]]', windowPtr, xy [,size] [,color] [,center] [,dot_type] [,lenient]);<br />
+[minSmoothLineWidth, maxSmoothLineWidth, minAliasedLineWidth, maxAliasedLineWidth] = Screen('[[Screen-DrawLines|DrawLines]]', windowPtr, xy [,width] [,colors] [,center] [,smooth] [,lenient]);<br />
+[sourceFactorOld, destinationFactorOld, colorMaskOld]=Screen('[[Screen-BlendFunction|BlendFunction]]', windowIndex, [sourceFactorNew], [destinationFactorNew], [colorMaskNew]);<br />
+<br />
+% Draw Text in windows<br />
+textModes = Screen('[[Screen-TextModes|TextModes]]');<br />
+oldCopyMode=Screen('[[Screen-TextMode|TextMode]]', windowPtr [,textMode]);<br />
+oldTextSize=Screen('[[Screen-TextSize|TextSize]]', windowPtr [,textSize]);<br />
+oldStyle=Screen('[[Screen-TextStyle|TextStyle]]', windowPtr [,style]);<br />
+[oldFontName,oldFontNumber,oldTextStyle]=Screen('[[Screen-TextFont|TextFont]]', windowPtr [,fontNameOrNumber][,textStyle]);<br />
+[normBoundsRect, offsetBoundsRect, textHeight]= Screen('[[Screen-TextBounds|TextBounds]]', windowPtr, text [,x] [,y] [,yPositionIsBaseline] [,swapTextDirection]);<br />
+[newX, newY, textHeight]=Screen('[[Screen-DrawText|DrawText]]', windowPtr, text [,x] [,y] [,color] [,backgroundColor] [,yPositionIsBaseline] [,swapTextDirection]);<br />
+oldTextColor=Screen('[[Screen-TextColor|TextColor]]', windowPtr [,colorVector]);<br />
+oldTextBackgroundColor=Screen('[[Screen-TextBackgroundColor|TextBackgroundColor]]', windowPtr [,colorVector]);<br />
+oldMatrix = Screen('[[Screen-TextTransform|TextTransform]]', windowPtr [, newMatrix]);<br />
+<br />
+% Copy an image, very quickly, between textures, offscreen windows and onscreen windows.<br />
+[resident [texidresident]] = Screen('[[Screen-PreloadTextures|PreloadTextures]]', windowPtr [, texids]);<br />
+Screen('[[Screen-DrawTexture|DrawTexture]]', windowPointer, texturePointer [,sourceRect] [,destinationRect] [,rotationAngle] [, filterMode] [, globalAlpha] [, modulateColor] [, textureShader] [, specialFlags] [, auxParameters]);<br />
+Screen('[[Screen-DrawTextures|DrawTextures]]', windowPointer, texturePointer(s) [, sourceRect(s)] [, destinationRect(s)] [, rotationAngle(s)] [, filterMode(s)] [, globalAlpha(s)] [, modulateColor(s)] [, textureShader] [, specialFlags] [, auxParameters]);<br />
+Screen('[[Screen-CopyWindow|CopyWindow]]', srcWindowPtr, dstWindowPtr, [srcRect], [dstRect], [copyMode])<br />
+<br />
+% Copy an image, slowly, between matrices and windows :<br />
+imageArray=Screen('[[Screen-GetImage|GetImage]]', windowPtr [,rect] [,bufferName] [,floatprecision=0] [,nrchannels=3])<br />
+Screen('[[Screen-PutImage|PutImage]]', windowPtr, imageArray [,rect]);<br />
+<br />
+% Synchronize with the window's screen (on-screen only):<br />
+[VBLTimestamp StimulusOnsetTime FlipTimestamp Missed Beampos] = Screen('[[Screen-Flip|Flip]]', windowPtr [, when] [, dontclear] [, dontsync] [, multiflip]);<br />
+[VBLTimestamp StimulusOnsetTime FlipTimestamp Missed Beampos] = Screen('[[Screen-AsyncFlipBegin|AsyncFlipBegin]]', windowPtr [, when] [, dontclear] [, dontsync] [, multiflip]);<br />
+[VBLTimestamp StimulusOnsetTime FlipTimestamp Missed Beampos] = Screen('[[Screen-AsyncFlipEnd|AsyncFlipEnd]]', windowPtr);<br />
+[VBLTimestamp StimulusOnsetTime FlipTimestamp Missed Beampos] = Screen('[[Screen-AsyncFlipCheckEnd|AsyncFlipCheckEnd]]', windowPtr);<br />
+[VBLTimestamp StimulusOnsetTime swapCertainTime] = Screen('[[Screen-WaitUntilAsyncFlipCertain|WaitUntilAsyncFlipCertain]]', windowPtr);<br />
+[info] = Screen('[[Screen-GetFlipInfo|GetFlipInfo]]', windowPtr [, infoType=0] [, auxArg1]);<br />
+[telapsed] = Screen('[[Screen-DrawingFinished|DrawingFinished]]', windowPtr [, dontclear] [, sync]);<br />
+framesSinceLastWait = Screen('[[Screen-WaitBlanking|WaitBlanking]]', windowPtr [, waitFrames]);<br />
+<br />
+% Load color lookup table of the window's screen (on-screen only):<br />
+[gammatable, dacbits, reallutsize] = Screen('[[Screen-ReadNormalizedGammaTable|ReadNormalizedGammaTable]]', windowPtrOrScreenNumber [, physicalDisplay]);<br />
+[oldtable, success] = Screen('[[Screen-LoadNormalizedGammaTable|LoadNormalizedGammaTable]]', windowPtrOrScreenNumber, table [, loadOnNextFlip][, physicalDisplay][, ignoreErrors]);<br />
+oldclut = Screen('[[Screen-LoadCLUT|LoadCLUT]]', windowPtrOrScreenNumber [, clut] [, startEntry=0] [, bits=8]);<br />
+<br />
+% Get (and set) information about a window or screen:<br />
+screenNumbers=Screen('[[Screen-Screens|Screens]]' [, physicalDisplays]);<br />
+windowPtrs=Screen('[[Screen-Windows|Windows]]');<br />
+kind=Screen(windowPtr, 'WindowKind');<br />
+isOffscreen=Screen(windowPtr,'IsOffscreen');<br />
+hz=Screen('[[Screen-FrameRate|FrameRate]]', windowPtrOrScreenNumber [, mode] [, reqFrameRate]);<br />
+hz=Screen('[[Screen-NominalFrameRate|NominalFrameRate]]', windowPtrOrScreenNumber [, mode] [, reqFrameRate]);<br />
+[ monitorFlipInterval nrValidSamples stddev ]=Screen('[[Screen-GetFlipInterval|GetFlipInterval]]', windowPtr [, nrSamples] [, stddev] [, timeout]);<br />
+screenNumber=Screen('[[Screen-WindowScreenNumber|WindowScreenNumber]]', windowPtr);<br />
+rect=Screen('[[Screen-Rect|Rect]]', windowPtrOrScreenNumber [, realFBSize=0]);<br />
+pixelSize=Screen('[[Screen-PixelSize|PixelSize]]', windowPtrOrScreenNumber);<br />
+pixelSizes=Screen('[[Screen-PixelSizes|PixelSizes]]', windowPtrOrScreenNumber);<br />
+[width, height]=Screen('[[Screen-WindowSize|WindowSize]]', windowPointerOrScreenNumber [, realFBSize=0]);<br />
+[width, height]=Screen('[[Screen-DisplaySize|DisplaySize]]', ScreenNumber);<br />
+[oldmaximumvalue, oldclampcolors, oldapplyToDoubleInputMakeTexture] = Screen('[[Screen-ColorRange|ColorRange]]', windowPtr [, maximumvalue][, clampcolors][, applyToDoubleInputMakeTexture]);<br />
+info = Screen('[[Screen-GetWindowInfo|GetWindowInfo]]', windowPtr [, infoType=0] [, auxArg1]);<br />
+resolutions=Screen('[[Screen-Resolutions|Resolutions]]', screenNumber);<br />
+oldResolution=Screen('[[Screen-Resolution|Resolution]]', screenNumber [, newwidth] [, newheight] [, newHz] [, newPixelSize] [, specialMode]);<br />
+oldSettings = Screen('[[Screen-ConfigureDisplay|ConfigureDisplay]]', setting, screenNumber, outputId [, newwidth][, newheight][, newHz][, newX][, newY]);<br />
+<br />
+% Get/set details of environment, computer, and video card (i.e. screen):<br />
+struct=Screen('[[Screen-Version|Version]]');<br />
+comp=Screen('[[Screen-Computer|Computer]]');<br />
+oldBool=Screen('[[Screen-Preference|Preference]]', 'IgnoreCase' [,bool]);<br />
+tick0Secs=Screen('[[Screen-Preference|Preference]]', 'Tick0Secs', tick0Secs);<br />
+psychTableVersion=Screen('[[Screen-Preference|Preference]]', 'PsychTableVersion');<br />
+mexFunctionName=Screen('[[Screen-Preference|Preference]]', 'PsychTableCreator');<br />
+proc=Screen('[[Screen-Preference|Preference]]', 'Process');<br />
+Screen('[[Screen-Preference|Preference]]','SkipSyncTests', skipTest);<br />
+Screen('[[Screen-Preference|Preference]]','VisualDebugLevel', level (valid values between 0 and 5));<br />
+Screen('[[Screen-Preference|Preference]]', 'ConserveVRAM', mode (valid values between 0 and 3));<br />
+Screen('[[Screen-Preference|Preference]]', 'Enable3DGraphics', [enableFlag]);<br />
+<br />
+% Helper functions.  Don't call these directly, use eponymous wrappers:<br />
+[x, y, buttonVector, hasKbFocus, valuators]= Screen('[[Screen-GetMouseHelper|GetMouseHelper]]', numButtons [, screenNumber][, mouseIndex]);<br />
+Screen('[[Screen-HideCursorHelper|HideCursorHelper]]', windowPntr [, mouseIndex]);<br />
+Screen('[[Screen-ShowCursorHelper|ShowCursorHelper]]', windowPntr [, cursorshapeid][, mouseIndex]);<br />
+Screen('[[Screen-SetMouseHelper|SetMouseHelper]]', windowPntrOrScreenNumber, x, y [, mouseIndex][, detachFromMouse]);<br />
+<br />
+% Internal testing of Screen<br />
+timeList= Screen('GetTimelist');<br />
+Screen('ClearTimelist');<br />
+Screen('[[Screen-Preference|Preference]]','DebugMakeTexture', enableDebugging);<br />
+<br />
+% Movie and multimedia playback functions:<br />
+[ moviePtr [duration] [fps] [width] [height] [count] [aspectRatio]]=Screen('[[Screen-OpenMovie|OpenMovie]]', windowPtr, moviefile [, async=0] [, preloadSecs=1] [, specialFlags1=0][, pixelFormat=4][, maxNumberThreads=-1][, movieOptions]);<br />
+Screen('[[Screen-CloseMovie|CloseMovie]]', moviePtr);<br />
+[ texturePtr [timeindex]]=Screen('[[Screen-GetMovieImage|GetMovieImage]]', windowPtr, moviePtr, [waitForImage], [fortimeindex], [specialFlags = 0] [, specialFlags2 = 0]);<br />
+[droppedframes] = Screen('[[Screen-PlayMovie|PlayMovie]]', moviePtr, rate, [loop], [soundvolume]);<br />
+timeindex = Screen('[[Screen-GetMovieTimeIndex|GetMovieTimeIndex]]', moviePtr);<br />
+[oldtimeindex] = Screen('[[Screen-SetMovieTimeIndex|SetMovieTimeIndex]]', moviePtr, timeindex [, indexIsFrames=0]);<br />
+moviePtr = Screen('[[Screen-CreateMovie|CreateMovie]]', windowPtr, movieFile [, width][, height][, frameRate=30][, movieOptions][, numChannels=4][, bitdepth=8]);<br />
+Screen('[[Screen-FinalizeMovie|FinalizeMovie]]', moviePtr);<br />
+Screen('[[Screen-AddFrameToMovie|AddFrameToMovie]]', windowPtr [,rect] [,bufferName] [,moviePtr=0] [,frameduration=1]);<br />
+Screen('[[Screen-AddAudioBufferToMovie|AddAudioBufferToMovie]]', moviePtr, audioBuffer);<br />
+<br />
+% Video capture functions:<br />
+devices = Screen('[[Screen-VideoCaptureDevices|VideoCaptureDevices]]' [, engineId]);<br />
+videoPtr =Screen('[[Screen-OpenVideoCapture|OpenVideoCapture]]', windowPtr [, deviceIndex][, roirectangle][, pixeldepth][, numbuffers][, allowfallback][, targetmoviename][, recordingflags][, captureEngineType][, bitdepth=8]);<br />
+Screen('[[Screen-CloseVideoCapture|CloseVideoCapture]]', capturePtr);<br />
+[fps starttime] = Screen('[[Screen-StartVideoCapture|StartVideoCapture]]', capturePtr [, captureRateFPS] [, dropframes=0] [, startAt]);<br />
+droppedframes = Screen('[[Screen-StopVideoCapture|StopVideoCapture]]', capturePtr [, discardFrames=1]);<br />
+[ texturePtr [capturetimestamp] [droppedcount] [average_intensityOrRawImageMatrix]]=Screen('[[Screen-GetCapturedImage|GetCapturedImage]]', windowPtr, capturePtr [, waitForImage=1] [,oldTexture] [,specialmode] [,targetmemptr]);<br />
+oldvalue = Screen('[[Screen-SetVideoCaptureParameter|SetVideoCaptureParameter]]', capturePtr, 'parameterName' [, value]);<br />
+<br />
+% Low level direct access to OpenGL-API functions:<br />
+% Online info for each function available by opening a terminal window<br />
+% and typing 'man Functionname' + Enter.<br />
+<br />
+Screen('[[Screen-glPushMatrix|glPushMatrix]]', windowPtr);<br />
+Screen('[[Screen-glPopMatrix|glPopMatrix]]', windowPtr);<br />
+Screen('[[Screen-glLoadIdentity|glLoadIdentity]]', windowPtr);<br />
+Screen('[[Screen-glTranslate|glTranslate]]', windowPtr, tx, ty [, tz]);<br />
+Screen('[[Screen-glScale|glScale]]', windowPtr, sx, sy [, sz]);<br />
+Screen('[[Screen-glRotate|glRotate]]', windowPtr, angle, [rx = 0], [ry = 0] ,[rz = 1]);<br />
+<br />
+% Support for 3D graphics rendering and for interfacing with external OpenGL code:<br />
+Screen('[[Screen-Preference|Preference]]', 'Enable3DGraphics', [enableFlag]);  % Enable 3D gfx support.<br />
+Screen('[[Screen-BeginOpenGL|BeginOpenGL]]', windowPtr [, sharecontext]);  % Prepare window for external OpenGL drawing.<br />
+Screen('[[Screen-EndOpenGL|EndOpenGL]]', windowPtr);  % Finish external OpenGL drawing.<br />
+[targetwindow, IsOpenGLRendering] = Screen('[[Screen-GetOpenGLDrawMode|GetOpenGLDrawMode]]');<br />
+[textureHandle rect] = Screen('[[Screen-SetOpenGLTextureFromMemPointer|SetOpenGLTextureFromMemPointer]]', windowPtr, textureHandle, imagePtr, width, height, depth [, upsidedown][, target][, glinternalformat][, gltype][, extdataformat][, specialFlags]);<br />
+[textureHandle rect] = Screen('[[Screen-SetOpenGLTexture|SetOpenGLTexture]]', windowPtr, textureHandle, glTexid, target [, glWidth][, glHeight][, glDepth][, textureShader][, specialFlags]);<br />
+[ gltexid gltextarget texcoord_u texcoord_v ] =Screen('[[Screen-GetOpenGLTexture|GetOpenGLTexture]]', windowPtr, textureHandle [, x][, y]);<br />
+<br />
+% Support for plugins and for builtin high performance image processing pipeline:<br />
+[ret1, ret2, ...] = Screen('[[Screen-HookFunction|HookFunction]]', windowPtr, 'Subcommand', 'HookName', arg1, arg2, ...);<br />
+proxyPtr = Screen('[[Screen-OpenProxy|OpenProxy]]', windowPtr [, imagingmode]);<br />
+transtexid = Screen('[[Screen-TransformTexture|TransformTexture]]', sourceTexture, transformProxyPtr [, sourceTexture2][, targetTexture][, specialFlags]);<br />
+<br />
+
+[[Screen]] is a MEX file for precise control of the video display. [[Screen]] has<br />
+many functions; type "[[Screen]]" for a list:<br />
+[[Screen]]<br />
+For explanation of any particular screen function, just add a question<br />
+mark "?". E.g. for 'OpenWindow', try either of these equivalent forms:<br />
+[[Screen]]('OpenWindow?')<br />
+[[Screen]] [[OpenWindow]]?<br />
+All the [[Screen]] [[Preference]] settings are documented together:<br />
+[[Screen]] [[Preference]]?<br />
+General [[Screen]] ARGUMENTS, common to most subfunctions of [[Screen]]:<br />
+"windowPtr" argument: [[Screen]] 'OpenWindow' and 'OpenOffscreenWindow' both<br />
+return a windowPtr, a number that designates the window you just<br />
+created. You can create many windows. To use a window, you pass its<br />
+windowPtr to the [[Screen]] function you want to apply to that window.<br />
+"rect" argument: "rect" is a 1x4 matrix containing the coordinates of an<br />
+imaginary box containing all the pixels. All screen and window<br />
+coordinates follow Apple Macintosh conventions. (In Apples the pixels<br />
+occupy the space between the coordinates. Thus a rect [0 0 1 1] contains<br />
+just one pixel.) Coordinates can be local to the window (i.e. 0,0 origin<br />
+is at upper left of window), or local to the screen (origin at upper left<br />
+of screen), or "global", which follows Apple's convention of treating the<br />
+entire desktop (all your screens) as one big screen, with the origin at <br />
+upper left of the main screen, which has the menu bar. Historically we've<br />
+had two different orderings of the elements of rect, so, for general<br />
+compatibility, all of the Psychophysics Toolbox refers to the elements<br />
+symbolically, through [[RectLeft]], [[RectTop]], etc. Since 2/97, we use Apple's<br />
+standard ordering: [[RectLeft]]=1, [[RectTop]]=2, [[RectRight]]=3, [[RectBottom]]=4.<br />
+[optional arguments]: Brackets in the function list, e.g. [color],<br />
+indicate optional arguments, not matrices. Optional arguments must be in<br />
+order, without omitting earlier ones, but you can use the empty matrix<br />
+[] as a place holder, with the same effect as omitting it.<br />
+WHEN YOU GET A MATLAB ERROR<br />
+If your computer only has one screen (the typical scenario) and your<br />
+program produces a Matlab error while your full-screen window is open,<br />
+you'll hear the beep, but you won't be able to see the Matlab Command<br />
+Window. Follow the instructions below for bringing forward the command<br />
+window, then type clear screen to flush just the [[Screen]] MEX file, or <br />
+"clear mex" to flush all the MEX files. When flushed, as part of its <br />
+exit sequence, [[Screen]] closes all its windows, restores the screen's normal <br />
+color table, and shows the cursor. Or you can get just those effects, <br />
+without flushing, by calling [[Screen]]('CloseAll') or [[sca]] - which is an <br />
+abbreviation for [[Screen]]('CloseAll').<br />
+You can use Matlab's EVAL command to do this for you automatically. E.g.<br />
+if your program is called "foo.m", run your program by calling EVAL:<br />
+eval('foo','clear screen;error(''error in foo'')')<br />
+If an error occurs in FOO, Matlab, instead of halting, will execute the<br />
+second argument to EVAL, which restores your screen and reports the<br />
+error.<br />
+[[OpenGL]]: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br />
+Instead of offscreen windows, the [[OpenGL]] Psychtoolbox uses fast rendering<br />
+and [[OpenGL]] textures for animation. With the exception of matrices, all<br />
+drawing may be done during the animation loop directly to the  onscreen<br />
+window, rather than being rendered to offscreen windows before the start<br />
+of the movie.  Matrices are converted to Textures before the start of the<br />
+animation and, like offscreen windows in OS 9, may be quickly copied to<br />
+an onscreen window during movie play. Offscreen windows are still supported<br />
+if you need to draw very complex stimuli. You can draw the stimulus into<br />
+an offscreen window and then quickly copy the window into the onscreen<br />
+window. For most purposes however, it is possible to draw directly into<br />
+the backbuffer of your offscreen window and make the backbuffer visible<br />
+on next vertical blank by a call to [[Screen]]('[[Flip]]', windowPtr).  <br />
+See [[MovieDemoOSX]] and [[DriftDemoOSX]] for examples of how to create and show<br />
+movies this way.<br />
+Off-screen windows are invisible, but useful as an intermediate place to<br />
+create and store images for later display. Copying from window to window<br />
+is very fast. It's easy to precompute a series of off-screen windows<br />
+and then show them as a movie, in real time, one per video frame:<br />
+% make movie<br />
+window=[[Screen]]('OpenWindow', 0, 0);<br />
+rect=[0 0 200 200];<br />
+white = [[WhiteIndex]](window);<br />
+for i=1:100<br />
+movie(i)=[[Screen]]('OpenOffscreenWindow', window, 0, rect);<br />
+[[Screen]]('FillOval', movie(i), white, [0 0 2 2]\*(i-1));<br />
+end;<br />
+% show movie<br />
+for i=[1:100 100:-1:1] % forwards and backwards<br />
+[[Screen]]('CopyWindow',movie(i),window,rect,rect);<br />
+[[Screen]]('[[Flip]]', window);<br />
+end;<br />
+[[Screen]]('CloseAll');<br />
+Stopping programs:<br />
+Command-zero brings the Matlab Command window forward. (Type a zero<br />
+"0" while holding the apple-cloverleaf "command" key down.)<br />
+Ctrl-C halts any program.  (Type a "c" while holding down the "Ctrl"<br />
+key). Sometimes, Ctrl-C fails to halt progams executing in a Matlab process<br />
+run with the "-nojvm" option. To halt a runaway Psychtoolbox script in<br />
+Psychtoolbox you might resort to the Windows Task Manager to kill<br />
+the Matlab process.  (Use Ctrl-Alt-Delete to open a window from which<br />
+you can start the Task Manager.)<br />
+Windows:<br />
+Ctrl-Alt-Delete allows you to launch the Windows task manager, which<br />
+reduces the Psychtoolbox onscreen windows when it opens. (Simultaneosly<br />
+press the "Ctrl", "Alt", and "Delete" keys.)  There are also simpler ways of<br />
+reducing the Psychtoolbox window which are specific to particular<br />
+versions of Windows.<br />
+Windows 2000:     Alt-Tab will bring another application to the foreground,<br />
+minimizing the Matlab Psychtoolbox window.<br />
+OS-X:<br />
+Apple-Command-Escape executes "Force Quit" on Matlab, closing Matlab and all<br />
+of its windows.<br />
+Linux:<br />
+Ctrl-Alt-Escape, followed by a mouse click kills the onscreen windows and your<br />
+Matlab session.<br />
+See "help [[PsychDemos]]" for many demos which demonstrate [[Screen]]'s capabilities.<br />
+Differences in Screens capabilities between different operating systems<br />
+are discussed in the online help for the different subfunctions, our<br />
+"[[PsychDemos]]" if differences apply, and on the Psychtoolbox Wiki under<br />
+"Platform Differences and writing portable code".<br />
+BUGS<br />
+All known bugs and fixes are eventually described at the web site under "Bugs":<br />
+web http://psychtoolbox.org/ ;<br />
+Initial reports appear first at the forum:<br />
+web http://www.yahoogroups.com/messages/psychtoolbox/ ;<br />
+If you find a bug, please report it to the forum: <br />
+web mailto:psychtoolbox@yahoogroups.com ;<br />
+It will help greatly if you can supply a  minimal-length program that exhibits <br />
+the bug. And please include as much information about your hardware and software<br />
+setup to document the context in which you're running, e.g., Computer type, graphics<br />
+card type and model, operating system, Matlab version, Psychtoolbox version and flavor<br />
+and the output of PTB to the Matlab window.<br />
+
+

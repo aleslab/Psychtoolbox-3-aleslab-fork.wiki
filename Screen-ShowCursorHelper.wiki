@@ -1,0 +1,15 @@
+# [Screen('ShowCursorHelper')](Screen-ShowCursorHelper) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+This is a helper function called by [[ShowCursor]].  Do not call<br />
+[[Screen]]('ShowCursorHelper'), use [[ShowCursor]] instead.<br />
+Show the mouse pointer. If optional 'cursorshapeid' is given, select a specific<br />
+cursor shape as well.<br />
+If optional 'mouseIndex' is given, setup cursor for given master mouseIndex<br />
+device (Linux only).<br />
+
+
+<<=====See also:=====
+HideCursorHelper
+<<

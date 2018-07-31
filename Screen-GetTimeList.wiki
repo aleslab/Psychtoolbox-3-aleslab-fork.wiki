@@ -1,0 +1,14 @@
+# [Screen('GetTimeList')](Screen-GetTimeList) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Return a vector of doubles holding times as reported by [[GetSecs]].  When debugging<br />
+is enabled for particular  [[Screen]] subfunctions using a [[Screen]] preference<br />
+setting, diagnostics may store time values in an array held by [[Screen]].<br />
+[[GetTimelist]] returns that array. The array is cleared by using the [[Screen]]<br />
+'ClearTimeList' command.<br />
+
+
+<<=====See also:=====
+ClearTimeList
+<<

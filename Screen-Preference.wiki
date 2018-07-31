@@ -1,0 +1,57 @@
+# [Screen('Preference')](Screen-Preference) 
+## [[Psychtoolbox]] &#8250; [[Screen]].{mex*,dll} subfunction
+
+
+Get or set a Psychtoolbox preference.[[Preference]] settings are global - they<br />
+affect all operations of a module until changed.<br />
+oldBool = [[Screen]]('[[Preference]]', 'IgnoreCase', [psych\_bool]);<br />
+tick0Secs = [[Screen]]('[[Preference]]', 'Tick0Secs', tick0Secs);<br />
+psychTableVersion = [[Screen]]('[[Preference]]', 'PsychTableVersion');<br />
+mexFunctionName = [[Screen]]('[[Preference]]', 'PsychTableCreator');<br />
+proc = [[Screen]]('[[Preference]]', 'Process', signature);<br />
+proc = [[Screen]]('[[Preference]]', 'DebugMakeTexture', enableDebugging);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'TextAlphaBlending', [enableFlag]);<br />
+oldSize = [[Screen]]('[[Preference]]', 'DefaultFontSize', [fontSize]);<br />
+oldStyleFlag = [[Screen]]('[[Preference]]', 'DefaultFontStyle', [styleFlag]);<br />
+oldfontName = [[Screen]]('[[Preference]]', 'DefaultFontName', [fontName]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'DefaultTextYPositionIsBaseline',<br />
+[enableFlag]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'TextAntiAliasing', [enableFlag=-1 (System<br />
+setting), 0 = Disable, 1 = Enable, 2 = [[EnableHighQuality]]]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'TextRenderer', [enableFlag=0 (Legacy<br />
+OS-specific), 1 = [[HighQ]] OS-specific (Default), 2 = Linux renderer plugin]);<br />
+oldLocaleNameString = [[Screen]]('[[Preference]]', 'TextEncodingLocale',<br />
+[newLocalenNameString]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'SkipSyncTests', [enableFlag]);<br />
+[maxStddev, minSamples, maxDeviation, maxDuration] = [[Screen]]('[[Preference]]',<br />
+'SyncTestSettings' [, maxStddev=0.001 secs][, minSamples=50][,<br />
+maxDeviation=0.1][, maxDuration=5 secs]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'FrameRectCorrection', [enableFlag=1]);<br />
+oldLevel = [[Screen]]('[[Preference]]', 'VisualDebugLevel', level);<br />
+Workaround flags to work around all kind of deficient drivers and hardware:<br />
+See 'help ConserveVRAMSettings' for settings and their effect.<br />
+oldMode = [[Screen]]('[[Preference]]', 'ConserveVRAM', mode);<br />
+Activate compatibility mode: Try to behave like the old [[MacOS]]-9 Psychtoolbox:<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'EmulateOldPTB', [enableFlag]);<br />
+oldEnableFlags = [[Screen]]('[[Preference]]', 'Enable3DGraphics', [enableFlags]);<br />
+oldEnableFlag = [[Screen]]('[[Preference]]', 'SuppressAllWarnings', [enableFlag]);<br />
+oldMode = [[Screen]]('[[Preference]]', 'VBLTimestampingMode', [newmode]);<br />
+[oldVTOTAL, oldmaxVTOTALFactor] = [[Screen]]('[[Preference]]', 'VBLEndlineOverride' [,<br />
+newVTOTAL=auto][, maxVTOTALFactor=1.25]);<br />
+oldMode = [[Screen]]('[[Preference]]', 'DefaultVideocaptureEngine', [newmode<br />
+(0=Quicktime - unsupported, 1=[[LibDC1394]]-Firewire, 2=[[LibARVideo]] - unsupported,<br />
+3=[[[[GStreamer]]]])]);<br />
+oldMode = [[Screen]]('[[Preference]]', 'OverrideMultimediaEngine', [newmode<br />
+(0=Legacy-Quicktime - unsupported, 1=[[[[GStreamer]]]])]);<br />
+oldLevel = [[Screen]]('[[Preference]]', 'WindowShieldingLevel', [newLevel (0 = Behind<br />
+all other windows - 2000 = In front of all other windows, the default)]);<br />
+residuals = [[Screen]]('[[Preference]]', 'SynchronizeDisplays', syncMethod [,<br />
+screenId]);<br />
+oldMappings = [[Screen]]('[[Preference]]', 'ScreenToHead', screenId [, newHeadId,<br />
+newCrtcId][, rank=0]);<br />
+oldLevel = [[Screen]]('[[Preference]]', 'Verbosity' [,level]);<br />
+
+
+<<=====See also:=====
+
+<<
