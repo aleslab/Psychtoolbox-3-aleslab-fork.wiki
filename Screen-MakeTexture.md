@@ -100,4 +100,4 @@ on the fly.
 
 
 ###See also:
-DrawTexture TransformTexture BlendFunction
+[DrawTexture](Screen-DrawTexture) [TransformTexture](Screen-TransformTexture) [BlendFunction](Screen-BlendFunction)

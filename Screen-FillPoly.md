@@ -21,4 +21,4 @@ drawing your type of polygons.
 
 
 ###See also:
-FramePoly
+[FramePoly](Screen-FramePoly)

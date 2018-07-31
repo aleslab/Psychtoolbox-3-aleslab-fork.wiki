@@ -22,4 +22,4 @@ use with great caution!
 
 
 ###See also:
-OpenWindow Flip Screen('Preference', 'EmulateOldPTB', 1)
+[OpenWindow](Screen-OpenWindow) Flip Screen('Preference', 'EmulateOldPTB', 1)

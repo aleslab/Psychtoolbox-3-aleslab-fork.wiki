@@ -32,4 +32,4 @@ an expert user - in which case you'll know how to prevent any conflicts easily.
 
 
 ###See also:
-EndOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
+[EndOpenGL](Screen-EndOpenGL) [SetOpenGLTexture](Screen-SetOpenGLTexture) [GetOpenGLTexture](Screen-GetOpenGLTexture) moglcore

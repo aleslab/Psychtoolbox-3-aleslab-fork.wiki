@@ -9,4 +9,4 @@ pattern by an integer mutiple.  By default, factor is 1 and stipplePattern is [0
 
 
 ###See also:
-FrameRect
+[FrameRect](Screen-FrameRect)

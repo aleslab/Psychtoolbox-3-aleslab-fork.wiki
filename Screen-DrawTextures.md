@@ -24,4 +24,4 @@ n locations at n angles.
 
 
 ###See also:
-MakeTexture DrawTexture DrawTextures
+[MakeTexture](Screen-MakeTexture) [DrawTexture](Screen-DrawTexture) [DrawTextures](Screen-DrawTextures)

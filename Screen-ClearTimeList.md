@@ -8,4 +8,4 @@ preferences. Time values are read out of [Screen](Screen) using [GetTimeList](Ge
 
 
 ###See also:
-GetTimeList
+[GetTimeList](Screen-GetTimeList)

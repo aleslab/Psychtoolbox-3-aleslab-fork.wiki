@@ -15,4 +15,4 @@ detected.
 
 
 ###See also:
-CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
+[CloseVideoCapture](Screen-CloseVideoCapture) [StartVideoCapture](Screen-StartVideoCapture) [StopVideoCapture](Screen-StopVideoCapture) [GetCapturedImage](Screen-GetCapturedImage)

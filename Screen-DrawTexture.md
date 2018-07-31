@@ -81,4 +81,4 @@ function, but is optimized to draw many textures in one call.
 
 
 ###See also:
-MakeTexture DrawTexture DrawTextures
+[MakeTexture](Screen-MakeTexture) [DrawTexture](Screen-DrawTexture) [DrawTextures](Screen-DrawTextures)

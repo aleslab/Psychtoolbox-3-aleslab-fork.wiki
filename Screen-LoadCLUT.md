@@ -36,4 +36,4 @@ CLUT.
 
 
 ###See also:
-LoadNormalizedGammaTable ReadNormalizedGammaTable
+[LoadNormalizedGammaTable](Screen-LoadNormalizedGammaTable) [ReadNormalizedGammaTable](Screen-ReadNormalizedGammaTable)

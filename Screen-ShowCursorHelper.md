@@ -12,4 +12,4 @@ device (Linux only).
 
 
 ###See also:
-HideCursorHelper
+[HideCursorHelper](Screen-HideCursorHelper)

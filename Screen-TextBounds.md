@@ -17,4 +17,4 @@ all additional parameters...
 
 
 ###See also:
-DrawText TextSize TextFont TextStyle TextColor TextBackgroundColor
+[DrawText](Screen-DrawText) [TextSize](Screen-TextSize) [TextFont](Screen-TextFont) [TextStyle](Screen-TextStyle) [TextColor](Screen-TextColor) [TextBackgroundColor](Screen-TextBackgroundColor)

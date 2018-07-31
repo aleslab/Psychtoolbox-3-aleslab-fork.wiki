@@ -7,4 +7,4 @@ Draw a point at the specified location (x,y) in specified 'color' with radius
 
 
 ###See also:
-FrameRect
+[FrameRect](Screen-FrameRect)

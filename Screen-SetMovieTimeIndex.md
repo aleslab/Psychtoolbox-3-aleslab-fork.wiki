@@ -19,4 +19,4 @@ argument 'oldtimeindex'.
 
 
 ###See also:
-CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
+[CloseMovie](Screen-CloseMovie) [PlayMovie](Screen-PlayMovie) [GetMovieImage](Screen-GetMovieImage) [GetMovieTimeIndex](Screen-GetMovieTimeIndex) [SetMovieTimeIndex](Screen-SetMovieTimeIndex)

@@ -20,4 +20,4 @@ Sizes of sourceRect and targetRect need to match for Onscreen-\>Offscreen copy.
 
 
 ###See also:
-PutImage, GetImage, OpenOffscreenWindow, MakeTexture, DrawTexture
+[PutImage](Screen-PutImage), [GetImage](Screen-GetImage), [OpenOffscreenWindow](Screen-OpenOffscreenWindow), [MakeTexture](Screen-MakeTexture), [DrawTexture](Screen-DrawTexture)

@@ -37,4 +37,4 @@ image data as a texture into PTB.
 
 
 ###See also:
-SetOpenGLTexture MakeTexture 
+[SetOpenGLTexture](Screen-SetOpenGLTexture) [MakeTexture](Screen-MakeTexture) 

@@ -8,4 +8,4 @@ Hides the mouse pointer
 
 
 ###See also:
-ShowCursorHelper
+[ShowCursorHelper](Screen-ShowCursorHelper)

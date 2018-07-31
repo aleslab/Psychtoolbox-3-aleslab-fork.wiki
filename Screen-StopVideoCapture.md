@@ -15,4 +15,4 @@ been stopped. By default, all pending frames are deleted at stop of capture
 
 
 ###See also:
-CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
+[CloseVideoCapture](Screen-CloseVideoCapture) [StartVideoCapture](Screen-StartVideoCapture) [StopVideoCapture](Screen-StopVideoCapture) [GetCapturedImage](Screen-GetCapturedImage)

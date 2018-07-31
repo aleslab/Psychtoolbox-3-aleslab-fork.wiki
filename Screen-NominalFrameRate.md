@@ -30,4 +30,4 @@ instead.
 
 
 ###See also:
-FrameRate GetFlipInterval
+[FrameRate](Screen-FrameRate) [GetFlipInterval](Screen-GetFlipInterval)

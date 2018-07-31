@@ -10,4 +10,4 @@ OSX. On unsupported systems any setting made here will be silently ignored.
 
 
 ###See also:
-TextModes
+[TextModes](Screen-TextModes)

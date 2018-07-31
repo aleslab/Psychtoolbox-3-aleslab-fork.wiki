@@ -142,4 +142,4 @@ engine revision on AMD atm. -1 if unknown. Subject to change without notice!
 
 
 ###See also:
-OpenWindow, Flip, NominalFrameRate
+[OpenWindow](Screen-OpenWindow), Flip, [NominalFrameRate](Screen-NominalFrameRate)

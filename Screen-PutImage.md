@@ -17,4 +17,4 @@ a faster and more flexible way of drawing image matrices.
 
 
 ###See also:
-GetImage OpenOffscreenWindow MakeTexture DrawTexture DrawTextures
+[GetImage](Screen-GetImage) [OpenOffscreenWindow](Screen-OpenOffscreenWindow) [MakeTexture](Screen-MakeTexture) [DrawTexture](Screen-DrawTexture) [DrawTextures](Screen-DrawTextures)

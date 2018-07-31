@@ -16,4 +16,4 @@ has an insufficient amount of free VRAM memory.
 
 
 ###See also:
-MakeTexture DrawTexture GetMovieImage
+[MakeTexture](Screen-MakeTexture) [DrawTexture](Screen-DrawTexture) [GetMovieImage](Screen-GetMovieImage)

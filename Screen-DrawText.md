@@ -71,4 +71,4 @@ centered text output, line wrapping etc.
 
 
 ###See also:
-TextBounds TextSize TextFont TextStyle TextColor TextBackgroundColor Preference
+[TextBounds](Screen-TextBounds) [TextSize](Screen-TextSize) [TextFont](Screen-TextFont) [TextStyle](Screen-TextStyle) [TextColor](Screen-TextColor) [TextBackgroundColor](Screen-TextBackgroundColor) Preference

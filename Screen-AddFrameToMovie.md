@@ -79,4 +79,4 @@ See [Screen](Screen)('CreateMovie?') for help on movie creation.
 
 
 ###See also:
-PutImage CopyWindow CreateMovie FinalizeMovie
+[PutImage](Screen-PutImage) [CopyWindow](Screen-CopyWindow) [CreateMovie](Screen-CreateMovie) [FinalizeMovie](Screen-FinalizeMovie)

@@ -30,4 +30,4 @@ width limits without drawing any lines.
 
 
 ###See also:
-BlendFunction
+[BlendFunction](Screen-BlendFunction)

@@ -48,4 +48,4 @@ individually for each onscreen window, offscreen window or texture.
 
 
 ###See also:
-DrawDots, DrawLines, DrawTexture
+[DrawDots](Screen-DrawDots), [DrawLines](Screen-DrawLines), [DrawTexture](Screen-DrawTexture)

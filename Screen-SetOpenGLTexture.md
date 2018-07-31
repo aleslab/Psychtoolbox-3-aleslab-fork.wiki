@@ -36,4 +36,4 @@ book.
 
 
 ###See also:
-GetOpenGLTexture
+[GetOpenGLTexture](Screen-GetOpenGLTexture)

@@ -71,4 +71,4 @@ use with great caution!
 
 
 ###See also:
-OpenOffscreenWindow, SelectStereoDrawBuffer, PanelFitter, Close, CloseAll
+[OpenOffscreenWindow](Screen-OpenOffscreenWindow), [SelectStereoDrawBuffer](Screen-SelectStereoDrawBuffer), [PanelFitter](Screen-PanelFitter), Close, [CloseAll](Screen-CloseAll)

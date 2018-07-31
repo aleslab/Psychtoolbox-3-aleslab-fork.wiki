@@ -12,4 +12,4 @@ Psychtoolbox will abort your script if you omit this command.
 
 
 ###See also:
-BeginOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
+[BeginOpenGL](Screen-BeginOpenGL) [SetOpenGLTexture](Screen-SetOpenGLTexture) [GetOpenGLTexture](Screen-GetOpenGLTexture) moglcore

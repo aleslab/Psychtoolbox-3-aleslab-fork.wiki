@@ -13,4 +13,4 @@ If greater than zero, then Matlab [OpenGL](OpenGL) drawing is active, ie. a
 
 
 ###See also:
-BeginOpenGL EndOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
+[BeginOpenGL](Screen-BeginOpenGL) [EndOpenGL](Screen-EndOpenGL) [SetOpenGLTexture](Screen-SetOpenGLTexture) [GetOpenGLTexture](Screen-GetOpenGLTexture) moglcore

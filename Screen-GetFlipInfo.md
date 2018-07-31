@@ -51,4 +51,4 @@ domain.
 
 
 ###See also:
-OpenWindow, Flip, NominalFrameRate
+[OpenWindow](Screen-OpenWindow), Flip, [NominalFrameRate](Screen-NominalFrameRate)

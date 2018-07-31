@@ -9,4 +9,4 @@ and y positions, respectively. Default "penWidth" is 1.
 
 
 ###See also:
-DrawLines
+[DrawLines](Screen-DrawLines)

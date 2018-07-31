@@ -10,4 +10,4 @@ setting, diagnostics may store time values in an array held by [Screen](Screen).
 
 
 ###See also:
-ClearTimeList
+[ClearTimeList](Screen-ClearTimeList)

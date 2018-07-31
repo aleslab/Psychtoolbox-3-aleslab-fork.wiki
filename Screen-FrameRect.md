@@ -20,4 +20,4 @@ rectangle) to control the thickness of the lines used to frame the rect. Default
 
 
 ###See also:
-FillRect
+[FillRect](Screen-FillRect)

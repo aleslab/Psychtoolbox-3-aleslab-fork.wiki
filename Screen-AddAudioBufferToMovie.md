@@ -23,4 +23,4 @@ appended to the audio samples already stored in the audio track.
 
 
 ###See also:
-FinalizeMovie AddFrameToMovie CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
+[FinalizeMovie](Screen-FinalizeMovie) [AddFrameToMovie](Screen-AddFrameToMovie) [CloseMovie](Screen-CloseMovie) [PlayMovie](Screen-PlayMovie) [GetMovieImage](Screen-GetMovieImage) [GetMovieTimeIndex](Screen-GetMovieTimeIndex) [SetMovieTimeIndex](Screen-SetMovieTimeIndex)

@@ -8,4 +8,4 @@ random dot fields, use [Screen](Screen)('DrawDots') instead.
 
 
 ###See also:
-FrameRect
+[FrameRect](Screen-FrameRect)

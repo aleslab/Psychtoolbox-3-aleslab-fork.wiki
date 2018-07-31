@@ -11,4 +11,4 @@ the vector will be closed.
 
 
 ###See also:
-OpenWindow, OpenOffscreenWindow
+[OpenWindow](Screen-OpenWindow), [OpenOffscreenWindow](Screen-OpenOffscreenWindow)

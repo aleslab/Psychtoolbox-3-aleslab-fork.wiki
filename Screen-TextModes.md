@@ -10,4 +10,4 @@ so whatever 'TextMode' you set will be silently ignored and have no effect.
 
 
 ###See also:
-TextMode
+[TextMode](Screen-TextMode)

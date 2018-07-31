@@ -20,4 +20,4 @@ n column matrix, the i'th column specifiying the color of the i'th rectangle.
 
 
 ###See also:
-FrameRect
+[FrameRect](Screen-FrameRect)

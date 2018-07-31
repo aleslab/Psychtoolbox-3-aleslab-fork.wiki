@@ -78,4 +78,4 @@ Luminance+Alpha, 3 for RGB and 4 for RGBA. A setting of 2 is not supported on
 
 
 ###See also:
-PutImage CopyWindow CreateMovie FinalizeMovie
+[PutImage](Screen-PutImage) [CopyWindow](Screen-CopyWindow) [CreateMovie](Screen-CreateMovie) [FinalizeMovie](Screen-FinalizeMovie)

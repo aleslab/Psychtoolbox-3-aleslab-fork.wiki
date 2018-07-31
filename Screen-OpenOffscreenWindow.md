@@ -69,4 +69,4 @@ CLOSE command won't work on [Screen](Screen)'s windows.
 
 
 ###See also:
-OpenWindow
+[OpenWindow](Screen-OpenWindow)

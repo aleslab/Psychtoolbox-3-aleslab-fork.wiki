@@ -11,4 +11,4 @@ width and height of the pen to use. penWidth must equal penHeight and the
 
 
 ###See also:
-DrawArc FillArc
+[DrawArc](Screen-DrawArc) [FillArc](Screen-FillArc)

@@ -7,4 +7,4 @@ sources. Release nearly all ressources.
 
 
 ###See also:
-OpenWindow, OpenOffscreenWindow
+[OpenWindow](Screen-OpenWindow), [OpenOffscreenWindow](Screen-OpenOffscreenWindow)

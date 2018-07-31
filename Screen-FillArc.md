@@ -9,4 +9,4 @@ entire window. Angles are measured clockwise from vertical.
 
 
 ###See also:
-DrawArc FrameArc
+[DrawArc](Screen-DrawArc) [FrameArc](Screen-FrameArc)

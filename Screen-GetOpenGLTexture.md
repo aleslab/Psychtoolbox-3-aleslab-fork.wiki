@@ -17,4 +17,4 @@ texture pixel (x,y) to next vertex. For more info, read an [OpenGL](OpenGL) book
 
 
 ###See also:
-SetOpenGLTexture
+[SetOpenGLTexture](Screen-SetOpenGLTexture)

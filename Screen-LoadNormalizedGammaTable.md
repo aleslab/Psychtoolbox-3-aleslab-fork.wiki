@@ -78,4 +78,4 @@ argument in case of an immediate update (ie 'loadOnNextFlip' == 0).
 
 
 ###See also:
-ReadNormalizedGammaTable
+[ReadNormalizedGammaTable](Screen-ReadNormalizedGammaTable)
