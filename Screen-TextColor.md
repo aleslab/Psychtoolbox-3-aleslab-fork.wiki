@@ -5,6 +5,5 @@
 Read/Set the text color for the specified window  
 
 
-<<=====See also:=====
+###See also:
 
-<<

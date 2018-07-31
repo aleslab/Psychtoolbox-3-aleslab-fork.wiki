@@ -34,6 +34,5 @@ windowPtr) will only query these point size limits without drawing any dots.
   
 
 
-<<=====See also:=====
+###See also:
 BlendFunction
-<<

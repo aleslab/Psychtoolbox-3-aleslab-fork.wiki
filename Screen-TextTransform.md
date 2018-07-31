@@ -34,6 +34,5 @@ content as a post-processing step.
   
 
 
-<<=====See also:=====
+###See also:
 TextBounds TextSize TextFont TextStyle TextColor TextBackgroundColor Preference
-<<

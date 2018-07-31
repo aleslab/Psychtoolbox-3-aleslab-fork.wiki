@@ -12,6 +12,5 @@ If greater than zero, then Matlab [OpenGL](OpenGL) drawing is active, ie. a
 'targetwindow'.   
 
 
-<<=====See also:=====
+###See also:
 BeginOpenGL EndOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
-<<

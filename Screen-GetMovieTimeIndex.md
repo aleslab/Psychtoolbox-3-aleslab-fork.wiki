@@ -5,6 +5,5 @@
 Return current time index for movie object 'moviePtr'.  
 
 
-<<=====See also:=====
+###See also:
 CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

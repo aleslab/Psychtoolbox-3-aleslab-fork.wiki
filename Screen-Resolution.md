@@ -38,6 +38,5 @@ unless you really know what you're doing, that's why we don't tell you its
 purpose.  
 
 
-<<=====See also:=====
+###See also:
 Screen('Resolutions')
-<<

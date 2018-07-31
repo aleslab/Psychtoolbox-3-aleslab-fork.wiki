@@ -24,6 +24,5 @@ it allows for more reliable stereo operation especially when using low-level
 presentation, e.g., gains and other settings of anaglyph stereo.  
 
 
-<<=====See also:=====
+###See also:
 OpenWindow Flip
-<<

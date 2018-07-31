@@ -6,6 +6,5 @@
 ressources.  
 
 
-<<=====See also:=====
+###See also:
 CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

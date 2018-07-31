@@ -7,6 +7,5 @@ Restore an [OpenGL](OpenGL) matrix by fetching it from the matrix stack. See
 information.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

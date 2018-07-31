@@ -29,6 +29,5 @@ width limits without drawing any lines.
   
 
 
-<<=====See also:=====
+###See also:
 BlendFunction
-<<

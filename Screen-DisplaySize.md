@@ -16,6 +16,5 @@ the EDID data for typical monitors or video beamers really is. This information
 could be pretty unreliable and therefore misleading!  
 
 
-<<=====See also:=====
+###See also:
 
-<<

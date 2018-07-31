@@ -9,6 +9,5 @@ not future proof if we would decide to remove the Apple [CoreText](CoreText) ren
 OSX. On unsupported systems any setting made here will be silently ignored.  
 
 
-<<=====See also:=====
+###See also:
 TextModes
-<<

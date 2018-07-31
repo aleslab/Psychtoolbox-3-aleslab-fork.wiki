@@ -11,6 +11,5 @@ want to draw into a different window, or you want to use a [Screen](Screen) comm
 Psychtoolbox will abort your script if you omit this command.   
 
 
-<<=====See also:=====
+###See also:
 BeginOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
-<<

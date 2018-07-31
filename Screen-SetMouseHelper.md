@@ -8,6 +8,5 @@ Move the mouse pointer, also potentially detach it from the mouse on supported
 systems, currently OSX.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

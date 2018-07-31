@@ -17,6 +17,5 @@ pauses until the operation completes if the referenced operation hasn't
 completed yet.  
 
 
-<<=====See also:=====
+###See also:
 DrawingFinished WaitUntilAsyncFlipCertain AsyncFlipBegin AsyncFlipCheckEnd AsyncFlipEnd Flip
-<<

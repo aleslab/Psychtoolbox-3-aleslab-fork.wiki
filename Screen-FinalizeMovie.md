@@ -7,6 +7,5 @@ filesystem.
   
 
 
-<<=====See also:=====
+###See also:
 CreateMovie AddFrameToMovie CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

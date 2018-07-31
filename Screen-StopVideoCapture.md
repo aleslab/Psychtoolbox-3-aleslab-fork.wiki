@@ -14,6 +14,5 @@ been stopped. By default, all pending frames are deleted at stop of capture
   
 
 
-<<=====See also:=====
+###See also:
 CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

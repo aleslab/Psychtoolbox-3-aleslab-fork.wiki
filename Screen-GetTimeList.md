@@ -9,6 +9,5 @@ setting, diagnostics may store time values in an array held by [Screen](Screen).
 'ClearTimeList' command.  
 
 
-<<=====See also:=====
+###See also:
 ClearTimeList
-<<

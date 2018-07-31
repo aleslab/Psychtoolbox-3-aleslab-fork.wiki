@@ -78,6 +78,5 @@ See [Screen](Screen)('CreateMovie?') for help on movie creation.
   
 
 
-<<=====See also:=====
+###See also:
 PutImage CopyWindow CreateMovie FinalizeMovie
-<<

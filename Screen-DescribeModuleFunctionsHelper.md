@@ -10,6 +10,5 @@ also strings for that function - the text you'd get for
 Modulename('subfunctionName?');   
 
 
-<<=====See also:=====
+###See also:
 
-<<

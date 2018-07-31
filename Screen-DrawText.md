@@ -70,6 +70,5 @@ centered text output, line wrapping etc.
   
 
 
-<<=====See also:=====
+###See also:
 TextBounds TextSize TextFont TextStyle TextColor TextBackgroundColor Preference
-<<

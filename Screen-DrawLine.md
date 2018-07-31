@@ -8,6 +8,5 @@ the starting x and y positions, respectively. "toH" and "toV" are the ending x
 and y positions, respectively. Default "penWidth" is 1.   
 
 
-<<=====See also:=====
+###See also:
 DrawLines
-<<

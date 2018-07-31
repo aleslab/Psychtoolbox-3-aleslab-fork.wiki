@@ -11,6 +11,5 @@ device (Linux only).
   
 
 
-<<=====See also:=====
+###See also:
 HideCursorHelper
-<<

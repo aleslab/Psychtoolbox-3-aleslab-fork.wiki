@@ -33,6 +33,5 @@ text renderer on Linux, Linux will be lenient in its font selection. If you call
 font family name of the true selected font.   
 
 
-<<=====See also:=====
+###See also:
 
-<<

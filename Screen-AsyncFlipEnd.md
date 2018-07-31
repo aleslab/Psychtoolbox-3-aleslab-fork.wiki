@@ -16,6 +16,5 @@ command -- one that doesn't pause if the referenced operation hasn't completed
 yet.  
 
 
-<<=====See also:=====
+###See also:
 DrawingFinished WaitUntilAsyncFlipCertain AsyncFlipBegin AsyncFlipCheckEnd AsyncFlipEnd Flip
-<<

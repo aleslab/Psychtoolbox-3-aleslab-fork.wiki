@@ -70,6 +70,5 @@ the old style! Emulation mode is pretty new and may contain significant bugs, so
 use with great caution!  
 
 
-<<=====See also:=====
+###See also:
 OpenOffscreenWindow, SelectStereoDrawBuffer, PanelFitter, Close, CloseAll
-<<

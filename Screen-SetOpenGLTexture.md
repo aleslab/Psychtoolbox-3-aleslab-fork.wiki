@@ -35,6 +35,5 @@ into PTB for use with it. For more info about [OpenGL](OpenGL) textures, read an
 book.   
 
 
-<<=====See also:=====
+###See also:
 GetOpenGLTexture
-<<

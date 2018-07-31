@@ -7,6 +7,5 @@ diameter 'size' in the requested 'color'. For drawing of many points, e.g.,
 random dot fields, use [Screen](Screen)('DrawDots') instead.   
 
 
-<<=====See also:=====
+###See also:
 FrameRect
-<<

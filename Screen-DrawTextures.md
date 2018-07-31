@@ -23,6 +23,5 @@ n locations at n angles.
   
 
 
-<<=====See also:=====
+###See also:
 MakeTexture DrawTexture DrawTextures
-<<

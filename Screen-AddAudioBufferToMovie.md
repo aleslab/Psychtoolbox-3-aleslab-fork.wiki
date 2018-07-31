@@ -22,6 +22,5 @@ appended to the audio samples already stored in the audio track.
   
 
 
-<<=====See also:=====
+###See also:
 FinalizeMovie AddFrameToMovie CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

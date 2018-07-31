@@ -7,6 +7,5 @@ that you want to poke into each pixel; default produces white. "pointList" is a
 matrix: each row specifies the (x,y) coordinates of a vertex.   
 
 
-<<=====See also:=====
+###See also:
 FillPoly
-<<

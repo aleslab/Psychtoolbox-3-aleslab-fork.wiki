@@ -57,6 +57,5 @@ still need to set the 'floatprecision' flag accordingly, as such textures
 require more memory and processing resources.  
 
 
-<<=====See also:=====
+###See also:
 OpenWindow OpenOffscreenWindow
-<<

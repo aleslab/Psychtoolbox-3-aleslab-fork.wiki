@@ -11,6 +11,5 @@ An onscreen window which is not displayed in fullscreen mode will have its
 top-left and bottom-right corners properly set.   
 
 
-<<=====See also:=====
+###See also:
 
-<<

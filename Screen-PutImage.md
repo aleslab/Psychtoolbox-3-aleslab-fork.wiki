@@ -16,6 +16,5 @@ and inflexible. Have a look at the 'MakeTexture' and 'DrawTexture' functions for
 a faster and more flexible way of drawing image matrices.   
 
 
-<<=====See also:=====
+###See also:
 GetImage OpenOffscreenWindow MakeTexture DrawTexture DrawTextures
-<<

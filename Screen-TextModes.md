@@ -9,6 +9,5 @@ except on OSX with its default text renderer 1 aka the Apple [CoreText](CoreText
 so whatever 'TextMode' you set will be silently ignored and have no effect.   
 
 
-<<=====See also:=====
+###See also:
 TextMode
-<<

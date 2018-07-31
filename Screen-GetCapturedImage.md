@@ -69,6 +69,5 @@ return 1.0. Only query this value if you need it, as its computation requires
 extra time.  
 
 
-<<=====See also:=====
+###See also:
 CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

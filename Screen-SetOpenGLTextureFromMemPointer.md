@@ -36,6 +36,5 @@ rectangle. This routine allows external C-Code (Mex- or Oct-Files) to inject raw
 image data as a texture into PTB.   
 
 
-<<=====See also:=====
+###See also:
 SetOpenGLTexture MakeTexture 
-<<

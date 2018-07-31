@@ -14,6 +14,5 @@ encounter the value '2' - it only exists for backwards compatibility with old
 Psychtoolboxes.   
 
 
-<<=====See also:=====
+###See also:
 
-<<

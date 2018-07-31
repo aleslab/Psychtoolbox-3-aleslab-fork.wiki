@@ -152,6 +152,5 @@ frame, so tread carefully.
   
 
 
-<<=====See also:=====
+###See also:
 CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

@@ -8,6 +8,5 @@ also known as bpp or bits per pixel. If you change height and with settings the
 avaialable depths might change.  
 
 
-<<=====See also:=====
+###See also:
 Resolutions Resolution
-<<

@@ -68,6 +68,5 @@ NOTE: [Screen](Screen)'s windows are known only to [Screen](Screen) and must be 
 CLOSE command won't work on [Screen](Screen)'s windows.   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow
-<<

@@ -19,6 +19,5 @@ rectangles should have different colors, then provide "color" as a 3 or 4 row by
 n column matrix, the i'th column specifiying the color of the i'th rectangle.   
 
 
-<<=====See also:=====
+###See also:
 FrameRect
-<<

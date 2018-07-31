@@ -29,6 +29,5 @@ function. To query the real, measured framerate use [Screen](Screen)('GetFlipInt
 instead.   
 
 
-<<=====See also:=====
+###See also:
 FrameRate GetFlipInterval
-<<

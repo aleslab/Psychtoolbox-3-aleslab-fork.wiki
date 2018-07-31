@@ -7,6 +7,5 @@ This is a helper function called by [HideCursor](HideCursor).  Do not call
 Hides the mouse pointer  
 
 
-<<=====See also:=====
+###See also:
 ShowCursorHelper
-<<

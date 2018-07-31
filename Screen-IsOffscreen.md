@@ -5,6 +5,5 @@
 Find out whether window is offscreen.  Responses: 1=yes; 0=no  
 
 
-<<=====See also:=====
+###See also:
 WindowKind
-<<

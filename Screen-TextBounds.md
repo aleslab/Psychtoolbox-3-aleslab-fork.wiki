@@ -16,6 +16,5 @@ See help for [Screen](Screen)('DrawText') for info about accepted text string fo
 all additional parameters...   
 
 
-<<=====See also:=====
+###See also:
 DrawText TextSize TextFont TextStyle TextColor TextBackgroundColor
-<<

@@ -141,6 +141,5 @@ engine revision on AMD atm. -1 if unknown. Subject to change without notice!
   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow, Flip, NominalFrameRate
-<<

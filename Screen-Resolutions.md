@@ -24,6 +24,5 @@ That functions are probably more convenient to use than the low-level [Screen](S
 functions for display settings...   
 
 
-<<=====See also:=====
+###See also:
 Screen('Resolution')
-<<

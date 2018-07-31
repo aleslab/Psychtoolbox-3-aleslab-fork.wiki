@@ -44,6 +44,5 @@ system and pro equipment if you really need timing precision!
   
 
 
-<<=====See also:=====
+###See also:
 CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

@@ -6,6 +6,5 @@
 ressources.  
 
 
-<<=====See also:=====
+###See also:
 CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

@@ -27,6 +27,5 @@ See help for [Screen](Screen)('LoadNormalizedGammaTable'); for infos about the f
 the returned table and for further explanations regarding gamma tables.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

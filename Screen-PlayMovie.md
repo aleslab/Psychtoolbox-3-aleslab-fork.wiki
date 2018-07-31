@@ -30,6 +30,5 @@ and audio playback. Otherwise it returns zero.
   
 
 
-<<=====See also:=====
+###See also:
 CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

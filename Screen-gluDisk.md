@@ -6,6 +6,5 @@ Draw a point at the specified location (x,y) in specified 'color' with radius
 'size'.  
 
 
-<<=====See also:=====
+###See also:
 FrameRect
-<<

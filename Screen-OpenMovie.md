@@ -153,6 +153,5 @@ don't hear sound.
   
 
 
-<<=====See also:=====
+###See also:
 CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

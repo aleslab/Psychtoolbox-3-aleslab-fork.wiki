@@ -17,6 +17,5 @@ Not all fonts support all style settings. Unsupported settings for the currently
 selected font will be silently ignored.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

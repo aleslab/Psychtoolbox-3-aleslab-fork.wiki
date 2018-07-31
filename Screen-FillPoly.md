@@ -20,6 +20,5 @@ use some custom written drawing function for your purpose which is optimized for
 drawing your type of polygons.   
 
 
-<<=====See also:=====
+###See also:
 FramePoly
-<<

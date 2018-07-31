@@ -6,6 +6,5 @@
 sources. Release nearly all ressources.  
 
 
-<<=====See also:=====
+###See also:
 OpenWindow, OpenOffscreenWindow
-<<

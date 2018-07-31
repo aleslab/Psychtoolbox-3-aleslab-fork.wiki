@@ -31,6 +31,5 @@ or advanced [OpenGL](OpenGL) programmer and won't use those facilities anyway, o
 an expert user - in which case you'll know how to prevent any conflicts easily.  
 
 
-<<=====See also:=====
+###See also:
 EndOpenGL SetOpenGLTexture GetOpenGLTexture moglcore
-<<

@@ -213,6 +213,5 @@ a loaded markertracker plugin. EXPERIMENTAL!
   
 
 
-<<=====See also:=====
+###See also:
 OpenVideoCapture CloseVideoCapture StartVideoCapture StopVideoCapture GetCapturedImage
-<<

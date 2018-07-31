@@ -21,6 +21,5 @@ the old style! Emulation mode is pretty new and may contain significant bugs, so
 use with great caution!  
 
 
-<<=====See also:=====
+###See also:
 OpenWindow Flip Screen('Preference', 'EmulateOldPTB', 1)
-<<

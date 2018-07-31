@@ -42,6 +42,5 @@ you are picky about timing, please use the provided timestamps or additional
 methods to exercise your own tests.   
 
 
-<<=====See also:=====
+###See also:
 DrawingFinished WaitUntilAsyncFlipCertain AsyncFlipBegin AsyncFlipCheckEnd AsyncFlipEnd Flip
-<<

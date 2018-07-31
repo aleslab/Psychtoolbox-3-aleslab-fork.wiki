@@ -99,6 +99,5 @@ on the fly.
   
 
 
-<<=====See also:=====
+###See also:
 DrawTexture TransformTexture BlendFunction
-<<

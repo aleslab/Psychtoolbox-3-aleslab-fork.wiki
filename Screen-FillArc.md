@@ -8,6 +8,5 @@ black with the standard CLUT for this window's pixelSize. Default 'rect' is
 entire window. Angles are measured clockwise from vertical.  
 
 
-<<=====See also:=====
+###See also:
 DrawArc FrameArc
-<<

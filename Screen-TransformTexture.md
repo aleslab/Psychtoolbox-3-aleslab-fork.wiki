@@ -19,6 +19,5 @@ setting in [Screen](Screen)('MakeTexture') for explanation. Read 'help
 PsychGLImageProcessing' for more infos on how to use this function.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

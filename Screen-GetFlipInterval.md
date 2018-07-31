@@ -27,6 +27,5 @@ interval, because it is not capable of performing all anti-aliasing computations
 in one single refresh interval.   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow, Flip, NominalFrameRate
-<<

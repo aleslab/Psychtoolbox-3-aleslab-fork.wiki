@@ -15,6 +15,5 @@ for the selected color mode.
   
 
 
-<<=====See also:=====
+###See also:
 
-<<

@@ -43,6 +43,5 @@ frames, and for benchmarking.
   
 
 
-<<=====See also:=====
+###See also:
 CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

@@ -7,6 +7,5 @@ color depth of a pixel in bits - also known as bpp or bits per pixel, not to
 spatial size of the pixel.   
 
 
-<<=====See also:=====
+###See also:
 
-<<

@@ -80,6 +80,5 @@ the function [Screen](Screen)('DrawTextures'). It accepts the same arguments as 
 function, but is optimized to draw many textures in one call.  
 
 
-<<=====See also:=====
+###See also:
 MakeTexture DrawTexture DrawTextures
-<<

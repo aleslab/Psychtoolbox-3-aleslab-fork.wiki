@@ -19,6 +19,5 @@ rectangle) to control the thickness of the lines used to frame the rect. Default
 "penWidth" is 1 pixel unit.   
 
 
-<<=====See also:=====
+###See also:
 FillRect
-<<

@@ -19,6 +19,5 @@ display basis, even if in mirror mode.
   
 
 
-<<=====See also:=====
+###See also:
 
-<<

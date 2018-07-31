@@ -66,6 +66,5 @@ data.
   
 
 
-<<=====See also:=====
+###See also:
 FinalizeMovie AddFrameToMovie CloseMovie PlayMovie GetMovieImage GetMovieTimeIndex SetMovieTimeIndex
-<<

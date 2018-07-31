@@ -62,6 +62,5 @@ Providing invalid or incompatible settings will raise an error.
   
 
 
-<<=====See also:=====
+###See also:
 Screen('Resolutions'), Screen('Resolution');
-<<

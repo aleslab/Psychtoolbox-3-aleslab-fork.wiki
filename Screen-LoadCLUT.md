@@ -35,6 +35,5 @@ optional return argument. If you don't pass a clut, then it only returns the old
 CLUT.  
 
 
-<<=====See also:=====
+###See also:
 LoadNormalizedGammaTable ReadNormalizedGammaTable
-<<

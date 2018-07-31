@@ -28,6 +28,5 @@ estimate of Stimulus-onset time is returned in 'StimulusOnsetTime'.
 'swapCertainTime' is the system time when certainty of bufferswap was detected.   
 
 
-<<=====See also:=====
+###See also:
 'AsyncFlipBegin' 'AsyncFlipCheckEnd' 'AsyncFlipEnd'
-<<

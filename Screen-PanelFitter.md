@@ -29,6 +29,5 @@ code.
   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow
-<<

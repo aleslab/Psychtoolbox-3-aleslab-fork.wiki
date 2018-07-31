@@ -7,6 +7,5 @@ Reset an [OpenGL](OpenGL) matrix to its default identity setting. See
 information.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

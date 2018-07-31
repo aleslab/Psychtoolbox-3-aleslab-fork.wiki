@@ -24,6 +24,5 @@ add or modify hook functions by passing the 'proxyPtr' to the
 conditions for image processing.   
 
 
-<<=====See also:=====
+###See also:
 Hookfunction, TransformTexture
-<<

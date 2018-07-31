@@ -50,6 +50,5 @@ domain.
   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow, Flip, NominalFrameRate
-<<

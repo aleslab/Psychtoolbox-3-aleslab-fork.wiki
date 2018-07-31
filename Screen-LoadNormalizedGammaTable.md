@@ -77,6 +77,5 @@ argument in case of an immediate update (ie 'loadOnNextFlip' == 0).
   
 
 
-<<=====See also:=====
+###See also:
 ReadNormalizedGammaTable
-<<

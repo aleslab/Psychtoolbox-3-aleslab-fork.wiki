@@ -10,6 +10,5 @@ width and height of the pen to use. penWidth must equal penHeight and the
 'penMode' argument is currently ignored.  
 
 
-<<=====See also:=====
+###See also:
 DrawArc FillArc
-<<

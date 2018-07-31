@@ -16,6 +16,5 @@ Activate and bind req. texture. glTexCoord2d(texcoord\_u, texcoord\_v); // Assig
 texture pixel (x,y) to next vertex. For more info, read an [OpenGL](OpenGL) book.   
 
 
-<<=====See also:=====
+###See also:
 SetOpenGLTexture
-<<

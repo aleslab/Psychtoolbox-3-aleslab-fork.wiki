@@ -15,6 +15,5 @@ could be preloaded. Preloading requested textures can fail if your gfx-hardware
 has an insufficient amount of free VRAM memory.   
 
 
-<<=====See also:=====
+###See also:
 MakeTexture DrawTexture GetMovieImage
-<<

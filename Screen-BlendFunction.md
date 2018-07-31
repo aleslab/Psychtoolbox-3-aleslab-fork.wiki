@@ -47,6 +47,5 @@ Settings for alpha-blending and color write mask are per window: They can be set
 individually for each onscreen window, offscreen window or texture.   
 
 
-<<=====See also:=====
+###See also:
 DrawDots, DrawLines, DrawTexture
-<<

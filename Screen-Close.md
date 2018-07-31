@@ -10,6 +10,5 @@ can also pass in a vector of texture/offscreen window handles and all handles in
 the vector will be closed.   
 
 
-<<=====See also:=====
+###See also:
 OpenWindow, OpenOffscreenWindow
-<<

@@ -89,6 +89,5 @@ async flips, so this feature is provided for the few demanding special cases
 where this is not the case and the benefits outweight the costs.  
 
 
-<<=====See also:=====
+###See also:
 DrawingFinished WaitUntilAsyncFlipCertain AsyncFlipBegin AsyncFlipCheckEnd AsyncFlipEnd Flip
-<<

@@ -7,6 +7,5 @@ reference frame.See <http://www.opengl.org/documentation/red\_book\_1.0/\> Chapt
 4 for detailed information.  
 
 
-<<=====See also:=====
+###See also:
 
-<<

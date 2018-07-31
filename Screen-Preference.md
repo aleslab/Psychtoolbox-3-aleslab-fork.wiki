@@ -56,6 +56,5 @@ newCrtcId][, rank=0]);
 oldLevel = [Screen](Screen)('[Preference](Preference)', 'Verbosity' [,level]);  
 
 
-<<=====See also:=====
+###See also:
 
-<<
